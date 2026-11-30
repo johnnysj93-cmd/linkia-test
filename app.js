@@ -4,6 +4,17 @@ const flashcardsData = window.LINKIA_FLASHCARDS || {};
 const pdfQuestionsData = window.LINKIA_PDF_QUESTIONS || {};
 const historyKey = "linkiaQuizAttempts";
 
+// Cursos: lo de questions.js es 1º; lo de questions2.js es 2º.
+const courses = [
+  { id: 1, name: "1º curso", description: "Asignaturas del primer curso (exámenes de mayo)." },
+  { id: 2, name: "2º curso", description: "Asignaturas del segundo curso." },
+];
+data.subjects.forEach((subject) => { subject.course = subject.course || 1; });
+((window.LINKIA_QUIZ_DATA_2 || {}).subjects || []).forEach((subject) => {
+  subject.course = 2;
+  data.subjects.push(subject);
+});
+
 function escapeHtml(str) {
   return String(str ?? "")
     .replace(/&/g, "&amp;")
@@ -227,12 +238,54 @@ function renderHome() {
   state.route = "home";
   state.subject = null;
   state.quiz = null;
+  state.course = null;
   setHeader("Linkia Tests", "Autoevaluaciones");
   setScore();
 
   app.innerHTML = `
     <section class="grid">
+      ${courses
+        .map((course) => {
+          const subjects = data.subjects.filter((subject) => subject.course === course.id);
+          const questionCount = subjects.reduce((sum, subject) => sum + allQuestions(subject).length, 0);
+          return `
+            <article class="card">
+              <div>
+                <h2>${course.name}</h2>
+                <p>${course.description}</p>
+                <div class="meta-row">
+                  <span class="tag">${subjects.length} asignaturas</span>
+                  <span class="tag">${questionCount} preguntas</span>
+                </div>
+              </div>
+              <div class="actions">
+                <button class="primary" type="button" data-course="${course.id}">Entrar</button>
+              </div>
+            </article>
+          `;
+        })
+        .join("")}
+    </section>
+  `;
+
+  app.querySelectorAll("[data-course]").forEach((button) => {
+    button.addEventListener("click", () => renderCourse(Number(button.dataset.course)));
+  });
+}
+
+function renderCourse(courseId) {
+  const course = courses.find((item) => item.id === courseId);
+  state.route = "course";
+  state.course = courseId;
+  state.subject = null;
+  state.quiz = null;
+  setHeader(course.name, "Autoevaluaciones", true);
+  setScore();
+
+  app.innerHTML = `
+    <section class="grid">
       ${data.subjects
+        .filter((subject) => subject.course === courseId)
         .map((subject) => {
           const questionCount = allQuestions(subject).length;
           const examQuestionCount = allQuestions(subject, false).length;
@@ -240,7 +293,11 @@ function renderHome() {
             <article class="card">
               <div>
                 <h2>${subject.name}</h2>
-                <p>${subject.units.length} unidades disponibles para practicar.</p>
+                <p>${
+                  subject.units.length
+                    ? `${subject.units.length} unidades disponibles para practicar.`
+                    : "Todavía no hay preguntas. Se irán añadiendo."
+                }</p>
                 <div class="meta-row">
                   <span class="tag">${questionCount} preguntas</span>
                   <span class="tag">Examen final: ${Math.min(subject.finalExamSize, examQuestionCount)}</span>
@@ -312,14 +369,14 @@ function renderSubject(subject) {
       <article class="card card-final">
         <div>
           <h2>Examen final</h2>
-          <p>30 preguntas mezcladas, alternando unidades para repasar toda la asignatura.</p>
+          <p>${subject.finalExamSize} preguntas mezcladas, alternando unidades para repasar toda la asignatura.</p>
           <div class="meta-row">
             <span class="tag">${Math.min(subject.finalExamSize, examQuestionCount)} preguntas</span>
             <span class="tag">${regularUnitCount} unidades</span>
           </div>
         </div>
         <div class="actions">
-          <button class="primary" type="button" data-final-exam>Empezar examen</button>
+          <button class="primary" type="button" data-final-exam ${examQuestionCount ? "" : "disabled"}>Empezar examen</button>
         </div>
       </article>
       ${flashcardsData[subject.id] ? `
@@ -383,6 +440,7 @@ function renderSubject(subject) {
   `;
 
   app.querySelector("[data-final-exam]").addEventListener("click", () => {
+    if (!examQuestionCount) return;
     startQuiz(subject, {
       title: `Examen final · ${subject.name}`,
       label: "Examen final",
@@ -1011,7 +1069,8 @@ function renderPdfUnitList(subject) {
 
 backButton.addEventListener("click", () => {
   if (state.route === "home") return;
-  if (state.route === "subject") { renderHome(); return; }
+  if (state.route === "course") { renderHome(); return; }
+  if (state.route === "subject") { renderCourse(state.subject.course); return; }
   if (state.route === "tracking") { renderSubject(state.subject); return; }
   if (state.route === "flashcard-list") { renderSubject(state.subject); return; }
   if (state.route === "flashcard") { renderFlashcardList(state.subject); return; }
