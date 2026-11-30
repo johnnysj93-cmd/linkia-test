@@ -312,6 +312,44 @@ p {
   background: var(--danger-soft);
 }
 
+/* Opciones tachadas por el comodín 50:50 */
+.option.eliminated {
+  opacity: 0.35;
+  border-style: dashed;
+}
+
+.option.eliminated span:last-child {
+  text-decoration: line-through;
+}
+
+.lifeline-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.lifeline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lifeline-badge {
+  border-radius: 6px;
+  background: var(--brand-soft);
+  padding: 2px 7px;
+  color: var(--brand);
+  font-size: 0.8rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.lifeline-left {
+  font-size: 0.88rem;
+}
+
 .letter {
   display: inline-grid;
   width: 30px;

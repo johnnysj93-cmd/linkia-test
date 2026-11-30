@@ -2855,8 +2855,8 @@ window.LINKIA_QUIZ_DATA = {
                 },
                 {
                   "id": "c",
-                  "text": "realmd join",
-                  "explanation": "realmd join se utiliza en Linux para integrar el sistema en un dominio Active Directory, gestionando autenticación y configuración automáticamente."
+                  "text": "realm join",
+                  "explanation": "Correcto. «realm join» (del paquete realmd) une el equipo Linux a un dominio Active Directory y configura la autenticación automáticamente."
                 },
                 {
                   "id": "d",
@@ -2865,7 +2865,7 @@ window.LINKIA_QUIZ_DATA = {
                 }
               ],
               "correctOptionId": "c",
-              "source": "UT6 AUTOEVALUACION.docx"
+              "source": "UT6 AUTOEVALUACION.docx (corregida)"
             },
             {
               "id": "aso-ut6-donde se configuran los permisos de impresion en cups",
@@ -7066,27 +7066,27 @@ window.LINKIA_QUIZ_DATA = {
               "options": [
                 {
                   "id": "a",
-                  "text": "POST",
-                  "explanation": "No es un comando real. El comando mysqldump permite exportar la base de datos a un archivo, creando una copia de seguridad. El método POST envía los datos en el cuerpo de la petición, no visibles en la URL, siendo más adecuado para información sensible."
+                  "text": "mysqldump",
+                  "explanation": "Correcto. mysqldump exporta la base de datos a un archivo .sql, que sirve como copia de seguridad (ej.: mysqldump -u root -p tienda > tienda.sql)."
                 },
                 {
                   "id": "b",
-                  "text": "GET",
-                  "explanation": "No es comando estándar de MySQL. Los datos aparecen en la URL."
+                  "text": "mysqladmin",
+                  "explanation": "mysqladmin sirve para administrar el servidor (pararlo, ver su estado, cambiar contraseñas), no para hacer copias."
                 },
                 {
                   "id": "c",
-                  "text": "PUT",
-                  "explanation": "Se usa para actualizaciones en APIs, no formularios básicos."
+                  "text": "mysqlcheck",
+                  "explanation": "mysqlcheck comprueba y repara tablas, no hace copias de seguridad."
                 },
                 {
                   "id": "d",
-                  "text": "DELETE",
-                  "explanation": "No es sintaxis válida en MySQL. . ¿Qué método HTTP se utiliza preferentemente para enviar datos de formularios sensibles? Se usa para eliminar recursos, no para enviar formularios."
+                  "text": "mysqlshow",
+                  "explanation": "mysqlshow solo muestra las bases de datos, tablas y columnas que existen."
                 }
               ],
               "correctOptionId": "a",
-              "source": "UT6 IAW AUTOEVALUACION.docx"
+              "source": "UT6 IAW AUTOEVALUACION.docx (corregida)"
             },
             {
               "id": "iaw-ut6-que comando permite eliminar definitivamente un registro de ",
@@ -9875,27 +9875,27 @@ window.LINKIA_QUIZ_DATA = {
               "options": [
                 {
                   "id": "a",
-                  "text": "SMTP",
-                  "explanation": "Protocolo de correo electrónico."
+                  "text": "XPath y XQuery",
+                  "explanation": "Correcto. XPath selecciona nodos y XQuery hace consultas completas (FLWOR): son los lenguajes para consultar datos XML."
                 },
                 {
                   "id": "b",
-                  "text": "SOAP",
-                  "explanation": "XSLT transforma y DTD valida, no consultan. Usa XML, pero no es un estilo basado en HTTP de la misma forma que REST."
+                  "text": "XSLT y DTD",
+                  "explanation": "XSLT transforma XML y DTD valida su estructura, pero ninguno de los dos sirve para consultar."
                 },
                 {
                   "id": "c",
-                  "text": "REST",
-                  "explanation": "SQL es relacional y JSONPath es para JSON. XPath y XQuery son los lenguajes principales para consultar y acceder a datos en documentos XML. REST es un estilo arquitectónico que utiliza métodos HTTP (GET, POST, PUT, DELETE) y permite intercambiar datos en formatos como XML o JSON."
+                  "text": "SQL y JSONPath",
+                  "explanation": "SQL es para bases de datos relacionales y JSONPath para JSON, no para XML."
                 },
                 {
                   "id": "d",
-                  "text": "RPC",
-                  "explanation": "Son protocolos, no lenguajes de consulta. 8. ¿Qué estilo arquitectónico usa los métodos HTTP y puede transmitir datos en XML o JSON? Modelo de llamada remota, no estilo REST."
+                  "text": "SOAP y REST",
+                  "explanation": "Son formas de comunicar servicios web, no lenguajes de consulta."
                 }
               ],
-              "correctOptionId": "c",
-              "source": "UT5 AUTOEVALUACION.docx"
+              "correctOptionId": "a",
+              "source": "UT5 AUTOEVALUACION.docx (corregida)"
             },
             {
               "id": "lenguaje-marcas-ut5-que protocolo usa mensajes estructurados en formato xml con ",
@@ -10015,27 +10015,27 @@ window.LINKIA_QUIZ_DATA = {
               "options": [
                 {
                   "id": "a",
-                  "text": "HTTPS",
-                  "explanation": "Reduce tamaño, pero no acelera consultas. Protege la comunicación, pero no define seguridad dentro del mensaje SOAP."
+                  "text": "Indexación de caminos y valores",
+                  "explanation": "Correcto. Los índices permiten llegar rápido a partes concretas del XML, y así las consultas XPath/XQuery van mucho más rápidas."
                 },
                 {
                   "id": "b",
-                  "text": "WS-Security",
-                  "explanation": "La indexación de caminos y valores permite acceder más rápido a partes concretas del XML, mejorando mucho el rendimiento de las consultas (XPath/XQuery). WS-Security es el estándar específico para añadir seguridad a mensajes SOAP, incluyendo cifrado y firma digital."
+                  "text": "Comprimir los documentos",
+                  "explanation": "Reduce el tamaño, pero no hace que las consultas vayan más rápidas."
                 },
                 {
                   "id": "c",
-                  "text": "OAuth 2.0",
-                  "explanation": "No es una técnica estándar ni recomendable. Autorización, no cifrado de mensajes SOAP."
+                  "text": "Validar con XML Schema",
+                  "explanation": "Comprueba que el XML es correcto, pero no mejora la velocidad de las consultas."
                 },
                 {
                   "id": "d",
-                  "text": "XMLSchema",
-                  "explanation": "No mejora directamente el rendimiento de consultas. 9. ¿Qué estándar define mecanismos de seguridad como cifrado y firma digital en servicios SOAP? Validación de XML, no seguridad."
+                  "text": "Cifrar la conexión con HTTPS",
+                  "explanation": "Protege los datos en tránsito, pero no tiene que ver con la velocidad de las consultas."
                 }
               ],
-              "correctOptionId": "b",
-              "source": "UT5 AUTOEVALUACION.docx"
+              "correctOptionId": "a",
+              "source": "UT5 AUTOEVALUACION.docx (corregida)"
             },
             {
               "id": "lenguaje-marcas-ut5-excel-que estilo arquitectonico usa los metodos http y puede trans",
@@ -16367,27 +16367,27 @@ window.LINKIA_QUIZ_DATA = {
               "options": [
                 {
                   "id": "a",
-                  "text": "S/MIME",
-                  "explanation": "Descarga datos web, no correo específicamente. Fetchmail se utiliza para recoger correos de servidores remotos (POP/IMAP) y traerlos al servidor local. S/MIME permite firmar digitalmente y cifrar correos electrónicos, garantizando autenticidad e integridad."
+                  "text": "Fetchmail",
+                  "explanation": "Correcto. Fetchmail recoge el correo de servidores remotos (por POP o IMAP) y lo trae al servidor local."
                 },
                 {
                   "id": "b",
-                  "text": "SMTP",
-                  "explanation": "Protocolo de envío de correo."
+                  "text": "wget",
+                  "explanation": "Descarga archivos de la web, no correo."
                 },
                 {
                   "id": "c",
-                  "text": "DNS",
-                  "explanation": "Analiza rutas de red. Resolución de nombres."
+                  "text": "traceroute",
+                  "explanation": "Muestra la ruta que siguen los paquetes por la red."
                 },
                 {
                   "id": "d",
-                  "text": "HTTP",
-                  "explanation": "Muestra conexiones de red. 5. ¿Qué estándar permite firmar digitalmente un mensaje? Protocolo web."
+                  "text": "netstat",
+                  "explanation": "Muestra las conexiones de red abiertas."
                 }
               ],
               "correctOptionId": "a",
-              "source": "UT5 AUTOEVALUACION.docx"
+              "source": "UT5 AUTOEVALUACION.docx (corregida)"
             },
             {
               "id": "sri-ut5-que registro dns indica el servidor encargado de recibir el ",

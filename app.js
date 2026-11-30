@@ -1,8 +1,8 @@
 const data = window.LINKIA_QUIZ_DATA;
-const extraQuestions = window.LINKIA_EXTRA_QUESTIONS || {};
 const flashcardsData = window.LINKIA_FLASHCARDS || {};
 const pdfQuestionsData = window.LINKIA_PDF_QUESTIONS || {};
 const historyKey = "linkiaQuizAttempts";
+const LIFELINES_PER_QUIZ = 3; // comodines 50:50 por test
 
 // Cursos: lo de questions.js es 1º; lo de questions2.js es 2º.
 const courses = [
@@ -23,17 +23,6 @@ function escapeHtml(str) {
     .replace(/"/g, "&quot;");
 }
 
-data.subjects.forEach((subject) => {
-  const extras = extraQuestions[subject.id] || [];
-  if (!extras.length) return;
-  subject.units.push({
-    id: "extras",
-    title: "Preguntas extra",
-    extra: true,
-    questions: extras.map((item, index) => makeExtraQuestion(subject.id, item, index)),
-  });
-});
-
 const app = document.querySelector("#app");
 const pageTitle = document.querySelector("#pageTitle");
 const eyebrow = document.querySelector("#eyebrow");
@@ -53,27 +42,6 @@ const state = {
   flashcardIndex: 0,
   flashcardRevealed: false,
 };
-
-function makeExtraQuestion(subjectId, item, index) {
-  const labels = ["a", "b", "c", "d"];
-  const correctIndex = index % labels.length;
-  const answers = [...item.wrong];
-  answers.splice(correctIndex, 0, item.correct);
-  return {
-    id: `${subjectId}-extras-${index + 1}`,
-    question: item.question,
-    options: answers.map((text, answerIndex) => ({
-      id: labels[answerIndex],
-      text,
-      explanation:
-        answerIndex === correctIndex
-          ? item.explanation
-          : `Incorrecto. ${item.explanation}`,
-    })),
-    correctOptionId: labels[correctIndex],
-    source: "Preguntas extra · nivel 1º ASIR",
-  };
-}
 
 function loadAttempts() {
   try {
@@ -115,6 +83,7 @@ function saveCurrentAttempt() {
     failedReview: Boolean(state.quiz.failedReview),
     score: state.score,
     total: state.quiz.questions.length,
+    lifelinesUsed: state.quiz.lifelinesUsed || 0,
     answers: state.quiz.answers,
     wrong: state.quiz.answers.filter((answer) => !answer.correct),
   });
@@ -333,6 +302,10 @@ function renderSubject(subject) {
   const attempts = subjectAttempts(subject.id);
   const lastAttempt = attempts[attempts.length - 1];
   const failedQuestions = buildFailedQuestions(subject);
+  const pdfUnits = pdfQuestionsData[subject.id] || [];
+  const pdfCount = pdfUnits.reduce((sum, u) => sum + u.questions.length, 0);
+  const cardUnits = flashcardsData[subject.id] || [];
+  const cardCount = cardUnits.reduce((sum, u) => sum + u.cards.length, 0);
   app.innerHTML = `
     <section class="grid">
       <h2 class="group-title">Practicar</h2>
@@ -362,50 +335,32 @@ function renderSubject(subject) {
           <button class="primary" type="button" data-final-exam ${examQuestionCount ? "" : "disabled"}>Empezar examen</button>
         </div>
       </article>
-      ${pdfQuestionsData[subject.id] ? `
-        <article class="card card-pdf">
-          <div>
-            <h2>Preguntas PDF</h2>
-            <p>Tests de 30 preguntas por unidad basados en los apuntes de clase.</p>
-            <div class="meta-row">
-              <span class="tag">${pdfQuestionsData[subject.id].reduce((sum, u) => sum + u.questions.length, 0)} preguntas</span>
-              <span class="tag">${pdfQuestionsData[subject.id].length} unidades</span>
-            </div>
+      <article class="card card-pdf">
+        <div>
+          <h2>Preguntas PDF</h2>
+          <p>${pdfCount ? "Tests por unidad basados en los PDF del temario de clase." : "Todavía no hay preguntas de los PDF. Se irán añadiendo."}</p>
+          <div class="meta-row">
+            <span class="tag">${pdfCount} preguntas</span>
+            <span class="tag">${pdfUnits.length} unidades</span>
           </div>
-          <div class="actions">
-            <button class="secondary" type="button" data-pdf>Ver unidades</button>
+        </div>
+        <div class="actions">
+          <button class="secondary" type="button" data-pdf ${pdfCount ? "" : "disabled"}>Ver unidades</button>
+        </div>
+      </article>
+      <article class="card card-qa">
+        <div>
+          <h2>Preguntas y Respuestas</h2>
+          <p>${cardCount ? "Lee la pregunta, piensa la respuesta y compruébala. Ideal para repasar conceptos clave." : "Todavía no hay tarjetas de repaso. Se irán añadiendo."}</p>
+          <div class="meta-row">
+            <span class="tag">${cardCount} tarjetas</span>
+            <span class="tag">${cardUnits.length} unidades</span>
           </div>
-        </article>
-      ` : ""}
-      ${subject.units.some((u) => u.extra) ? `
-        <article class="card card-extra-nav">
-          <div>
-            <h2>Preguntas extra</h2>
-            <p>Preguntas fuera de temario para reforzar base técnica de 1º ASIR.</p>
-            <div class="meta-row">
-              <span class="tag">${subject.units.filter((u) => u.extra).reduce((sum, u) => sum + u.questions.length, 0)} preguntas</span>
-            </div>
-          </div>
-          <div class="actions">
-            <button class="secondary" type="button" data-extras>Practicar</button>
-          </div>
-        </article>
-      ` : ""}
-      ${flashcardsData[subject.id] ? `
-        <article class="card card-qa">
-          <div>
-            <h2>Preguntas y Respuestas</h2>
-            <p>Lee la pregunta, piensa la respuesta y compruébala. Ideal para repasar conceptos clave.</p>
-            <div class="meta-row">
-              <span class="tag">${flashcardsData[subject.id].reduce((sum, u) => sum + u.cards.length, 0)} tarjetas</span>
-              <span class="tag">${flashcardsData[subject.id].length} unidades</span>
-            </div>
-          </div>
-          <div class="actions">
-            <button class="secondary" type="button" data-qa>Repasar</button>
-          </div>
-        </article>
-      ` : ""}
+        </div>
+        <div class="actions">
+          <button class="secondary" type="button" data-qa ${cardCount ? "" : "disabled"}>Repasar</button>
+        </div>
+      </article>
       <h2 class="group-title">Tu progreso</h2>
       <article class="card card-tracking">
         <div>
@@ -467,35 +422,16 @@ function renderSubject(subject) {
     });
   });
 
-  const qaButton = app.querySelector("[data-qa]");
-  if (qaButton) {
-    qaButton.addEventListener("click", () => renderFlashcardList(subject));
-  }
+  app.querySelector("[data-qa]").addEventListener("click", () => {
+    if (cardCount) renderFlashcardList(subject);
+  });
 
-  const pdfButton = app.querySelector("[data-pdf]");
-  if (pdfButton) {
-    pdfButton.addEventListener("click", () => renderPdfUnitList(subject));
-  }
+  app.querySelector("[data-pdf]").addEventListener("click", () => {
+    if (pdfCount) renderPdfUnitList(subject);
+  });
 
   app.querySelector("[data-units]").addEventListener("click", () => renderUnitList(subject));
 
-  const extrasButton = app.querySelector("[data-extras]");
-  if (extrasButton) {
-    extrasButton.addEventListener("click", () => {
-      const extraUnits = subject.units.filter((u) => u.extra);
-      if (extraUnits.length === 1) {
-        const unit = extraUnits[0];
-        startQuiz(subject, {
-          title: `${subject.name} · ${unit.title}`,
-          label: "Preguntas extra",
-          questions: prepareQuestionsForPlay(unit.questions).map((q) => ({ ...q, unitId: unit.id, unitTitle: unit.title })),
-          final: false,
-        });
-      } else {
-        renderExtraList(subject);
-      }
-    });
-  }
 }
 
 function bestAttemptText(attempts) {
@@ -511,6 +447,7 @@ function startQuiz(subject, quiz) {
     ...quiz,
     questions: quiz.questions.map((question) => ({
       ...question,
+      usedLifeline: false,
       options: question.options.map((option) => ({ ...option })),
     })),
   };
@@ -520,6 +457,8 @@ function startQuiz(subject, quiz) {
   state.selectedOptionId = null;
   state.resultSaved = false;
   state.quiz.answers = [];
+  state.quiz.lifelinesLeft = LIFELINES_PER_QUIZ;
+  state.quiz.lifelinesUsed = 0;
   renderQuestion();
 }
 
@@ -553,6 +492,12 @@ function renderQuestion() {
           )
           .join("")}
       </div>
+      <div class="lifeline-row">
+        <button class="secondary lifeline" type="button" data-lifeline ${state.quiz.lifelinesLeft ? "" : "disabled"}>
+          <span class="lifeline-badge">50:50</span> Comodín
+        </button>
+        <span class="muted lifeline-left">${lifelineText(state.quiz.lifelinesLeft)}</span>
+      </div>
       <div id="feedbackSlot"></div>
       <p class="source">Fuente: ${escapeHtml(question.source)}</p>
     </section>
@@ -561,6 +506,35 @@ function renderQuestion() {
   app.querySelectorAll("[data-option]").forEach((button) => {
     button.addEventListener("click", () => answerQuestion(button.dataset.option));
   });
+  app.querySelector("[data-lifeline]").addEventListener("click", useLifeline);
+}
+
+function lifelineText(left) {
+  if (!left) return "No te quedan comodines en este test";
+  return left === 1 ? "Te queda 1 comodín en este test" : `Te quedan ${left} comodines en este test`;
+}
+
+// Comodín 50:50: tacha dos respuestas incorrectas al azar y deja la correcta y otra.
+function useLifeline() {
+  const question = currentQuestion();
+  if (state.answered || question.usedLifeline || !state.quiz.lifelinesLeft) return;
+  const wrongIds = question.options
+    .map((option) => option.id)
+    .filter((id) => id !== question.correctOptionId);
+  if (wrongIds.length < 2) return;
+  const removed = shuffle(wrongIds).slice(0, wrongIds.length - 1).slice(0, 2);
+  question.usedLifeline = true;
+  state.quiz.lifelinesLeft -= 1;
+  state.quiz.lifelinesUsed += 1;
+  removed.forEach((id) => {
+    const button = app.querySelector(`[data-option="${id}"]`);
+    button.disabled = true;
+    button.classList.add("eliminated");
+    button.setAttribute("aria-label", `${button.textContent.trim()} (descartada por el comodín)`);
+  });
+  const lifelineButton = app.querySelector("[data-lifeline]");
+  lifelineButton.disabled = true;
+  app.querySelector(".lifeline-left").textContent = lifelineText(state.quiz.lifelinesLeft);
 }
 
 function answerQuestion(optionId) {
@@ -583,8 +557,12 @@ function answerQuestion(optionId) {
     selected: `${selected.id.toUpperCase()}. ${selected.text}`,
     correctAnswer: `${correct.id.toUpperCase()}. ${correct.text}`,
     correct: isCorrect,
+    usedLifeline: Boolean(question.usedLifeline),
   });
   setScore(`${state.score}/${state.quiz.questions.length}`);
+
+  const lifelineButton = app.querySelector("[data-lifeline]");
+  if (lifelineButton) lifelineButton.disabled = true;
 
   app.querySelectorAll("[data-option]").forEach((button) => {
     button.disabled = true;
@@ -644,6 +622,11 @@ function renderResult() {
       }</p>
       <div class="result-number">${percent}%</div>
       <h2>${state.score} aciertos de ${total}</h2>
+      <p class="muted">${
+        state.quiz.lifelinesUsed
+          ? `Comodines 50:50 usados: ${state.quiz.lifelinesUsed} de ${LIFELINES_PER_QUIZ}`
+          : "Sin usar comodines"
+      }</p>
       <p>${resultMessage(percent)}</p>
       <div class="actions">
         <button class="primary" type="button" data-repeat>Repetir</button>
@@ -670,7 +653,7 @@ function renderResult() {
     startQuiz(state.subject, quiz);
   });
   app.querySelector("[data-subject-view]").addEventListener("click", () => renderSubject(state.subject));
-  app.querySelector("[data-home]").addEventListener("click", renderHome);
+  app.querySelector("[data-home]").addEventListener("click", () => renderCourse(state.subject.course));
 }
 
 function renderTracking(subject) {
@@ -685,7 +668,7 @@ function renderTracking(subject) {
     app.innerHTML = `
       <section class="result-panel">
         <h2>Aún no hay intentos</h2>
-        <p>Completa cualquier test de unidad, preguntas extra o examen final para empezar a ver tu evolución.</p>
+        <p>Completa cualquier test de unidad, de los PDF o el examen final para empezar a ver tu evolución.</p>
         <div class="actions">
           <button class="primary" type="button" data-subject-view>Volver a ${subject.name}</button>
         </div>
@@ -990,47 +973,6 @@ function renderUnitList(subject) {
   });
 }
 
-function renderExtraList(subject) {
-  state.route = "extra-list";
-  state.subject = subject;
-  state.quiz = null;
-  const extraUnits = subject.units.filter((u) => u.extra);
-  setHeader(subject.name, "Preguntas extra", true);
-  setScore();
-
-  app.innerHTML = `
-    <section class="grid">
-      ${extraUnits.map((unit) => `
-        <article class="card card-extra">
-          <div>
-            <h3>${unit.title}</h3>
-            <p>Preguntas fuera de temario para reforzar base técnica de 1º ASIR.</p>
-            <div class="meta-row">
-              <span class="tag">${unit.questions.length} preguntas</span>
-              <span class="tag tag-extra">Extra</span>
-            </div>
-          </div>
-          <div class="actions">
-            <button class="secondary" type="button" data-unit="${unit.id}">Practicar</button>
-          </div>
-        </article>
-      `).join("")}
-    </section>
-  `;
-
-  app.querySelectorAll("[data-unit]").forEach((button) => {
-    button.addEventListener("click", () => {
-      const unit = extraUnits.find((u) => u.id === button.dataset.unit);
-      startQuiz(subject, {
-        title: `${subject.name} · ${unit.title}`,
-        label: "Preguntas extra",
-        questions: prepareQuestionsForPlay(unit.questions).map((q) => ({ ...q, unitId: unit.id, unitTitle: unit.title })),
-        final: false,
-      });
-    });
-  });
-}
-
 function renderPdfUnitList(subject) {
   state.route = "pdf-list";
   state.subject = subject;
@@ -1079,7 +1021,6 @@ backButton.addEventListener("click", () => {
   if (state.route === "flashcard-list") { renderSubject(state.subject); return; }
   if (state.route === "flashcard") { renderFlashcardList(state.subject); return; }
   if (state.route === "unit-list") { renderSubject(state.subject); return; }
-  if (state.route === "extra-list") { renderSubject(state.subject); return; }
   if (state.route === "pdf-list") { renderSubject(state.subject); return; }
   renderSubject(state.subject);
 });

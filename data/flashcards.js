@@ -1,4 +1,488 @@
 window.LINKIA_FLASHCARDS = {
+  "aso": [
+    {
+      "id": "ut1",
+      "title": "UT1 · Fundamentos del Sistema Operativo",
+      "cards": [
+        { "q": "¿Función principal de un sistema operativo?", "a": "Gestionar los recursos y dar un entorno estable a las aplicaciones" },
+        { "q": "¿Mecanismo con el que un dispositivo avisa al procesador de que necesita atención?", "a": "Interrupción" },
+        { "q": "¿Componente que traduce direcciones virtuales a físicas?", "a": "MMU (Memory Management Unit)" },
+        { "q": "¿Técnica que permite usar más memoria de la que hay físicamente?", "a": "Memoria virtual" },
+        { "q": "¿Componente del SO que decide qué proceso usa la CPU y cuándo?", "a": "Planificador (scheduler)" },
+        { "q": "Política de planificación de Linux que reparte la CPU de forma «justa»:", "a": "CFS (Completely Fair Scheduler)" },
+        { "q": "Ejemplo de SO con kernel monolítico:", "a": "Linux" },
+        { "q": "Tipo de kernel que mezcla monolítico y microkernel:", "a": "Híbrido" },
+        { "q": "Ventaja principal de un microkernel:", "a": "Aislamiento y robustez ante fallos (drivers y servicios como procesos separados)" },
+        { "q": "Modo de operación con acceso total al hardware:", "a": "Modo kernel" },
+        { "q": "¿Qué hace el OOM killer en Linux?", "a": "Cierra procesos cuando falta memoria física" },
+        { "q": "Comando de Linux para ver el uso de memoria y caché:", "a": "free -h" },
+        { "q": "Licencia que obliga a publicar las modificaciones si redistribuyes binarios:", "a": "GPL" },
+        { "q": "Ejemplo de licencia permisiva:", "a": "MIT" },
+        { "q": "Herramienta de Windows para gestionar servicios:", "a": "services.msc" }
+      ]
+    },
+    {
+      "id": "ut2",
+      "title": "UT2 · Gestión Práctica de Procesos",
+      "cards": [
+        { "q": "¿Qué es un proceso?", "a": "Un programa en ejecución con su memoria y recursos asociados" },
+        { "q": "Diferencia entre proceso e hilo:", "a": "El proceso tiene su propio espacio de memoria; los hilos de un proceso lo comparten" },
+        { "q": "Estado de un proceso que espera un evento externo o E/S:", "a": "Bloqueado" },
+        { "q": "¿Qué es un proceso zombie?", "a": "Uno que ha terminado pero su padre no ha recogido su estado" },
+        { "q": "Proceso con PID 1 en Linux modernos:", "a": "systemd" },
+        { "q": "Comando para ver los estados R, S, D, T y Z de los procesos:", "a": "ps" },
+        { "q": "Señal que pide una terminación ordenada:", "a": "SIGTERM" },
+        { "q": "¿Qué hace la señal SIGSTOP?", "a": "Suspende (pausa) el proceso" },
+        { "q": "Comando para enviar señales a procesos por su nombre:", "a": "pkill" },
+        { "q": "Herramienta que traza las llamadas al sistema de un proceso:", "a": "strace" },
+        { "q": "Comando para ver las conexiones abiertas por los procesos:", "a": "lsof -i" },
+        { "q": "Comando para reiniciar un servicio con systemd:", "a": "systemctl restart <servicio>" },
+        { "q": "Comando que muestra cuánto tarda en arrancar cada unidad de systemd:", "a": "systemd-analyze blame" },
+        { "q": "Herramienta de Windows para listar procesos desde la consola:", "a": "tasklist" }
+      ]
+    },
+    {
+      "id": "ut3",
+      "title": "UT3 · Automatización y Planificación de Tareas",
+      "cards": [
+        { "q": "¿Qué es la idempotencia en un script?", "a": "Que ejecutarlo varias veces deja el mismo resultado, sin efectos indeseados" },
+        { "q": "Herramienta de Linux para programar tareas periódicas:", "a": "cron" },
+        { "q": "Comando de Linux para programar una tarea puntual (una sola vez):", "a": "at" },
+        { "q": "Herramienta gráfica de Windows para programar tareas:", "a": "Programador de tareas (Task Scheduler)" },
+        { "q": "Ventaja de los systemd timers frente a cron:", "a": "Registro integrado en el journal (trazabilidad)" },
+        { "q": "Archivo que define en systemd cómo se ejecuta un servicio:", "a": "Unit file .service" },
+        { "q": "Opción de Bash para detectar errores pronto en un script:", "a": "set -euo pipefail" },
+        { "q": "¿Para qué sirve flock en tareas programadas?", "a": "Evitar que la misma tarea se ejecute dos veces a la vez" },
+        { "q": "Ventaja principal de PowerShell frente a Bash:", "a": "Trabaja con objetos, no solo con texto" },
+        { "q": "Qué hay que evitar con las contraseñas en los scripts:", "a": "Escribirlas en texto plano dentro del script (hardcodear)" },
+        { "q": "Protocolo para sincronizar la hora entre sistemas:", "a": "NTP" },
+        { "q": "Política de systemd que evita reinicios infinitos de un servicio:", "a": "Restart=on-failure con límites de reintentos" },
+        { "q": "¿Qué es un dry-run?", "a": "Una prueba que simula el cambio sin aplicarlo, para validarlo antes" }
+      ]
+    },
+    {
+      "id": "ut4",
+      "title": "UT4 · Administración Remota",
+      "cards": [
+        { "q": "¿Qué define el principio de idempotencia?", "a": "Ejecutar lo mismo varias veces produce el mismo estado" },
+        { "q": "Ventaja de Ansible por ser agentless:", "a": "No hay que instalar agentes en los equipos gestionados" },
+        { "q": "Ventaja de Puppet frente a Ansible:", "a": "Modelo pull automático y reporting continuo" },
+        { "q": "Herramienta de Puppet para el reporting de cumplimiento:", "a": "PuppetDB" },
+        { "q": "¿Qué es un bastion host?", "a": "Un equipo intermedio y controlado por el que se accede a los servidores" },
+        { "q": "Mala práctica en un bastion host:", "a": "Permitir el acceso directo como root" },
+        { "q": "Elemento obligatorio en un bastion host:", "a": "Grabación de sesiones (session recording)" },
+        { "q": "Herramienta que registra en detalle la E/S de las sesiones:", "a": "tlog" },
+        { "q": "¿Para qué sirve un HSM o KMS?", "a": "Almacenar y gestionar claves criptográficas de forma segura" },
+        { "q": "¿Para qué sirve OCSP?", "a": "Consultar si un certificado está revocado" },
+        { "q": "Riesgo de WireGuard con AllowedIPs mal configurado:", "a": "Un peer puede reclamar rutas que no le corresponden" },
+        { "q": "¿Cómo se evita guardar secretos en los repositorios?", "a": "Usando un gestor como Vault que los inyecta al ejecutar" },
+        { "q": "¿Qué debe incluir un runbook?", "a": "Pasos reproducibles y criterios para verificar que ha ido bien" },
+        { "q": "Clave en un despliegue canary:", "a": "Vigilar las métricas antes de seguir desplegando" }
+      ]
+    },
+    {
+      "id": "ut5",
+      "title": "UT5 · Servicios de Directorio",
+      "cards": [
+        { "q": "Función principal de un servicio de directorio:", "a": "Ser el repositorio centralizado de identidades y políticas" },
+        { "q": "¿Qué identifica de forma única una entrada LDAP?", "a": "El DN (Distinguished Name)" },
+        { "q": "¿Qué define qué atributos y objectClasses existen en el directorio?", "a": "El esquema" },
+        { "q": "Protocolo para el Single Sign-On integrado con el directorio:", "a": "Kerberos" },
+        { "q": "Comando para hacer búsquedas en OpenLDAP:", "a": "ldapsearch" },
+        { "q": "Comando para comprobar con qué identidad has hecho el bind:", "a": "ldapwhoami" },
+        { "q": "Comando para generar contraseñas cifradas para LDAP:", "a": "slappasswd" },
+        { "q": "Comando para exportar toda la base LDAP a LDIF:", "a": "slapcat" },
+        { "q": "Comando para restaurar datos desde un LDIF:", "a": "slapadd" },
+        { "q": "Tipo de grupo LDAP que usa el atributo memberUid:", "a": "posixGroup" },
+        { "q": "Buena práctica con la cuenta de servicio (Bind DN):", "a": "Darle solo los permisos mínimos necesarios" },
+        { "q": "Comando PowerShell para unir un Windows a un dominio AD:", "a": "Add-Computer" },
+        { "q": "Opción de SSSD que obliga a usar certificados TLS:", "a": "ldap_tls_reqcert" },
+        { "q": "Mecanismo de OpenLDAP para registrar los cambios:", "a": "Overlay auditlog" }
+      ]
+    },
+    {
+      "id": "ut6",
+      "title": "UT6 · Servidores de Impresión",
+      "cards": [
+        { "q": "Función de un servidor de impresión:", "a": "Centralizar la gestión de impresoras y trabajos de impresión" },
+        { "q": "Arquitectura de los sistemas de impresión en red:", "a": "Cliente-servidor" },
+        { "q": "Sistema de impresión de Linux y macOS:", "a": "CUPS" },
+        { "q": "Archivo donde se configuran los permisos de CUPS:", "a": "/etc/cups/cupsd.conf" },
+        { "q": "Comando para listar las impresoras de CUPS:", "a": "lpstat -p" },
+        { "q": "Comando para cancelar un trabajo de impresión en Linux:", "a": "cancel <id-del-trabajo>" },
+        { "q": "Protocolo de impresión moderno sobre HTTP/HTTPS con TLS:", "a": "IPP" },
+        { "q": "Puerto de JetDirect (RAW):", "a": "9100" },
+        { "q": "Puerto tradicional de LPD:", "a": "515" },
+        { "q": "Protocolo que usa Windows para compartir impresoras:", "a": "SMB/CIFS" },
+        { "q": "Servicio de Windows a reiniciar si fallan las colas de impresión:", "a": "Spooler (Cola de impresión)" },
+        { "q": "Comando PowerShell para instalar el rol de servidor de impresión:", "a": "Install-WindowsFeature Print-Services -IncludeManagementTools" },
+        { "q": "Protocolo de Apple para imprimir desde móviles sin drivers:", "a": "AirPrint" },
+        { "q": "¿Qué es una impresora lógica?", "a": "Una cola que agrupa una o varias impresoras físicas" },
+        { "q": "Comando para unir un Linux a un dominio Active Directory:", "a": "realm join (del paquete realmd)" }
+      ]
+    },
+    {
+      "id": "ut7",
+      "title": "UT7 · Scripting y Automatización Avanzada",
+      "cards": [
+        { "q": "Objetivo del scripting en administración de sistemas:", "a": "Automatizar tareas repetitivas y reducir errores humanos" },
+        { "q": "¿Qué mejora un script modular?", "a": "La mantenibilidad y la reutilización del código" },
+        { "q": "¿Cómo se depura un script Bash mostrando cada comando?", "a": "bash -x script.sh" },
+        { "q": "Herramienta que analiza scripts Bash y detecta errores:", "a": "ShellCheck" },
+        { "q": "Elemento para encapsular tareas reutilizables en un script:", "a": "Funciones" },
+        { "q": "Bucle de Bash que repite mientras se cumpla una condición:", "a": "while" },
+        { "q": "Estructura condicional de Bash para varios casos:", "a": "case" },
+        { "q": "Comando de Bash para buscar texto en archivos:", "a": "grep" },
+        { "q": "Estructura de PowerShell para manejar errores:", "a": "try / catch / finally" },
+        { "q": "Cmdlet para listar los servicios en PowerShell:", "a": "Get-Service" },
+        { "q": "Plataforma en la que se basa PowerShell:", "a": ".NET" },
+        { "q": "Lenguaje que destaca para automatización avanzada y APIs:", "a": "Python" },
+        { "q": "Lenguaje de los pipelines de Jenkins:", "a": "Groovy" }
+      ]
+    }
+  ],
+  "iaw": [
+    {
+      "id": "ut1",
+      "title": "UT1 · Entorno de Desarrollo Web",
+      "cards": [
+        { "q": "Lenguaje que se ejecuta en el lado cliente:", "a": "JavaScript" },
+        { "q": "Lenguaje que se ejecuta en el lado servidor:", "a": "PHP" },
+        { "q": "Protocolo de las peticiones web entre cliente y servidor:", "a": "HTTP" },
+        { "q": "¿Qué protege HTTPS?", "a": "Cifra la comunicación con certificados SSL/TLS" },
+        { "q": "¿Qué significa el código HTTP 404?", "a": "Recurso no encontrado" },
+        { "q": "¿Qué es localhost?", "a": "Tu propio equipo, donde corre el servidor local" },
+        { "q": "Comando para instalar Apache en Ubuntu:", "a": "sudo apt install apache2" },
+        { "q": "Paquete que permite a Apache procesar PHP:", "a": "libapache2-mod-php" },
+        { "q": "Archivo de configuración de PHP:", "a": "php.ini" },
+        { "q": "¿Para qué sirve phpinfo.php?", "a": "Muestra la información y configuración de PHP" },
+        { "q": "Archivo de Apache para reglas de acceso por carpeta:", "a": ".htaccess" },
+        { "q": "Herramienta de XAMPP para gestionar bases de datos:", "a": "phpMyAdmin" },
+        { "q": "Comando para entrar en la consola de MySQL en Linux:", "a": "sudo mysql" },
+        { "q": "Diferencia principal entre Apache y Nginx:", "a": "Nginx usa un modelo asíncrono basado en eventos" }
+      ]
+    },
+    {
+      "id": "ut2",
+      "title": "UT2 · CMS: Instalación y Gestión",
+      "cards": [
+        { "q": "¿Qué es un CMS?", "a": "Una aplicación web para crear y gestionar contenidos sin programar" },
+        { "q": "¿Qué es LAMP?", "a": "Linux, Apache, MySQL y PHP" },
+        { "q": "Archivo de WordPress con los datos de conexión a la base de datos:", "a": "wp-config.php" },
+        { "q": "Carpeta de WordPress donde están los temas:", "a": "/wp-content/themes/" },
+        { "q": "Carpeta de Joomla con la parte de administración:", "a": "/administrator/" },
+        { "q": "Rol de WordPress con control total:", "a": "Administrador" },
+        { "q": "Comando para exportar una base de datos MySQL desde la terminal:", "a": "mysqldump" },
+        { "q": "¿Qué hay que hacer antes de actualizar un CMS?", "a": "Una copia de seguridad completa" },
+        { "q": "¿Qué es un backup incremental?", "a": "Una copia solo de lo que ha cambiado desde la última copia" },
+        { "q": "¿Para qué sirve un WAF?", "a": "Proteger la web de ataques como inyección SQL o XSS" },
+        { "q": "¿Qué es 2FA?", "a": "Autenticación en dos pasos: una verificación extra además de la contraseña" },
+        { "q": "Qué mejora el rendimiento de un CMS en producción:", "a": "Caché y compresión GZIP" },
+        { "q": "Licencia que garantiza las cuatro libertades del software libre:", "a": "GPL" }
+      ]
+    },
+    {
+      "id": "ut3",
+      "title": "UT3 · Administración de WordPress",
+      "cards": [
+        { "q": "Estrategia de copias 3-2-1:", "a": "3 copias, en 2 tipos de soporte, 1 fuera del sitio" },
+        { "q": "¿Cómo se comprueba la integridad de un backup?", "a": "Verificando su hash o firma digital" },
+        { "q": "Plugin de WordPress para copias automáticas:", "a": "UpdraftPlus" },
+        { "q": "¿Qué es un tema hijo (child theme)?", "a": "Un tema que hereda el diseño y funciones de un tema principal" },
+        { "q": "Archivo de los temas de bloques con estilos y tipografías:", "a": "theme.json" },
+        { "q": "¿Qué tienen de especial los mu-plugins?", "a": "No se pueden desactivar desde el panel" },
+        { "q": "¿Qué es un Custom Post Type (CPT)?", "a": "Un tipo de contenido personalizado con su propia estructura" },
+        { "q": "¿Para qué sirve robots.txt?", "a": "Indica a los buscadores qué partes de la web pueden rastrear" },
+        { "q": "Formato nativo de exportación de WordPress:", "a": "WXR (WordPress eXtended RSS)" },
+        { "q": "Formato ideal para importar usuarios o productos:", "a": "CSV" },
+        { "q": "Modelo de permisos de WordPress:", "a": "RBAC (control de acceso basado en roles)" },
+        { "q": "Herramienta de WordPress que revisa el estado técnico del sitio:", "a": "Salud del sitio (Site Health)" },
+        { "q": "¿Qué es el principio de privilegio mínimo?", "a": "Dar a cada usuario solo los permisos que necesita" }
+      ]
+    },
+    {
+      "id": "ut4",
+      "title": "UT4 · Aplicaciones Web de Ofimática (SaaS)",
+      "cards": [
+        { "q": "¿Qué es el modelo SaaS?", "a": "Software gestionado por el proveedor y usado a través de Internet" },
+        { "q": "Ventaja principal de la ofimática web:", "a": "Acceso desde cualquier sitio y colaboración en tiempo real" },
+        { "q": "Inconveniente principal de la ofimática web:", "a": "Depende de la conexión a Internet" },
+        { "q": "¿Qué es el hardening?", "a": "Reducir vulnerabilidades quitando servicios y funciones innecesarios" },
+        { "q": "¿Para qué sirve un sistema DLP?", "a": "Evitar la fuga o pérdida de información sensible" },
+        { "q": "Cifrado en tránsito:", "a": "Protege los datos mientras viajan entre cliente y servidor" },
+        { "q": "Cifrado en reposo:", "a": "Protege los datos mientras están guardados en el servidor" },
+        { "q": "Protocolo habitual de autenticación centralizada en la web:", "a": "SAML" },
+        { "q": "Factor clave en una autenticación segura:", "a": "MFA (autenticación multifactor)" },
+        { "q": "¿Qué define una política de retención?", "a": "Cuánto tiempo se guardan los archivos y sus versiones" },
+        { "q": "¿Para qué sirve eDiscovery?", "a": "Localizar y conservar evidencias digitales para auditorías" },
+        { "q": "Fases de un plan de respuesta ante incidentes:", "a": "Detección, contención, erradicación, recuperación y lecciones aprendidas" },
+        { "q": "Cómo exige el RGPD que se traten los datos personales:", "a": "De forma lícita, leal y transparente" }
+      ]
+    },
+    {
+      "id": "ut5",
+      "title": "UT5 · PHP, MySQL y Seguridad Web",
+      "cards": [
+        { "q": "Etiqueta para meter código PHP dentro de HTML:", "a": "<?php ... ?>" },
+        { "q": "Operador de PHP para concatenar cadenas:", "a": ". (punto)" },
+        { "q": "¿Cómo se define una constante en PHP?", "a": "define(\"NOMBRE\", \"valor\");" },
+        { "q": "Método para enviar datos confidenciales desde un formulario:", "a": "POST" },
+        { "q": "Variable superglobal que recibe los datos enviados por POST:", "a": "$_POST" },
+        { "q": "Función que inicia una sesión en PHP:", "a": "session_start()" },
+        { "q": "Función que destruye una sesión:", "a": "session_destroy()" },
+        { "q": "Parámetro de php.ini con la vida máxima de una sesión:", "a": "session.gc_maxlifetime" },
+        { "q": "¿Cómo se evita la fijación de sesión?", "a": "Regenerando el ID de sesión después del login" },
+        { "q": "Vulnerabilidad que inyecta código malicioso en una página a través de un formulario:", "a": "XSS (Cross-Site Scripting)" },
+        { "q": "Función de PHP que convierte caracteres especiales en entidades HTML:", "a": "htmlspecialchars()" },
+        { "q": "Función de PHP para crear un hash seguro de contraseña:", "a": "password_hash()" },
+        { "q": "Protocolo para enviar credenciales de forma segura:", "a": "HTTPS" }
+      ]
+    },
+    {
+      "id": "ut6",
+      "title": "UT6 · Aplicaciones Web con Bases de Datos",
+      "cards": [
+        { "q": "Elemento que identifica de forma única cada registro:", "a": "Clave primaria" },
+        { "q": "¿Para qué sirve una clave foránea?", "a": "Para relacionar registros de tablas distintas" },
+        { "q": "Sentencia SQL para crear una base de datos:", "a": "CREATE DATABASE" },
+        { "q": "Sentencia SQL para consultar datos:", "a": "SELECT" },
+        { "q": "Sentencia SQL para modificar un registro:", "a": "UPDATE" },
+        { "q": "Sentencia SQL para borrar un registro:", "a": "DELETE" },
+        { "q": "Comando de MySQL para hacer una copia de seguridad:", "a": "mysqldump" },
+        { "q": "Extensión de PHP recomendada para conectar a MySQL de forma segura:", "a": "PDO (PHP Data Objects)" },
+        { "q": "¿Qué evita la inyección SQL separando datos y consulta?", "a": "Las consultas preparadas" },
+        { "q": "Estructura de PHP para capturar errores:", "a": "try / catch" },
+        { "q": "Configuración de producción para no mostrar errores al usuario:", "a": "display_errors = Off" },
+        { "q": "Comando SQL para ver cómo se ejecuta una consulta y su rendimiento:", "a": "EXPLAIN" },
+        { "q": "Herramienta para simular muchos usuarios y medir el rendimiento web:", "a": "Apache JMeter" }
+      ]
+    }
+  ],
+  "lenguaje-marcas": [
+    {
+      "id": "ut1",
+      "title": "UT1 · XML y Lenguajes de Marcas",
+      "cards": [
+        { "q": "¿Qué es un lenguaje de marcas?", "a": "Uno que define la estructura y el significado del contenido con etiquetas" },
+        { "q": "Antecesor histórico de XML y HTML:", "a": "SGML" },
+        { "q": "¿Cuándo está «bien formado» un XML?", "a": "Cuando sus etiquetas están bien anidadas y cerradas" },
+        { "q": "¿Cuándo es «válido» un XML?", "a": "Cuando además cumple las reglas de su esquema (DTD o XSD)" },
+        { "q": "¿Cuántos elementos raíz tiene un XML?", "a": "Uno solo, que contiene a todos los demás" },
+        { "q": "¿Qué es un atributo en XML?", "a": "Información extra del elemento en forma nombre=\"valor\"" },
+        { "q": "¿Para qué sirven los espacios de nombres (namespaces)?", "a": "Para evitar choques entre etiquetas de vocabularios distintos" },
+        { "q": "Extensión de los esquemas XML:", "a": ".xsd" },
+        { "q": "Lenguaje para seleccionar nodos de un XML:", "a": "XPath" },
+        { "q": "Lenguaje para transformar XML en otros formatos:", "a": "XSLT" },
+        { "q": "Diferencia principal entre HTML y XML:", "a": "HTML tolera errores; XML exige que todo sea correcto" },
+        { "q": "JSON frente a XML:", "a": "JSON es más ligero y muy usado en APIs" },
+        { "q": "Editor profesional de XML:", "a": "Oxygen XML Editor" }
+      ]
+    },
+    {
+      "id": "ut2",
+      "title": "UT2 · HTML5, CSS y Sindicación",
+      "cards": [
+        { "q": "¿Qué indica <!DOCTYPE html>?", "a": "Que el documento es HTML5" },
+        { "q": "Metaetiqueta para la codificación UTF-8:", "a": "<meta charset=\"UTF-8\">" },
+        { "q": "Atributo que define el idioma de la página:", "a": "lang" },
+        { "q": "Etiqueta de un enlace en HTML:", "a": "<a>" },
+        { "q": "Etiqueta para insertar una imagen:", "a": "<img>" },
+        { "q": "Atributo de <img> que describe la imagen (accesibilidad):", "a": "alt" },
+        { "q": "Elemento HTML que agrupa contenido de un mismo tema:", "a": "<section>" },
+        { "q": "Diferencia entre HTML y XHTML:", "a": "XHTML es más estricto y sigue las reglas de XML" },
+        { "q": "Propiedad CSS del espacio entre el contenido y el borde:", "a": "padding" },
+        { "q": "Sintaxis de un comentario en CSS:", "a": "/* comentario */" },
+        { "q": "Modelo CSS para colocar elementos en una sola dirección:", "a": "Flexbox" },
+        { "q": "Modelo CSS para filas y columnas (dos dimensiones):", "a": "Grid" },
+        { "q": "Framework CSS con rejilla de 12 columnas:", "a": "Bootstrap" },
+        { "q": "Formato de sindicación con <channel> e <item>:", "a": "RSS" },
+        { "q": "Etiqueta que identifica de forma única una entrada RSS:", "a": "<guid>" },
+        { "q": "Formato de sindicación más flexible que RSS:", "a": "Atom" }
+      ]
+    },
+    {
+      "id": "ut3",
+      "title": "UT3 · Validación y Transformación (DTD, XSD, XSLT)",
+      "cards": [
+        { "q": "¿Para qué sirve una DTD?", "a": "Define la estructura y los elementos permitidos en un XML" },
+        { "q": "¿Qué significa XSD?", "a": "XML Schema Definition" },
+        { "q": "Ventaja de XSD frente a DTD:", "a": "Permite tipos de datos y restricciones" },
+        { "q": "Etiqueta XSD para definir un elemento:", "a": "<xs:element>" },
+        { "q": "Atributo XSD para el número mínimo de apariciones:", "a": "minOccurs" },
+        { "q": "Lenguaje que valida reglas lógicas (de negocio) con XPath:", "a": "Schematron" },
+        { "q": "Combinación para validar estructura y reglas lógicas:", "a": "XSD + Schematron" },
+        { "q": "¿Qué significa XSLT?", "a": "Extensible Stylesheet Language Transformations" },
+        { "q": "Elemento XSLT que define una plantilla:", "a": "<xsl:template>" },
+        { "q": "Elemento XSLT que aplica las plantillas:", "a": "<xsl:apply-templates>" },
+        { "q": "Elemento XSLT para recorrer nodos repetidos:", "a": "<xsl:for-each>" },
+        { "q": "Elemento XSLT para poner una condición:", "a": "<xsl:if>" },
+        { "q": "Elemento XSLT que define el formato de salida:", "a": "<xsl:output>" },
+        { "q": "Qué puede generar una transformación XSLT:", "a": "HTML, XML o texto plano" }
+      ]
+    },
+    {
+      "id": "ut4",
+      "title": "UT4 · Almacenamiento y Consulta de XML (XPath, XQuery)",
+      "cards": [
+        { "q": "¿Qué es XPath?", "a": "Un lenguaje para navegar por un XML y seleccionar nodos" },
+        { "q": "Operador XPath que selecciona todos los descendientes:", "a": "//" },
+        { "q": "¿Qué significa XQuery?", "a": "XML Query Language" },
+        { "q": "¿Qué significa FLWOR?", "a": "For, Let, Where, Order by, Return" },
+        { "q": "Cláusula de XQuery que filtra resultados:", "a": "where" },
+        { "q": "Cláusula de XQuery que ordena resultados:", "a": "order by" },
+        { "q": "Cláusula de XQuery que devuelve el resultado:", "a": "return" },
+        { "q": "¿Qué es una base de datos nativa XML (NXD)?", "a": "Una base de datos pensada para guardar y consultar documentos XML" },
+        { "q": "Ventaja de una NXD frente a una relacional:", "a": "Guarda y consulta XML directamente, sin convertirlo a tablas" },
+        { "q": "¿Qué es la conversión XML-relacional?", "a": "Pasar la estructura de un XML a tablas de una base de datos relacional" },
+        { "q": "Extensión de SQL para combinar datos XML y relacionales:", "a": "SQL/XML" },
+        { "q": "¿Para qué sirve la indexación en una base de datos XML?", "a": "Para acelerar las búsquedas" },
+        { "q": "¿Qué es la serialización XML?", "a": "Convertir el XML en una secuencia de bytes para guardarlo o enviarlo" }
+      ]
+    },
+    {
+      "id": "ut5",
+      "title": "UT5 · Integración de Sistemas (SOAP, REST, EAI)",
+      "cards": [
+        { "q": "Protocolo con mensajes XML de encabezado y cuerpo:", "a": "SOAP" },
+        { "q": "Estándar de seguridad (cifrado y firma) para SOAP:", "a": "WS-Security" },
+        { "q": "Estilo que usa los métodos HTTP y envía XML o JSON:", "a": "REST" },
+        { "q": "Ventaja de JSON frente a XML en integraciones web:", "a": "Es más ligero y rápido de procesar" },
+        { "q": "Formato binario con esquemas en archivos .proto:", "a": "Protocol Buffers" },
+        { "q": "Lenguaje para orquestar servicios web:", "a": "BPEL" },
+        { "q": "¿Qué hacen las plataformas EAI?", "a": "Comunican sistemas distintos transformando y orquestando los datos" },
+        { "q": "Componente que centraliza las peticiones a los microservicios:", "a": "API Gateway" },
+        { "q": "¿Qué es un pipeline de integración?", "a": "Un flujo automático de validación, transformación y despliegue" },
+        { "q": "¿Qué es CI/CD?", "a": "Integración y despliegue continuos" },
+        { "q": "Herramienta para probar servicios web y validar esquemas:", "a": "SoapUI" },
+        { "q": "Herramienta para pasar XML a JSON con plantillas:", "a": "XSLT 3.0" },
+        { "q": "Lenguajes para consultar bases de datos XML:", "a": "XPath y XQuery" },
+        { "q": "Técnica para acelerar las consultas en bases de datos XML:", "a": "Indexación" }
+      ]
+    }
+  ],
+  "sgbd": [
+    {
+      "id": "ut1",
+      "title": "UT1 · Instalación de SGBD",
+      "cards": [
+        { "q": "Tipo de base de datos que es MongoDB:", "a": "Documental (NoSQL)" },
+        { "q": "Caso típico de base de datos relacional:", "a": "Un sistema de gestión académica" },
+        { "q": "Puerto por defecto de PostgreSQL:", "a": "5432" },
+        { "q": "Puerto por defecto de MySQL:", "a": "3306" },
+        { "q": "Comando para iniciar MySQL en Linux:", "a": "sudo systemctl start mysql" },
+        { "q": "¿Qué significa que un servicio esté «habilitado» en Linux?", "a": "Que arranca automáticamente con el sistema" },
+        { "q": "Herramienta para instalar MySQL en Windows:", "a": "MySQL Installer" },
+        { "q": "Ruta típica del log de errores de MySQL en Linux:", "a": "/var/log/mysql/error.log" },
+        { "q": "¿Qué hay que hacer después de cambiar la configuración del SGBD?", "a": "Reiniciar el servicio" },
+        { "q": "¿Qué hace el motor de almacenamiento?", "a": "Gestionar cómo se guardan físicamente los datos" },
+        { "q": "Objetivo del módulo de recuperación de un SGBD:", "a": "Recuperar los datos tras un fallo" },
+        { "q": "Propiedades ACID de las transacciones:", "a": "Atomicidad, Consistencia, Aislamiento (Isolation) y Durabilidad" },
+        { "q": "Qué destaca de PostgreSQL:", "a": "Funciones definidas por el usuario y extensiones" }
+      ]
+    },
+    {
+      "id": "ut2",
+      "title": "UT2 · Configuración de SGBD",
+      "cards": [
+        { "q": "Archivo de configuración de MySQL en Linux:", "a": "my.cnf" },
+        { "q": "Parámetro de MySQL con la carpeta de los datos:", "a": "datadir" },
+        { "q": "Parámetro que indica desde qué IP acepta conexiones el servidor:", "a": "bind-address" },
+        { "q": "Parámetro de MySQL con el tiempo máximo de inactividad de una conexión:", "a": "wait_timeout" },
+        { "q": "Parámetro de PostgreSQL con el máximo de conexiones simultáneas:", "a": "max_connections" },
+        { "q": "Archivo de PostgreSQL que define quién se puede conectar:", "a": "pg_hba.conf" },
+        { "q": "Log de MySQL con todas las transacciones (permite replicación):", "a": "Binary log (binlog)" },
+        { "q": "Log de MySQL que registra las consultas lentas:", "a": "Slow query log" },
+        { "q": "Comando para parar MySQL desde la consola:", "a": "mysqladmin shutdown" },
+        { "q": "Comando para iniciar PostgreSQL en Linux:", "a": "systemctl start postgresql" },
+        { "q": "Cómo se arranca o para SQL Server en Windows:", "a": "net start / net stop MSSQLSERVER" },
+        { "q": "Puerto por defecto de Oracle Database:", "a": "1521" },
+        { "q": "Qué cifra la conexión entre cliente y servidor:", "a": "SSL/TLS" },
+        { "q": "Qué hacer antes de tocar un archivo de configuración:", "a": "Una copia de seguridad del archivo" },
+        { "q": "Herramienta gráfica habitual para MySQL:", "a": "MySQL Workbench" }
+      ]
+    },
+    {
+      "id": "ut3",
+      "title": "UT3 · Control de Accesos y Privilegios",
+      "cards": [
+        { "q": "Sentencia para crear un usuario en MySQL:", "a": "CREATE USER" },
+        { "q": "Sentencia para borrar un usuario:", "a": "DROP USER" },
+        { "q": "Sentencia para dar permisos:", "a": "GRANT" },
+        { "q": "Sentencia para quitar permisos:", "a": "REVOKE" },
+        { "q": "Comando para ver los permisos de un usuario en MySQL:", "a": "SHOW GRANTS" },
+        { "q": "¿Para qué sirve FLUSH PRIVILEGES?", "a": "Recarga los privilegios desde las tablas del sistema" },
+        { "q": "Sentencia para crear un rol en MySQL:", "a": "CREATE ROLE" },
+        { "q": "¿Cómo se asigna un rol a un usuario?", "a": "GRANT rol TO usuario" },
+        { "q": "¿Qué es un rol?", "a": "Un grupo de privilegios que se asigna de una vez" },
+        { "q": "Modelo de acceso basado en roles:", "a": "RBAC" },
+        { "q": "En el modelo DAC, ¿quién decide los accesos?", "a": "El propietario del objeto" },
+        { "q": "¿Para qué sirve una vista en seguridad?", "a": "Para dar acceso solo a ciertas filas o columnas" },
+        { "q": "¿Qué es un sinónimo?", "a": "Un nombre alternativo para una tabla o vista" },
+        { "q": "Ley española de protección de datos:", "a": "Ley Orgánica 3/2018 (LOPDGDD)" }
+      ]
+    },
+    {
+      "id": "ut4",
+      "title": "UT4 · PL/SQL: Procedimientos, Funciones y Triggers",
+      "cards": [
+        { "q": "Diferencia entre función y procedimiento:", "a": "La función siempre devuelve un valor; el procedimiento no tiene por qué" },
+        { "q": "Bloque PL/SQL que no se guarda en la base de datos:", "a": "Bloque anónimo" },
+        { "q": "Sentencia que confirma una transacción:", "a": "COMMIT" },
+        { "q": "Sentencia que deshace una transacción:", "a": "ROLLBACK" },
+        { "q": "Propiedad ACID de «todo o nada»:", "a": "Atomicidad" },
+        { "q": "Sección de PL/SQL que captura los errores:", "a": "EXCEPTION" },
+        { "q": "Instrucción para lanzar un error personalizado:", "a": "RAISE" },
+        { "q": "Ejemplo de excepción predefinida:", "a": "ZERO_DIVIDE" },
+        { "q": "Eventos que disparan un trigger DML:", "a": "INSERT, UPDATE o DELETE" },
+        { "q": "Cláusula que indica cuándo se ejecuta un trigger:", "a": "BEFORE o AFTER" },
+        { "q": "Trigger que se ejecuta una sola vez por sentencia:", "a": "De nivel de sentencia (statement-level)" },
+        { "q": "Cómo se accede al valor anterior y al nuevo en un trigger de fila:", "a": ":OLD y :NEW" },
+        { "q": "Estructura para elegir entre varias alternativas:", "a": "CASE" },
+        { "q": "Bucle que repite mientras se cumpla una condición:", "a": "WHILE LOOP" }
+      ]
+    },
+    {
+      "id": "ut5",
+      "title": "UT5 · Monitorización y Optimización",
+      "cards": [
+        { "q": "Objetivo de la monitorización de un SGBD:", "a": "Detectar fallos y optimizar antes de que afecten al servicio" },
+        { "q": "Inconveniente de crear demasiados índices:", "a": "Ocupan disco y ralentizan las escrituras" },
+        { "q": "Sentencia para crear un índice en MySQL:", "a": "CREATE INDEX idx_email ON usuarios(email);" },
+        { "q": "Tipo de índice ideal para búsquedas por igualdad:", "a": "Hash" },
+        { "q": "Cláusula que obliga a MySQL a usar un índice:", "a": "FORCE INDEX" },
+        { "q": "Motor de MySQL para operaciones transaccionales:", "a": "InnoDB" },
+        { "q": "Comando de PostgreSQL que mide el coste real de una consulta:", "a": "EXPLAIN ANALYZE" },
+        { "q": "Herramienta de Oracle para ver el plan de ejecución:", "a": "EXPLAIN PLAN" },
+        { "q": "Vista de PostgreSQL con las consultas activas:", "a": "pg_stat_activity" },
+        { "q": "Vistas de Oracle con el rendimiento en tiempo real:", "a": "Vistas V$" },
+        { "q": "Comando de MySQL con las métricas del servidor:", "a": "SHOW STATUS" },
+        { "q": "Parámetro de PostgreSQL con la memoria por consulta:", "a": "work_mem" },
+        { "q": "Técnica para dividir los datos por rangos de fechas:", "a": "Particionado" },
+        { "q": "Herramientas de monitorización con alertas:", "a": "Nagios y Zabbix" }
+      ]
+    },
+    {
+      "id": "ut6",
+      "title": "UT6 · Bases de Datos Distribuidas y Replicación",
+      "cards": [
+        { "q": "¿Qué es una base de datos distribuida?", "a": "Datos repartidos en varios nodos coordinados" },
+        { "q": "Ventaja principal de una base de datos distribuida:", "a": "Más disponibilidad y rendimiento" },
+        { "q": "Base de datos distribuida homogénea:", "a": "Todos los nodos usan el mismo SGBD" },
+        { "q": "Fragmentación horizontal:", "a": "Reparte las filas de una tabla" },
+        { "q": "Fragmentación vertical:", "a": "Reparte las columnas de una tabla" },
+        { "q": "Objetivo principal de la replicación:", "a": "Más redundancia y disponibilidad" },
+        { "q": "Función del nodo maestro:", "a": "Recibir las escrituras y replicar los cambios" },
+        { "q": "Función del nodo esclavo:", "a": "Recibir y aplicar los cambios del maestro" },
+        { "q": "Replicación síncrona:", "a": "Confirma la transacción cuando los esclavos responden" },
+        { "q": "Replicación asíncrona:", "a": "Confirma la transacción sin esperar a los esclavos" },
+        { "q": "¿Para qué sirve el Two-Phase Commit (2PC)?", "a": "Garantizar la coherencia de las transacciones distribuidas" },
+        { "q": "¿Qué añade el Three-Phase Commit (3PC)?", "a": "Una fase extra para evitar bloqueos" },
+        { "q": "¿Qué es el failover?", "a": "Pasar automáticamente al nodo secundario si cae el maestro" },
+        { "q": "¿Para qué sirve el heartbeat?", "a": "Detectar nodos caídos con señales periódicas" },
+        { "q": "¿Qué es un backup en caliente?", "a": "Una copia hecha con la base de datos en marcha" }
+      ]
+    }
+  ],
   "sri": [
     {
       "id": "ut1",
