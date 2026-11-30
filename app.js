@@ -335,6 +335,78 @@ function renderSubject(subject) {
   const failedQuestions = buildFailedQuestions(subject);
   app.innerHTML = `
     <section class="grid">
+      <h2 class="group-title">Practicar</h2>
+      <article class="card card-units">
+        <div>
+          <h2>Autoevaluaciones</h2>
+          <p>Tests por unidad con corrección y explicación inmediata.</p>
+          <div class="meta-row">
+            <span class="tag">${subject.units.filter((u) => !u.extra).reduce((sum, u) => sum + u.questions.length, 0)} preguntas</span>
+            <span class="tag">${subject.units.filter((u) => !u.extra).length} unidades</span>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="secondary" type="button" data-units>Ver unidades</button>
+        </div>
+      </article>
+      <article class="card card-final">
+        <div>
+          <h2>Examen final</h2>
+          <p>${subject.finalExamSize} preguntas mezcladas, alternando unidades para repasar toda la asignatura.</p>
+          <div class="meta-row">
+            <span class="tag">${Math.min(subject.finalExamSize, examQuestionCount)} preguntas</span>
+            <span class="tag">${regularUnitCount} unidades</span>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="primary" type="button" data-final-exam ${examQuestionCount ? "" : "disabled"}>Empezar examen</button>
+        </div>
+      </article>
+      ${pdfQuestionsData[subject.id] ? `
+        <article class="card card-pdf">
+          <div>
+            <h2>Preguntas PDF</h2>
+            <p>Tests de 30 preguntas por unidad basados en los apuntes de clase.</p>
+            <div class="meta-row">
+              <span class="tag">${pdfQuestionsData[subject.id].reduce((sum, u) => sum + u.questions.length, 0)} preguntas</span>
+              <span class="tag">${pdfQuestionsData[subject.id].length} unidades</span>
+            </div>
+          </div>
+          <div class="actions">
+            <button class="secondary" type="button" data-pdf>Ver unidades</button>
+          </div>
+        </article>
+      ` : ""}
+      ${subject.units.some((u) => u.extra) ? `
+        <article class="card card-extra-nav">
+          <div>
+            <h2>Preguntas extra</h2>
+            <p>Preguntas fuera de temario para reforzar base técnica de 1º ASIR.</p>
+            <div class="meta-row">
+              <span class="tag">${subject.units.filter((u) => u.extra).reduce((sum, u) => sum + u.questions.length, 0)} preguntas</span>
+            </div>
+          </div>
+          <div class="actions">
+            <button class="secondary" type="button" data-extras>Practicar</button>
+          </div>
+        </article>
+      ` : ""}
+      ${flashcardsData[subject.id] ? `
+        <article class="card card-qa">
+          <div>
+            <h2>Preguntas y Respuestas</h2>
+            <p>Lee la pregunta, piensa la respuesta y compruébala. Ideal para repasar conceptos clave.</p>
+            <div class="meta-row">
+              <span class="tag">${flashcardsData[subject.id].reduce((sum, u) => sum + u.cards.length, 0)} tarjetas</span>
+              <span class="tag">${flashcardsData[subject.id].length} unidades</span>
+            </div>
+          </div>
+          <div class="actions">
+            <button class="secondary" type="button" data-qa>Repasar</button>
+          </div>
+        </article>
+      ` : ""}
+      <h2 class="group-title">Tu progreso</h2>
       <article class="card card-tracking">
         <div>
           <h2>Seguimiento</h2>
@@ -357,7 +429,7 @@ function renderSubject(subject) {
           <h2>Preguntas falladas</h2>
           <p>Repasa juntas las preguntas que has fallado en tests y exámenes.</p>
           <div class="meta-row">
-            <span class="tag tag-error">${failedQuestions.length} pendientes</span>
+            <span class="tag tag-error${failedQuestions.length ? " has-errors" : ""}">${failedQuestions.length} pendientes</span>
           </div>
         </div>
         <div class="actions">
@@ -366,76 +438,6 @@ function renderSubject(subject) {
           </button>
         </div>
       </article>
-      <article class="card card-final">
-        <div>
-          <h2>Examen final</h2>
-          <p>${subject.finalExamSize} preguntas mezcladas, alternando unidades para repasar toda la asignatura.</p>
-          <div class="meta-row">
-            <span class="tag">${Math.min(subject.finalExamSize, examQuestionCount)} preguntas</span>
-            <span class="tag">${regularUnitCount} unidades</span>
-          </div>
-        </div>
-        <div class="actions">
-          <button class="primary" type="button" data-final-exam ${examQuestionCount ? "" : "disabled"}>Empezar examen</button>
-        </div>
-      </article>
-      ${flashcardsData[subject.id] ? `
-        <article class="card card-qa">
-          <div>
-            <h2>Preguntas y Respuestas</h2>
-            <p>Lee la pregunta, piensa la respuesta y compruébala. Ideal para repasar conceptos clave.</p>
-            <div class="meta-row">
-              <span class="tag">${flashcardsData[subject.id].reduce((sum, u) => sum + u.cards.length, 0)} tarjetas</span>
-              <span class="tag">${flashcardsData[subject.id].length} unidades</span>
-            </div>
-          </div>
-          <div class="actions">
-            <button class="secondary" type="button" data-qa>Repasar</button>
-          </div>
-        </article>
-      ` : ""}
-      ${pdfQuestionsData[subject.id] ? `
-        <article class="card card-pdf">
-          <div>
-            <h2>Preguntas PDF</h2>
-            <p>Tests de 30 preguntas por unidad basados en los apuntes de clase.</p>
-            <div class="meta-row">
-              <span class="tag">${pdfQuestionsData[subject.id].reduce((sum, u) => sum + u.questions.length, 0)} preguntas</span>
-              <span class="tag">${pdfQuestionsData[subject.id].length} unidades</span>
-            </div>
-          </div>
-          <div class="actions">
-            <button class="secondary" type="button" data-pdf>Ver unidades</button>
-          </div>
-        </article>
-      ` : ""}
-      <article class="card card-units">
-        <div>
-          <h2>Autoevaluaciones</h2>
-          <p>Tests por unidad con corrección y explicación inmediata.</p>
-          <div class="meta-row">
-            <span class="tag">${subject.units.filter((u) => !u.extra).reduce((sum, u) => sum + u.questions.length, 0)} preguntas</span>
-            <span class="tag">${subject.units.filter((u) => !u.extra).length} unidades</span>
-          </div>
-        </div>
-        <div class="actions">
-          <button class="secondary" type="button" data-units>Ver unidades</button>
-        </div>
-      </article>
-      ${subject.units.some((u) => u.extra) ? `
-        <article class="card card-extra-nav">
-          <div>
-            <h2>Preguntas extra</h2>
-            <p>Preguntas fuera de temario para reforzar base técnica de 1º ASIR.</p>
-            <div class="meta-row">
-              <span class="tag">${subject.units.filter((u) => u.extra).reduce((sum, u) => sum + u.questions.length, 0)} preguntas</span>
-            </div>
-          </div>
-          <div class="actions">
-            <button class="secondary" type="button" data-extras>Practicar</button>
-          </div>
-        </article>
-      ` : ""}
     </section>
   `;
 
@@ -788,13 +790,15 @@ function drawChart(canvas, attempts) {
   const width = canvas.width;
   const height = canvas.height;
   const padding = 42;
+  const css = getComputedStyle(document.documentElement);
+  const color = (name) => css.getPropertyValue(name).trim();
   ctx.clearRect(0, 0, width, height);
-  ctx.fillStyle = "#ffffff";
+  ctx.fillStyle = color("--panel");
   ctx.fillRect(0, 0, width, height);
 
-  ctx.strokeStyle = "#dde3ee";
+  ctx.strokeStyle = color("--line");
   ctx.lineWidth = 1;
-  ctx.fillStyle = "#667085";
+  ctx.fillStyle = color("--muted");
   ctx.font = "14px sans-serif";
   [0, 25, 50, 75, 100].forEach((value) => {
     const y = height - padding - (value / 100) * (height - padding * 2);
@@ -818,7 +822,7 @@ function drawChart(canvas, attempts) {
     };
   });
 
-  ctx.strokeStyle = "#2454d6";
+  ctx.strokeStyle = color("--brand");
   ctx.lineWidth = 4;
   ctx.beginPath();
   points.forEach((point, index) => {
@@ -828,11 +832,11 @@ function drawChart(canvas, attempts) {
   ctx.stroke();
 
   points.forEach((point) => {
-    ctx.fillStyle = "#0f9f7a";
+    ctx.fillStyle = color("--brand");
     ctx.beginPath();
     ctx.arc(point.x, point.y, 6, 0, Math.PI * 2);
     ctx.fill();
-    ctx.fillStyle = "#192033";
+    ctx.fillStyle = color("--text");
     ctx.fillText(`${Math.round(point.percent)}%`, point.x - 14, point.y - 12);
   });
 }
