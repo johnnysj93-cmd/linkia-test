@@ -632,5 +632,375 @@ window.LINKIA_FLASHCARDS = {
         { "q": "¿Cómo se llama el inicio de sesión único?", "a": "SSO (Single Sign-On)" }
       ]
     }
+  ],
+  "ingles": [
+    {
+      "id": "ut1",
+      "title": "UT1 · Inglés básico en el trabajo",
+      "cards": [
+        { "q": "Preposición con los días de la semana:", "a": "on (on Monday)" },
+        { "q": "Preposición con las horas:", "a": "at (at 9 o'clock)" },
+        { "q": "Modal de obligación:", "a": "must (You must wear safety shoes)" },
+        { "q": "Modal para dar un consejo:", "a": "should (You should check the document)" },
+        { "q": "Despedida formal de un email:", "a": "Best regards, / Kind regards," },
+        { "q": "Saludo formal si sabes el nombre:", "a": "Dear Mr. Johnson," },
+        { "q": "¿Qué significa «attached» en un email?", "a": "Que va un documento adjunto" },
+        { "q": "Petición educada:", "a": "Could you send me the report, please?" },
+        { "q": "Ofrecer ayuda de forma formal:", "a": "Shall I help you with…?" },
+        { "q": "¿Qué es «hands-on experience»?", "a": "Experiencia práctica" },
+        { "q": "«I look forward to your reply» significa…", "a": "Espero tu respuesta pronto" },
+        { "q": "Demostrativo para cosas cercanas en plural:", "a": "these (These files are ready)" },
+        { "q": "Cuantificador con contables en plural:", "a": "many (many reports)" }
+      ]
+    },
+    {
+      "id": "ut2",
+      "title": "UT2 · Informes, emails y Past Simple",
+      "cards": [
+        { "q": "Pedir que repitan algo de forma educada:", "a": "Could you please repeat that?" },
+        { "q": "«Dear Sir or Madam» indica…", "a": "Un saludo formal (no sabes el nombre)" },
+        { "q": "Tiempo verbal de «They repaired the machine»:", "a": "Past Simple" },
+        { "q": "Pasado de «send»:", "a": "sent" },
+        { "q": "¿Qué es «scanning» al leer?", "a": "Buscar información concreta" },
+        { "q": "¿Qué es un «shift»?", "a": "El turno de trabajo" },
+        { "q": "¿Qué es una «delivery»?", "a": "La entrega o llegada de mercancía" },
+        { "q": "Documento para registrar un incidente:", "a": "Report (informe)" },
+        { "q": "Tipo de palabra «Finally» en una instrucción:", "a": "Conector de secuencia" },
+        { "q": "Estructura de un email corto de trabajo:", "a": "Greeting → Message → Closing" },
+        { "q": "Qué incluye cada entrada de un glosario:", "a": "Palabra, significado y ejemplo" },
+        { "q": "Marcador de tiempo del Past Simple:", "a": "ago / yesterday / last Monday" }
+      ]
+    },
+    {
+      "id": "ut3",
+      "title": "UT3 · Entrevistas, pasiva y registro formal",
+      "cards": [
+        { "q": "Pasiva en Present Perfect:", "a": "has/have been + participio (The product has been delivered)" },
+        { "q": "Pasiva en presente:", "a": "is/are + participio (The report is submitted every Friday)" },
+        { "q": "Present Perfect para experiencia:", "a": "I've worked here for two years" },
+        { "q": "Present Continuous (acción en curso):", "a": "I'm updating the inventory now" },
+        { "q": "Petición con «Would you mind…?»:", "a": "Would you mind + -ing (explaining it again?)" },
+        { "q": "Ofrecer algo con educación:", "a": "Would you like a cup of coffee?" },
+        { "q": "Mostrar desacuerdo con educación:", "a": "I get your point, but I have a different opinion." },
+        { "q": "Mostrar disposición a ayudar:", "a": "I'd be happy to assist you." },
+        { "q": "Pedir permiso con educación:", "a": "Could I leave a bit earlier today?" },
+        { "q": "Conector de contraste:", "a": "However" },
+        { "q": "Conectores para ordenar pasos:", "a": "First…, Then…, Finally…" },
+        { "q": "Abrir una reunión formal:", "a": "Good morning, thank you all for coming." },
+        { "q": "Cerrar una llamada profesional:", "a": "Thank you for your time. Have a nice day." }
+      ]
+    },
+    {
+      "id": "ut4",
+      "title": "UT4 · Escritura formal y documentos",
+      "cards": [
+        { "q": "Sinónimo formal de «a lot of»:", "a": "Numerous" },
+        { "q": "Sinónimo formal de «help»:", "a": "Assist" },
+        { "q": "Petición formal por email:", "a": "I would appreciate it if you could…" },
+        { "q": "Frase formal para empezar un mensaje:", "a": "I hope this message finds you well." },
+        { "q": "Conector de consecuencia:", "a": "Therefore" },
+        { "q": "Estructura de un email profesional:", "a": "Greeting → Purpose → Details → Closing → Signature" },
+        { "q": "Orden de un albarán (delivery note):", "a": "Date → Client → Products → Comments → Signature" },
+        { "q": "Disculpa formal por escrito:", "a": "I apologise for the delay." },
+        { "q": "Present Perfect en un informe:", "a": "We have completed the safety inspection." },
+        { "q": "Pronombre posesivo (no adjetivo):", "a": "theirs / mine / yours (These folders are theirs)" },
+        { "q": "Demostrativo singular cercano:", "a": "this (This report is urgent)" },
+        { "q": "Ortografía correcta: recieved o received?", "a": "received" }
+      ]
+    },
+    {
+      "id": "ut5",
+      "title": "UT5 · Aprendizaje autónomo y futuro",
+      "cards": [
+        { "q": "Primer condicional:", "a": "If + presente, will + verbo (If you practise, you will improve)" },
+        { "q": "Primer condicional negativo:", "a": "If we don't focus, we won't finish" },
+        { "q": "Verbo + -ing tras «suggest / avoid / recommend»:", "a": "suggested watching, avoided reading, recommend using" },
+        { "q": "Verbo + to tras «decide»:", "a": "decided to join" },
+        { "q": "«going to» para planes:", "a": "I'm going to start a course next week" },
+        { "q": "«going to» para predicciones con pruebas:", "a": "Look at those clouds! It's going to rain" },
+        { "q": "Modal de posibilidad o capacidad:", "a": "can (You can use this planner)" },
+        { "q": "Adverbio de frecuencia antes del verbo:", "a": "I usually review my notes" },
+        { "q": "Sufijo para formar sustantivos (manage → …):", "a": "-ment (management)" },
+        { "q": "Tercera persona del presente simple:", "a": "organises, practises (+ -s/-es)" },
+        { "q": "Adjetivo para una herramienta fiable:", "a": "reliable" },
+        { "q": "Instrucciones fáciles de seguir son…", "a": "clear" }
+      ]
+    },
+    {
+      "id": "ut6",
+      "title": "UT6 · Cartas formales y voz pasiva",
+      "cards": [
+        { "q": "Pasiva en pasado:", "a": "was/were + participio (The package was delivered)" },
+        { "q": "¿Por qué se usa la pasiva en informes y reclamaciones?", "a": "Pone el foco en la acción, no en quién la hizo" },
+        { "q": "Despedida tras «Dear Sir or Madam»:", "a": "Yours faithfully," },
+        { "q": "Despedida si sabes el nombre (Dear Mr. Smith):", "a": "Yours sincerely," },
+        { "q": "¿Por qué evitar contracciones (I'm, don't) en una carta formal?", "a": "Porque son informales" },
+        { "q": "Inicio de una carta de solicitud:", "a": "I am writing to apply for the position of…" },
+        { "q": "Pedir una entrevista con educación:", "a": "I would be grateful if you could consider me for an interview." },
+        { "q": "Present Perfect con «since»:", "a": "I have lived here since I was a child" },
+        { "q": "«will» para decisiones del momento y promesas:", "a": "I'll carry it for you / I promise I will help you" },
+        { "q": "«going to» para planes ya decididos:", "a": "We are going to visit my grandparents" },
+        { "q": "Presente simple para rutinas:", "a": "She goes to the hospital every Monday" },
+        { "q": "Petición formal en una reclamación:", "a": "A refund or replacement is expected as soon as possible." }
+      ]
+    }
+  ],
+  "sad": [
+    {
+      "id": "ut1",
+      "title": "UT1 · Fundamentos de la seguridad",
+      "cards": [
+        { "q": "¿Qué es la tríada CID?", "a": "Confidencialidad, Integridad y Disponibilidad" },
+        { "q": "Principio que da solo los permisos necesarios:", "a": "Mínimo privilegio" },
+        { "q": "Ley española que adapta el RGPD:", "a": "LOPDGDD (Ley Orgánica 3/2018)" },
+        { "q": "¿Qué es el RTO?", "a": "Tiempo máximo aceptable para recuperar el servicio tras un incidente" },
+        { "q": "Primera fase del análisis forense:", "a": "Preparación" },
+        { "q": "¿Qué es la cadena de custodia?", "a": "Registro que garantiza la trazabilidad e integridad de las evidencias" },
+        { "q": "Regla de copias de seguridad recomendada:", "a": "3-2-1: 3 copias, 2 soportes, 1 fuera de la sede" },
+        { "q": "Ejemplo de vulnerabilidad física:", "a": "No tener SAI en el CPD" },
+        { "q": "Criptografía con una sola clave compartida:", "a": "Simétrica (AES)" },
+        { "q": "Criptografía con par de claves pública/privada:", "a": "Asimétrica (RSA, ECC)" },
+        { "q": "Algoritmo recomendado para guardar contraseñas:", "a": "Argon2id" },
+        { "q": "Política de contraseñas actual recomendada:", "a": "Mínimo 12 caracteres y prohibir contraseñas filtradas" },
+        { "q": "¿Qué es la MFA?", "a": "Autenticación con varios factores distintos (sabes, tienes, eres)" }
+      ]
+    },
+    {
+      "id": "ut2",
+      "title": "UT2 · Amenazas y malware",
+      "cards": [
+        { "q": "Malware que se replica solo por la red:", "a": "Gusano (worm)" },
+        { "q": "Malware que se hace pasar por legítimo y abre puertas traseras:", "a": "Troyano" },
+        { "q": "Malware que cifra datos y pide rescate:", "a": "Ransomware" },
+        { "q": "Ataque que se ejecuta en memoria sin dejar archivos:", "a": "Fileless" },
+        { "q": "Fases de un ataque (kill chain simplificada):", "a": "Reconocimiento, entrega, explotación, persistencia, C2 y acciones finales" },
+        { "q": "Entorno aislado para ejecutar y analizar malware:", "a": "Sandbox" },
+        { "q": "Herramienta para ver la persistencia en Windows:", "a": "Sysinternals Autoruns" },
+        { "q": "Listar procesos en Linux:", "a": "ps aux" },
+        { "q": "Ver conexiones TCP en PowerShell:", "a": "Get-NetTCPConnection" },
+        { "q": "Detener un servicio con systemd:", "a": "systemctl stop <servicio>" },
+        { "q": "Mejora de WPA3 frente a WPA2:", "a": "Autenticación SAE, resistente a ataques de diccionario" },
+        { "q": "¿Qué es un rogue AP?", "a": "Punto de acceso wifi malicioso no autorizado" },
+        { "q": "Diferencia entre HIDS y NIDS:", "a": "HIDS vigila un equipo; NIDS vigila el tráfico de red" },
+        { "q": "¿Para qué sirve la correlación en un SIEM?", "a": "Relacionar eventos, reducir falsos positivos y detectar mejor" }
+      ]
+    },
+    {
+      "id": "ut3",
+      "title": "UT3 · Seguridad en redes y acceso remoto",
+      "cards": [
+        { "q": "Zona para los servicios expuestos a Internet:", "a": "DMZ" },
+        { "q": "Protocolo seguro de acceso remoto:", "a": "SSH (puerto 22)" },
+        { "q": "Transferencia de archivos segura basada en SSH:", "a": "SFTP" },
+        { "q": "VPN moderna, simple y rápida:", "a": "WireGuard" },
+        { "q": "Cifrado que usa WireGuard:", "a": "ChaCha20-Poly1305" },
+        { "q": "VPN más usada para unir sedes (site-to-site):", "a": "IPsec" },
+        { "q": "Protocolo AAA usado con VPN:", "a": "RADIUS" },
+        { "q": "Mecanismo que obliga al navegador a usar HTTPS:", "a": "HSTS" },
+        { "q": "Ataque que falsifica las respuestas ARP:", "a": "ARP spoofing" },
+        { "q": "Control que impide movimientos laterales:", "a": "ACLs entre segmentos" },
+        { "q": "Comprobar el certificado de un servidor remoto:", "a": "openssl s_client -connect host:443" },
+        { "q": "¿Qué es un bastion host?", "a": "Punto único y endurecido para el acceso administrativo" },
+        { "q": "Buena práctica en SSH:", "a": "Desactivar el login por contraseña (usar claves) y el login de root" },
+        { "q": "Sistema que da credenciales temporales para accesos críticos:", "a": "PAM (Privileged Access Management)" }
+      ]
+    },
+    {
+      "id": "ut4",
+      "title": "UT4 · Cortafuegos",
+      "cards": [
+        { "q": "Función de un cortafuegos:", "a": "Controlar el tráfico entre zonas con distinto nivel de confianza" },
+        { "q": "Principio básico de una política de firewall:", "a": "Deny-by-default (denegar todo salvo lo permitido)" },
+        { "q": "¿Qué significa NGFW?", "a": "Next Generation Firewall" },
+        { "q": "¿Qué añade un NGFW?", "a": "Control de aplicaciones e identidad (y normalmente IPS)" },
+        { "q": "Firewall que protege un solo equipo:", "a": "Firewall de host" },
+        { "q": "¿Qué es un WAF?", "a": "Firewall de aplicaciones web: frena SQLi, XSS…" },
+        { "q": "¿Qué analiza el filtrado de paquetes?", "a": "Cabeceras: IPs, puertos y protocolo" },
+        { "q": "Ventaja del filtrado stateful:", "a": "Mantiene el estado de las conexiones" },
+        { "q": "Inspección que reconoce aplicaciones en cualquier puerto:", "a": "DPI (capa de aplicación)" },
+        { "q": "¿Para qué controlar el tráfico saliente?", "a": "Evitar la exfiltración de datos y la comunicación con servidores C2" },
+        { "q": "¿Qué es el shadowing de reglas?", "a": "Una regla anterior tapa a otra, que nunca se aplica" },
+        { "q": "Interfaz sencilla de firewall en Linux:", "a": "UFW" },
+        { "q": "Firewall de código abierto con interfaz web (DMZ, VPN):", "a": "pfSense" },
+        { "q": "Mantenimiento de un firewall:", "a": "Revisar reglas, aplicar parches y probar backups" }
+      ]
+    },
+    {
+      "id": "ut5",
+      "title": "UT5 · Servidores proxy",
+      "cards": [
+        { "q": "Función de un proxy:", "a": "Hacer de intermediario entre clientes y servidores" },
+        { "q": "Ventaja de la caché:", "a": "Menos ancho de banda y menos latencia" },
+        { "q": "Cabecera con la IP original del cliente:", "a": "X-Forwarded-For" },
+        { "q": "Proxy que hay que configurar en el cliente:", "a": "Directo o explícito (forward)" },
+        { "q": "Proxy que no necesita configurar el cliente:", "a": "Transparente (redirigido con NAT)" },
+        { "q": "Limitación del proxy transparente:", "a": "Dificultades con HTTPS cifrado" },
+        { "q": "Proxy delante de los servidores que los publica y protege:", "a": "Proxy inverso" },
+        { "q": "Software clásico de proxy-caché:", "a": "Squid" },
+        { "q": "Software destacado como proxy inverso:", "a": "Nginx" },
+        { "q": "Parámetro de Squid para el puerto (3128):", "a": "http_port" },
+        { "q": "Log que se revisa primero en Squid:", "a": "access.log" },
+        { "q": "Probar una URL a través del proxy:", "a": "curl -x http://proxy:3128 URL" },
+        { "q": "Porcentaje de peticiones servidas desde la caché:", "a": "Hit ratio" },
+        { "q": "¿Qué es SSO?", "a": "Single Sign-On: un solo inicio de sesión" }
+      ]
+    },
+    {
+      "id": "ut6",
+      "title": "UT6 · Alta disponibilidad",
+      "cards": [
+        { "q": "Cómo se mide la disponibilidad:", "a": "% de tiempo operativo sobre el total (uptime)" },
+        { "q": "¿Qué es la tolerancia a fallos?", "a": "Seguir funcionando aunque falle una parte" },
+        { "q": "¿Qué es un SLA?", "a": "Acuerdo de nivel de servicio entre proveedor y cliente" },
+        { "q": "Disponibilidad para multirregión con failover:", "a": "99,999 % (cinco nueves)" },
+        { "q": "RAID de espejo:", "a": "RAID 1" },
+        { "q": "Varios enlaces juntos para no perder conexión:", "a": "LACP / agregación de enlaces" },
+        { "q": "Mover una VM encendida a otro host:", "a": "Live Migration (migración en caliente)" },
+        { "q": "Clúster activo/pasivo:", "a": "Un nodo trabaja y otro espera para tomar el relevo" },
+        { "q": "Señal que detecta la caída de un nodo:", "a": "Heartbeat" },
+        { "q": "¿Para qué sirve el fencing o STONITH?", "a": "Aislar el nodo defectuoso para evitar corrupción (split-brain)" },
+        { "q": "Balanceo por turnos:", "a": "Round Robin" },
+        { "q": "Balanceador L4/L7 con health checks:", "a": "HAProxy" },
+        { "q": "Almacenamiento para bases de datos críticas:", "a": "SAN" },
+        { "q": "Escalar añadiendo más instancias:", "a": "Escalado horizontal" }
+      ]
+    },
+    {
+      "id": "ut7",
+      "title": "UT7 · Normativa y protección de datos",
+      "cards": [
+        { "q": "Norma europea de protección de datos:", "a": "RGPD" },
+        { "q": "Principio de responsabilidad proactiva:", "a": "Accountability: demostrar que se cumple" },
+        { "q": "Plazo para notificar una brecha a la autoridad:", "a": "72 horas" },
+        { "q": "Formato para la portabilidad de datos:", "a": "Estructurado y legible por máquina (JSON, CSV)" },
+        { "q": "Control de acceso por roles:", "a": "RBAC" },
+        { "q": "Control de acceso por atributos de contexto:", "a": "ABAC" },
+        { "q": "Quién decide los fines y medios del tratamiento:", "a": "Responsable del tratamiento" },
+        { "q": "Función del DPD (DPO):", "a": "Asesorar y supervisar el cumplimiento normativo" },
+        { "q": "Documento entre responsable y encargado:", "a": "Contrato de encargo del tratamiento" },
+        { "q": "Ley de servicios de Internet en España:", "a": "LSSI" },
+        { "q": "Requisito para instalar cookies no necesarias:", "a": "Consentimiento informado" },
+        { "q": "¿Qué es un SGSI?", "a": "Sistema de Gestión de Seguridad de la Información (ISO 27001)" },
+        { "q": "Ciclo de mejora continua de ISO 27001:", "a": "PDCA: Plan, Do, Check, Act" },
+        { "q": "Fase PDCA de verificar la eficacia:", "a": "Check" }
+      ]
+    }
+  ],
+  "ipe2": [
+    {
+      "id": "ut1",
+      "title": "UT1 · Búsqueda de empleo y CV",
+      "cards": [
+        { "q": "CV que ordena la trayectoria por fechas:", "a": "Cronológico" },
+        { "q": "CV que agrupa competencias por bloques:", "a": "Funcional" },
+        { "q": "¿Para qué sirve el método STAR?", "a": "Responder preguntas situacionales: Situación, Tarea, Acción, Resultado" },
+        { "q": "Entrevista que pregunta cómo actuaste en el pasado:", "a": "Entrevista por competencias" },
+        { "q": "Objetivo de una dinámica de grupo:", "a": "Evaluar habilidades sociales y trabajo en equipo" },
+        { "q": "Red profesional para hacer contactos:", "a": "LinkedIn" },
+        { "q": "¿Qué es un yacimiento de empleo?", "a": "Un área con gran demanda potencial de empleo" },
+        { "q": "Fuente de empleo del sector público:", "a": "SEPE" },
+        { "q": "Estructura de una carta de presentación:", "a": "Introducción, cuerpo y cierre" },
+        { "q": "Clave de la carta de presentación:", "a": "Adaptarla al puesto y a la empresa" },
+        { "q": "Objetivo del videocurrículum:", "a": "Mostrar tus habilidades comunicativas y tu actitud" },
+        { "q": "¿Qué es la reputación digital?", "a": "La imagen profesional que proyectas online" },
+        { "q": "Documento que demuestra tus trabajos y habilidades:", "a": "Portfolio digital" }
+      ]
+    },
+    {
+      "id": "ut2",
+      "title": "UT2 · Competencias personales y trabajo en equipo",
+      "cards": [
+        { "q": "¿Qué son las competencias personales?", "a": "Capacidades de autoconocimiento y autorregulación" },
+        { "q": "¿Qué es la empatía en el trabajo?", "a": "Comprender y respetar las emociones de los demás" },
+        { "q": "¿Qué es el liderazgo distribuido?", "a": "El liderazgo se comparte entre los miembros del grupo" },
+        { "q": "Fases del modelo de Tuckman:", "a": "Formación, conflicto, normalización y desempeño" },
+        { "q": "Ejemplo de comunicación no verbal:", "a": "Gestos y posturas corporales" },
+        { "q": "Herramienta de planificación visual:", "a": "Mapa mental" },
+        { "q": "¿Qué es autorregularse en un equipo?", "a": "Revisar y adaptar tu propio comportamiento" },
+        { "q": "Decisión compartida por todos:", "a": "Consenso" },
+        { "q": "¿Qué permite la coevaluación?", "a": "Valorar de forma constructiva el desempeño del grupo" },
+        { "q": "Competencia social clave:", "a": "Asertividad" },
+        { "q": "Canal de comunicación profesional digital:", "a": "Correo electrónico claro y estructurado" },
+        { "q": "¿Cómo se identifica un rol espontáneo?", "a": "Observando las conductas reales" },
+        { "q": "¿Qué permite programar bien el trabajo?", "a": "Prever dificultades y asignar recursos" }
+      ]
+    },
+    {
+      "id": "ut3",
+      "title": "UT3 · Inteligencia emocional y gestión del tiempo",
+      "cards": [
+        { "q": "¿Qué es la inteligencia emocional?", "a": "Reconocer, comprender y regular las emociones propias y ajenas" },
+        { "q": "¿Qué es el autoconocimiento emocional?", "a": "Identificar tus emociones y cómo influyen en tus decisiones" },
+        { "q": "Técnica de autorregulación:", "a": "Respirar o hacer una pausa antes de reaccionar" },
+        { "q": "¿Qué es validar una emoción?", "a": "Aceptarla sin juzgarla ni negarla" },
+        { "q": "Matriz que clasifica por urgencia e importancia:", "a": "Matriz de Eisenhower" },
+        { "q": "¿Qué es el método Ivy Lee?", "a": "Lista de 6 tareas diarias ordenadas por prioridad" },
+        { "q": "Primer paso de la planificación:", "a": "Definir objetivos concretos y alcanzables" },
+        { "q": "¿Qué es el estrés profesional?", "a": "Respuesta natural ante exigencias que se perciben como amenaza" },
+        { "q": "Técnica contra el estrés:", "a": "Planificar de forma realista y hacer pausas activas" },
+        { "q": "¿Qué es la resiliencia?", "a": "Superar las dificultades y aprender de ellas" },
+        { "q": "¿Qué es el clima laboral?", "a": "La percepción compartida del entorno de trabajo" },
+        { "q": "¿Qué es la cohesión grupal?", "a": "Sentimiento de pertenencia y apoyo mutuo" },
+        { "q": "Ambiente de trabajo saludable:", "a": "Funciones claras, equidad y reconocimiento del esfuerzo" }
+      ]
+    },
+    {
+      "id": "ut4",
+      "title": "UT4 · Emprendimiento e innovación",
+      "cards": [
+        { "q": "¿Qué es emprender con propósito?", "a": "Buscar un impacto social o ambiental positivo" },
+        { "q": "¿Qué es el emprendimiento social?", "a": "Resolver un problema social emprendiendo" },
+        { "q": "¿Qué es el intraemprendimiento?", "a": "Proponer mejoras desde dentro de una organización" },
+        { "q": "¿Qué es la innovación de producto?", "a": "Mejorar las características de un bien o servicio" },
+        { "q": "Innovación en la gestión interna:", "a": "Innovación organizativa" },
+        { "q": "Innovación simple y barata:", "a": "Innovación frugal" },
+        { "q": "¿Qué es la cultura emprendedora?", "a": "Actitudes y valores que impulsan la iniciativa personal" },
+        { "q": "Valor clave del emprendimiento ético:", "a": "Responsabilidad" },
+        { "q": "Actitud que fomenta la innovación:", "a": "Proactividad" },
+        { "q": "¿Qué es el empoderamiento personal?", "a": "Decidir con autonomía y confianza" },
+        { "q": "¿Qué son los ODS?", "a": "Objetivos de Desarrollo Sostenible (ONU, Agenda 2030)" },
+        { "q": "¿Qué es el Business Model Canvas?", "a": "Herramienta visual para organizar una idea de negocio" },
+        { "q": "Recurso público que ayuda a emprender:", "a": "Vivero de empresas" }
+      ]
+    },
+    {
+      "id": "ut5",
+      "title": "UT5 · Oportunidades y modelo de negocio",
+      "cards": [
+        { "q": "Primer paso para detectar oportunidades:", "a": "Analizar el entorno y los problemas reales" },
+        { "q": "Metodología que parte del problema:", "a": "Design Thinking" },
+        { "q": "Fases del Design Thinking:", "a": "Empatizar, definir, idear, prototipar y testear" },
+        { "q": "Técnica que sigue la experiencia del usuario paso a paso:", "a": "User Journey Map" },
+        { "q": "Qué hacer antes de ofrecer soluciones:", "a": "Entrevistas de problema" },
+        { "q": "Observación participando en la experiencia:", "a": "Observación participante" },
+        { "q": "Generar muchas ideas en poco tiempo:", "a": "Fluidez" },
+        { "q": "Técnica de modificar, combinar o eliminar elementos:", "a": "SCAMPER" },
+        { "q": "Regla del brainstorming:", "a": "Muchas ideas sin juzgar" },
+        { "q": "Seleccionar ideas por impacto y facilidad:", "a": "Matriz impacto-esfuerzo" },
+        { "q": "¿Qué describe el modelo de negocio?", "a": "Cómo se crea, entrega y captura valor" },
+        { "q": "Bloque del Canvas con el problema que se resuelve:", "a": "Propuesta de valor" },
+        { "q": "Ciclo construir–medir–aprender:", "a": "Lean Startup" },
+        { "q": "¿Qué es el MVP?", "a": "Producto mínimo viable: prototipo para validar la idea" }
+      ]
+    },
+    {
+      "id": "ut6",
+      "title": "UT6 · Proyecto ecosocial y plan de acción",
+      "cards": [
+        { "q": "Analizar antes los efectos de un proyecto:", "a": "Evaluación de impacto ex ante" },
+        { "q": "Lo que NO es un principio de la innovación responsable:", "a": "Rentabilidad máxima" },
+        { "q": "¿Qué es un proyecto ecosocial?", "a": "Resuelve problemas sociales o ambientales de forma sostenible" },
+        { "q": "¿Qué incluye un plan de acción?", "a": "Actividades, responsables e indicadores" },
+        { "q": "¿Qué es la misión?", "a": "El propósito esencial del proyecto" },
+        { "q": "¿Qué es la visión?", "a": "La transformación futura deseada" },
+        { "q": "¿Qué significa SMART?", "a": "Específico, Medible, Alcanzable, Relevante y con Tiempo definido" },
+        { "q": "Ejemplo de objetivo SMART:", "a": "Formar a 60 jóvenes en un año" },
+        { "q": "¿Qué es el punto de equilibrio (break-even)?", "a": "El momento en que los ingresos igualan a los costes" },
+        { "q": "Plataforma de financiación colectiva:", "a": "Verkami (crowdfunding)" },
+        { "q": "Indicador de impacto ambiental:", "a": "Kilos de residuos evitados" },
+        { "q": "¿Para qué sirve el estudio de la competencia?", "a": "Detectar ventajas competitivas y oportunidades" },
+        { "q": "Objetivo de un pitch:", "a": "Captar la atención de personas clave" }
+      ]
+    }
   ]
 };
