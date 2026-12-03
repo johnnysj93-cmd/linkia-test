@@ -200,7 +200,8 @@ function buildFinalExam(subject) {
     }
     cursor += 1;
   }
-  return selected;
+  // El reparto por unidades se mantiene, pero el orden final se mezcla
+  return shuffle(selected);
 }
 
 function renderHome() {
