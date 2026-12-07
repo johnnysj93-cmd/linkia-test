@@ -1002,5 +1002,265 @@ window.LINKIA_FLASHCARDS = {
         { "q": "Objetivo de un pitch:", "a": "Captar la atención de personas clave" }
       ]
     }
+  ],
+  "fdh": [
+    {
+      "id": "ut1",
+      "title": "UT1 · Arquitectura básica del PC y periféricos",
+      "cards": [
+        { "q": "Arquitectura con un único bus para instrucciones y datos:", "a": "Von Neumann" },
+        { "q": "Arquitectura con buses separados para instrucciones y datos:", "a": "Harvard" },
+        { "q": "¿Qué hace la ALU?", "a": "Las operaciones matemáticas y lógicas de la CPU" },
+        { "q": "¿Qué hace la Unidad de Control?", "a": "Interpreta las instrucciones y dirige al resto de componentes" },
+        { "q": "Diferencia entre RAM y ROM:", "a": "La RAM es volátil (se borra al apagar); la ROM conserva el firmware" },
+        { "q": "¿Qué es un SSHD?", "a": "Un disco híbrido: HDD con memoria flash" },
+        { "q": "Ventaja de UEFI frente a BIOS:", "a": "Admite Secure Boot y arranque desde discos de más de 2 TB" },
+        { "q": "¿Qué es el POST?", "a": "La prueba inicial del hardware al encender" },
+        { "q": "¿Qué guarda la CMOS?", "a": "La configuración de la BIOS" },
+        { "q": "Los tres buses del sistema:", "a": "Datos, direcciones y control" },
+        { "q": "Conector de los discos duros tradicionales:", "a": "SATA" },
+        { "q": "Conector compacto de los SSD NVMe:", "a": "M.2" },
+        { "q": "Ejemplo de periférico mixto (entrada y salida):", "a": "Pantalla táctil" },
+        { "q": "¿HDMI o DisplayPort?", "a": "HDMI en teles y consolas; DisplayPort en entornos profesionales y multimonitor" },
+        { "q": "Tecnología de los pagos contactless:", "a": "NFC" }
+      ]
+    },
+    {
+      "id": "ut2",
+      "title": "UT2 · Montaje, herramientas y diagnóstico",
+      "cards": [
+        { "q": "¿Qué es la ESD?", "a": "La descarga electrostática, que puede dañar los componentes" },
+        { "q": "Elemento que se conecta a tierra común para reducir la ESD:", "a": "Tapete ESD" },
+        { "q": "¿Con qué se comprueba la pulsera ESD?", "a": "Con un tester de continuidad" },
+        { "q": "¿Con qué se limpia la CPU antes de poner pasta térmica?", "a": "Alcohol isopropílico 99%" },
+        { "q": "Herramienta que mide los voltajes de la fuente sin cargar el sistema:", "a": "PSU tester" },
+        { "q": "¿Para qué sirve BIOS Flashback?", "a": "Para actualizar la BIOS aunque la placa no reconozca la CPU" },
+        { "q": "¿Cómo se coloca una CPU en un socket LGA?", "a": "Alineando la marca triangular y sin forzar" },
+        { "q": "Ranuras habituales para dual-channel:", "a": "A2 y B2" },
+        { "q": "¿Qué es un bench test?", "a": "Probar la placa con lo mínimo antes de montarla en el chasis" },
+        { "q": "Certificación mínima aconsejable de la fuente en estaciones de trabajo:", "a": "80 Plus Gold" },
+        { "q": "Comando de Linux que lista discos y particiones:", "a": "lsblk" },
+        { "q": "Comando de Linux que muestra la CPU y sus flags:", "a": "lscpu" },
+        { "q": "¿Qué mide fio y qué mide iperf3?", "a": "fio, el disco (I/O); iperf3, la red entre dos equipos" },
+        { "q": "¿Qué es un runbook?", "a": "Un documento con los pasos para resolver incidencias" }
+      ]
+    },
+    {
+      "id": "ut3",
+      "title": "UT3 · Software",
+      "cards": [
+        { "q": "¿Qué es el software ofimático?", "a": "Procesadores de texto, hojas de cálculo y presentaciones" },
+        { "q": "¿Qué permite el software libre?", "a": "Acceder al código, usarlo, modificarlo y distribuirlo" },
+        { "q": "Función de un sistema operativo:", "a": "Gestionar el hardware, el software y los recursos del sistema" },
+        { "q": "¿Qué es una aplicación portable?", "a": "La que funciona sin instalarse" },
+        { "q": "Riesgo de borrar un programa sin desinstalarlo bien:", "a": "Quedan archivos residuales que pueden afectar al sistema" },
+        { "q": "Licencia de pago y sin acceso al código fuente:", "a": "Propietaria" },
+        { "q": "¿Para qué sirven las copias de seguridad?", "a": "Para recuperar los datos tras un fallo o pérdida" },
+        { "q": "Gestor de paquetes de Debian y Ubuntu:", "a": "APT" },
+        { "q": "¿Qué incluye un inventario de software?", "a": "Los programas instalados y sus licencias" },
+        { "q": "¿Qué hace una utilidad de recuperación de datos?", "a": "Restaura archivos eliminados o dañados" },
+        { "q": "Software de aplicación frente a software de sistema:", "a": "El de aplicación sirve al usuario; el de sistema gestiona el hardware" },
+        { "q": "Riesgos de usar software sin licencia:", "a": "Problemas legales y de seguridad" },
+        { "q": "¿Para qué sirven las herramientas de optimización?", "a": "Para mejorar el rendimiento y la estabilidad del equipo" }
+      ]
+    },
+    {
+      "id": "ut4",
+      "title": "UT4 · Instalación, clonación y arranque de SO",
+      "cards": [
+        { "q": "¿Qué es una golden image?", "a": "Una imagen maestra para desplegar en muchos equipos" },
+        { "q": "Ventaja principal de clonar:", "a": "Rapidez y equipos homogéneos" },
+        { "q": "Herramienta que generaliza Windows antes de crear la imagen:", "a": "Sysprep" },
+        { "q": "Particionado nativo de UEFI:", "a": "GPT" },
+        { "q": "¿Qué hace Secure Boot?", "a": "Verifica las firmas digitales del arranque" },
+        { "q": "Comando de Linux para grabar una ISO híbrida en un USB:", "a": "dd" },
+        { "q": "Gestor de arranque habitual en Linux:", "a": "GRUB2" },
+        { "q": "¿Qué es PXE?", "a": "El arranque de un equipo por red" },
+        { "q": "¿Qué hace bcdboot?", "a": "Restaura los archivos de arranque de Windows" },
+        { "q": "Utilidad de RAID por software en Linux:", "a": "mdadm" },
+        { "q": "¿Cómo se comprueba que una imagen no está corrupta?", "a": "Comparando su hash (SHA256)" },
+        { "q": "Instantáneas en Linux para clonar de forma consistente:", "a": "Snapshots de LVM o btrfs" },
+        { "q": "¿Qué se limpia antes de capturar una imagen?", "a": "Los temporales y las credenciales" },
+        { "q": "¿Cómo se valida una imagen antes del despliegue masivo?", "a": "Probándola en una máquina virtual o en hardware representativo" }
+      ]
+    },
+    {
+      "id": "ut5",
+      "title": "UT5 · Hardware empresarial y CPD",
+      "cards": [
+        { "q": "¿Qué hace la memoria ECC?", "a": "Detecta y corrige errores de memoria" },
+        { "q": "¿Qué es hot-swap?", "a": "Cambiar componentes en caliente, sin apagar" },
+        { "q": "¿Qué es un SLA?", "a": "Un acuerdo de nivel de servicio" },
+        { "q": "Diferencia entre N+1 y 2N:", "a": "N+1 añade un elemento de reserva; 2N duplica toda la cadena" },
+        { "q": "¿Qué es el PUE?", "a": "Power Usage Effectiveness: mide la eficiencia energética del CPD" },
+        { "q": "¿Cómo se calcula el PUE?", "a": "Energía total del CPD ÷ energía de los equipos TI (ideal: cerca de 1)" },
+        { "q": "UPS recomendada en CPD críticos:", "a": "Online, de doble conversión" },
+        { "q": "¿Qué hace una PDU inteligente?", "a": "Reparte la corriente en el rack y mide el consumo por toma" },
+        { "q": "Inventario open source con agentes:", "a": "GLPI + FusionInventory" },
+        { "q": "¿Qué es hot aisle / cold aisle?", "a": "Organizar los racks en pasillos calientes y fríos" },
+        { "q": "¿Qué es una CMDB?", "a": "La base de datos de activos, configuraciones y sus relaciones" },
+        { "q": "Herramientas de Microsoft para inventario y despliegue:", "a": "SCCM / Intune" },
+        { "q": "¿Qué se hace antes de poner en servicio un CPD?", "a": "Un inventario físico y lógico completo" }
+      ]
+    },
+    {
+      "id": "ut6",
+      "title": "UT6 · Prevención de riesgos, EPI y RAEE",
+      "cards": [
+        { "q": "¿Qué significa LOTO?", "a": "Lock-Out Tag-Out: bloquear y etiquetar la energía" },
+        { "q": "¿Para qué sirve LOTO?", "a": "Para garantizar que no hay tensión antes de intervenir" },
+        { "q": "Norma de los guantes dieléctricos:", "a": "EN 60903" },
+        { "q": "Norma de las mascarillas FFP2/FFP3:", "a": "EN 149" },
+        { "q": "Norma de los guantes contra productos químicos:", "a": "EN 374" },
+        { "q": "Norma de gestión de seguridad y salud laboral:", "a": "ISO 45001" },
+        { "q": "¿Qué incluye el registro de entrega de EPI?", "a": "Fecha, lote y firma del receptor" },
+        { "q": "Mascarilla para limpiar un CPD con aspiradora HEPA:", "a": "FFP2 o FFP3" },
+        { "q": "¿Qué tipo de residuo es un EPI contaminado?", "a": "Residuo especial" },
+        { "q": "¿Qué significa RAEE?", "a": "Residuos de Aparatos Eléctricos y Electrónicos" },
+        { "q": "Clear, Purge y Destroy:", "a": "Borrado lógico, borrado profundo y destrucción física" },
+        { "q": "Método de borrado preferido en SSD/NVMe:", "a": "Purge" },
+        { "q": "Primera S de las 5S (Clasificar):", "a": "Separar lo necesario de lo innecesario" },
+        { "q": "¿Qué debe aportar un gestor RAEE?", "a": "Un certificado de destrucción o reciclado" }
+      ]
+    }
+  ],
+  "ssrs": [
+    {
+      "id": "ut1",
+      "title": "UT1 · Fundamentos de ciberseguridad y riesgos",
+      "cards": [
+        { "q": "¿Qué significa «asumir brecha» en Zero Trust?", "a": "Trabajar como si el atacante ya estuviera dentro" },
+        { "q": "Control que asegura la integridad de los datos:", "a": "Hash criptográfico" },
+        { "q": "Ejemplo de ataque pasivo:", "a": "Sniffing (escuchar el tráfico)" },
+        { "q": "¿Qué explota el phishing?", "a": "La urgencia o la autoridad para engañar a la víctima" },
+        { "q": "Malware que cifra archivos y pide rescate:", "a": "Ransomware" },
+        { "q": "Ataque que aprovechó SMBv1 sin parchear:", "a": "WannaCry (2017)" },
+        { "q": "Fase del análisis de riesgos que busca activos y amenazas:", "a": "Identificación" },
+        { "q": "Norma europea con privacidad desde el diseño:", "a": "RGPD" },
+        { "q": "Norma de seguridad del sector público en España:", "a": "ENS (Esquema Nacional de Seguridad)" },
+        { "q": "Ejemplo de control correctivo:", "a": "Backups verificados" },
+        { "q": "¿Qué mitiga el password spraying?", "a": "MFA" },
+        { "q": "Ejemplo de activo lógico:", "a": "Una base de datos" },
+        { "q": "¿Qué hace un EDR?", "a": "Detecta comportamientos anómalos en los equipos" },
+        { "q": "¿Con qué se detecta la MFA fatigue?", "a": "Con reglas en el SIEM" }
+      ]
+    },
+    {
+      "id": "ut2",
+      "title": "UT2 · Seguridad física y lógica",
+      "cards": [
+        { "q": "¿Qué protege la seguridad física?", "a": "El hardware y las instalaciones" },
+        { "q": "Ejemplo de seguridad física:", "a": "Control de accesos biométrico" },
+        { "q": "Parámetros ambientales críticos de un CPD:", "a": "Temperatura y humedad" },
+        { "q": "Extinción de incendios adecuada para equipos TIC:", "a": "Gases (FM-200, Novec 1230)" },
+        { "q": "¿Qué es el hardening?", "a": "Configurar de forma segura para reducir vulnerabilidades" },
+        { "q": "¿Quién publica los benchmarks de seguridad?", "a": "CIS (Center for Internet Security)" },
+        { "q": "¿Qué es el principio de mínimos privilegios?", "a": "Dar solo los permisos necesarios" },
+        { "q": "Marco de autenticación de Linux:", "a": "PAM" },
+        { "q": "Cifrado de disco en Windows y en Linux:", "a": "BitLocker en Windows; LUKS en Linux" },
+        { "q": "Algoritmo que usa LUKS habitualmente:", "a": "AES" },
+        { "q": "Chip que guarda claves y ayuda al arranque íntegro:", "a": "TPM" },
+        { "q": "Herramienta para desplegar parches de forma automática:", "a": "Ansible" },
+        { "q": "Herramienta que recolecta y analiza logs:", "a": "Wazuh" }
+      ]
+    },
+    {
+      "id": "ut3",
+      "title": "UT3 · Protección de servicios en red",
+      "cards": [
+        { "q": "¿Qué hace DNSSEC?", "a": "Firma las respuestas DNS para validarlas" },
+        { "q": "¿Qué es Split-DNS?", "a": "Separar las consultas DNS internas y externas" },
+        { "q": "¿Qué es la amplificación DNS?", "a": "Usar respuestas DNS grandes para saturar a una víctima" },
+        { "q": "¿Qué hace HSTS?", "a": "Obliga al navegador a usar siempre HTTPS" },
+        { "q": "Diferencia entre DKIM y SPF:", "a": "DKIM firma el correo; SPF indica qué servidores pueden enviarlo" },
+        { "q": "Alternativa cifrada a FTP sobre SSH:", "a": "SFTP" },
+        { "q": "En VoIP, ¿qué cifra TLS y qué cifra SRTP?", "a": "TLS, la señalización SIP; SRTP, la voz" },
+        { "q": "¿Qué es el toll fraud?", "a": "Fraude con llamadas internacionales usando la VoIP de otro" },
+        { "q": "Protocolo que automatiza los certificados TLS gratuitos:", "a": "ACME (Let’s Encrypt)" },
+        { "q": "¿Qué es OCSP stapling?", "a": "El servidor incluye el estado del certificado en el handshake TLS" },
+        { "q": "Diferencia entre SLI y SLA:", "a": "El SLI es la medida; el SLA es el acuerdo" },
+        { "q": "¿Qué aportan SIEM y SOAR?", "a": "El SIEM correlaciona eventos; el SOAR orquesta la respuesta" },
+        { "q": "¿Qué gestiona IAM?", "a": "Las identidades y los permisos de acceso" }
+      ]
+    },
+    {
+      "id": "ut4",
+      "title": "UT4 · Seguridad web",
+      "cards": [
+        { "q": "¿Qué es una inyección?", "a": "Meter código a través de las entradas de usuario" },
+        { "q": "¿Qué es XSS?", "a": "Ejecutar scripts en el navegador de otro usuario" },
+        { "q": "¿Qué es XXE?", "a": "Abusar de documentos XML para leer archivos internos" },
+        { "q": "¿Qué es CSRF?", "a": "Hacer que un usuario autenticado realice acciones sin querer" },
+        { "q": "¿Qué es SSRF?", "a": "Hacer que el servidor acceda a recursos internos o externos" },
+        { "q": "Herramienta de análisis estático de código:", "a": "SonarQube" },
+        { "q": "Herramienta que analiza dependencias vulnerables:", "a": "OWASP Dependency-Check" },
+        { "q": "¿Qué define la cabecera CSP?", "a": "Las fuentes de contenido permitidas" },
+        { "q": "Cabecera contra el clickjacking:", "a": "X-Frame-Options" },
+        { "q": "¿Qué hace HttpOnly en una cookie?", "a": "Impide leerla con JavaScript" },
+        { "q": "¿Qué hace Secure en una cookie?", "a": "Hace que solo se envíe por HTTPS" },
+        { "q": "¿Qué es un SBOM?", "a": "La lista de todas las dependencias de una aplicación" },
+        { "q": "¿Para qué sirve ELK Stack?", "a": "Para centralizar y visualizar logs" },
+        { "q": "Informe técnico frente a informe ejecutivo:", "a": "El técnico detalla hallazgos y soluciones; el ejecutivo resume para dirección" }
+      ]
+    },
+    {
+      "id": "ut5",
+      "title": "UT5 · Redes cableadas, inalámbricas y comunicaciones",
+      "cards": [
+        { "q": "¿Para qué sirve una VLAN?", "a": "Para dividir una red física en redes lógicas" },
+        { "q": "Seguridad Wi-Fi que usa SAE:", "a": "WPA3" },
+        { "q": "¿Qué es Snort?", "a": "Un sistema que detecta y previene intrusiones (IDS/IPS)" },
+        { "q": "¿Para qué sirve NetFlow?", "a": "Para exportar flujos de red y detectar anomalías" },
+        { "q": "Propósito de una VPN:", "a": "Crear un túnel cifrado para comunicarse de forma segura" },
+        { "q": "Versión de TLS recomendada:", "a": "TLS 1.3" },
+        { "q": "¿Qué es el rate limiting?", "a": "Limitar las solicitudes por unidad de tiempo" },
+        { "q": "¿Qué aporta una CDN?", "a": "Distribuye contenido, mitiga ataques y mejora la disponibilidad" },
+        { "q": "¿Para qué sirve BGP Flowspec?", "a": "Para distribuir reglas de filtrado contra DDoS" },
+        { "q": "¿Qué es un IMSI Catcher?", "a": "Una antena falsa que ataca redes móviles" },
+        { "q": "Ataque típico contra NFC:", "a": "Relay attack" },
+        { "q": "¿Qué separa SDN?", "a": "El plano de control y el plano de datos" },
+        { "q": "¿Qué hace Dynamic ARP Inspection?", "a": "Valida la relación IP-MAC para evitar ARP falsos" },
+        { "q": "¿Qué es NAC?", "a": "Control de acceso a la red según identidad y cumplimiento" }
+      ]
+    },
+    {
+      "id": "ut6",
+      "title": "UT6 · Dispositivos móviles e IoT",
+      "cards": [
+        { "q": "Almacén de credenciales en iOS:", "a": "Keychain" },
+        { "q": "Almacén de claves en Android:", "a": "Keystore" },
+        { "q": "Estándar IoT basado en IEEE 802.15.4:", "a": "Zigbee" },
+        { "q": "¿Qué hace el broker en MQTT?", "a": "Reparte los mensajes entre publicadores y suscriptores" },
+        { "q": "Amenaza muy común en IoT:", "a": "Las credenciales por defecto" },
+        { "q": "Secure Boot frente a Measured Boot:", "a": "Secure Boot solo ejecuta firmware firmado; Measured Boot registra mediciones del arranque" },
+        { "q": "¿Qué es el TEE?", "a": "Un entorno aislado del procesador para operaciones seguras" },
+        { "q": "¿Qué se hace si se pierde un móvil de empresa?", "a": "Borrado remoto de los datos corporativos" },
+        { "q": "Diferencia entre MDM y MAM:", "a": "MDM gestiona el dispositivo; MAM, las apps y datos de empresa" },
+        { "q": "¿Cómo se protegen las comunicaciones IoT?", "a": "Con cifrado TLS" },
+        { "q": "¿Qué es una actualización OTA?", "a": "Actualizar el firmware a distancia" },
+        { "q": "Primera acción ante un dispositivo comprometido:", "a": "Aislarlo" },
+        { "q": "Puente entre los dispositivos IoT e Internet:", "a": "Gateway" }
+      ]
+    },
+    {
+      "id": "ut7",
+      "title": "UT7 · Informes, documentación y mejora",
+      "cards": [
+        { "q": "¿Qué define una política de seguridad?", "a": "Los principios y directrices generales" },
+        { "q": "¿Qué detalla un procedimiento?", "a": "Los pasos para ejecutar una tarea" },
+        { "q": "¿Qué ofrece una guía?", "a": "Recomendaciones y buenas prácticas" },
+        { "q": "¿Qué contiene una CMDB?", "a": "Los activos tecnológicos y sus relaciones" },
+        { "q": "¿Qué es el SoA?", "a": "La lista de controles aplicables y su estado de implementación" },
+        { "q": "¿Qué es un gap analysis?", "a": "Comparar la situación actual con los requisitos" },
+        { "q": "Fases del ciclo PDCA:", "a": "Plan, Do, Check, Act" },
+        { "q": "Diferencia entre KPI y KRI:", "a": "El KPI mide el rendimiento; el KRI, el riesgo" },
+        { "q": "Acción preventiva frente a correctiva:", "a": "La preventiva evita que ocurra; la correctiva elimina la causa de lo ocurrido" },
+        { "q": "¿Qué es un quick win?", "a": "Una mejora rápida con beneficio inmediato" },
+        { "q": "Herramienta que genera informes de seguridad automáticos:", "a": "SIEM" },
+        { "q": "¿Qué integra una plataforma ITSM?", "a": "Documentación, flujos de trabajo y auditoría" },
+        { "q": "Documentación colaborativa con control de versiones:", "a": "Wiki corporativa" },
+        { "q": "¿Qué es un roadmap de seguridad?", "a": "El plan de acciones a corto, medio y largo plazo" }
+      ]
+    }
   ]
 };

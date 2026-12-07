@@ -3410,13 +3410,5693 @@ window.LINKIA_QUIZ_DATA_2 = {
       "id": "ssrs",
       "name": "SSRS",
       "finalExamSize": 30,
-      "units": []
+      "units": [
+        {
+          "id": "ut1",
+          "title": "Unidad 1",
+          "questions": [
+            {
+              "id": "ssrs-ut1-q1",
+              "question": "¿Qué principio de Zero Trust establece que debemos asumir una brecha por defecto?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Eliminar firewalls",
+                  "explanation": "Los firewalls siguen siendo útiles, sobre todo para segmentar."
+                },
+                {
+                  "id": "b",
+                  "text": "Acceso ilimitado",
+                  "explanation": "Es lo contrario: se aplica el mínimo privilegio."
+                },
+                {
+                  "id": "c",
+                  "text": "Asumir brecha por defecto",
+                  "explanation": "Correcto. Se trabaja como si el atacante ya estuviera dentro: se verifica todo y se limita el daño."
+                },
+                {
+                  "id": "d",
+                  "text": "No usar contraseñas",
+                  "explanation": "Zero Trust refuerza la autenticación; no dice que se quiten las contraseñas."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT1"
+            },
+            {
+              "id": "ssrs-ut1-q2",
+              "question": "¿Qué control asegura la integridad de los datos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Hash criptográfico",
+                  "explanation": "Correcto. Si el dato cambia, cambia su hash, así que se detecta la alteración."
+                },
+                {
+                  "id": "b",
+                  "text": "VPN",
+                  "explanation": "Protege la comunicación creando un túnel cifrado."
+                },
+                {
+                  "id": "c",
+                  "text": "DLP",
+                  "explanation": "Evita fugas de información, es decir, protege la confidencialidad."
+                },
+                {
+                  "id": "d",
+                  "text": "Cifrado AES",
+                  "explanation": "Cifrar protege la confidencialidad, no es el control típico de integridad."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT1"
+            },
+            {
+              "id": "ssrs-ut1-q3",
+              "question": "¿Cuál es un ejemplo de ataque pasivo?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Ransomware",
+                  "explanation": "Cifra los archivos de la víctima, es activo."
+                },
+                {
+                  "id": "b",
+                  "text": "Sniffing",
+                  "explanation": "Correcto. Solo escucha el tráfico, sin modificar nada."
+                },
+                {
+                  "id": "c",
+                  "text": "SQL Injection",
+                  "explanation": "Manipula consultas a la base de datos, es activo."
+                },
+                {
+                  "id": "d",
+                  "text": "Defacement",
+                  "explanation": "Modifica una web, así que es un ataque activo."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT1"
+            },
+            {
+              "id": "ssrs-ut1-q4",
+              "question": "¿Qué técnica de ingeniería social explota la urgencia o autoridad?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Hardening",
+                  "explanation": "Es una defensa: configurar el sistema de forma segura."
+                },
+                {
+                  "id": "b",
+                  "text": "Hashing",
+                  "explanation": "Es una función criptográfica, no un engaño."
+                },
+                {
+                  "id": "c",
+                  "text": "Microsegmentación",
+                  "explanation": "Es una defensa que divide la red en zonas pequeñas."
+                },
+                {
+                  "id": "d",
+                  "text": "Phishing",
+                  "explanation": "Correcto. Engaña con mensajes urgentes o que parecen de un jefe o un banco."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT1"
+            },
+            {
+              "id": "ssrs-ut1-q5",
+              "question": "¿Qué malware cifra archivos para pedir rescate?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Troyano",
+                  "explanation": "Se hace pasar por un programa legítimo."
+                },
+                {
+                  "id": "b",
+                  "text": "Spyware",
+                  "explanation": "Espía y roba información sin que se note."
+                },
+                {
+                  "id": "c",
+                  "text": "Adware",
+                  "explanation": "Muestra publicidad no deseada."
+                },
+                {
+                  "id": "d",
+                  "text": "Ransomware",
+                  "explanation": "Correcto. Cifra los archivos y pide un rescate para recuperarlos."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT1"
+            },
+            {
+              "id": "ssrs-ut1-q6",
+              "question": "¿Qué caso real evidenció la importancia de parches en SMBv1?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Stuxnet",
+                  "explanation": "Atacó sistemas industriales en Irán."
+                },
+                {
+                  "id": "b",
+                  "text": "WannaCry",
+                  "explanation": "Correcto. En 2017 se propagó con EternalBlue, un fallo de SMBv1 que ya tenía parche."
+                },
+                {
+                  "id": "c",
+                  "text": "Sony Pictures",
+                  "explanation": "Fue un robo y destrucción de datos en 2014, no el caso típico de SMBv1."
+                },
+                {
+                  "id": "d",
+                  "text": "Colonial Pipeline",
+                  "explanation": "Fue un ransomware de 2021 que entró por una cuenta VPN sin MFA."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT1"
+            },
+            {
+              "id": "ssrs-ut1-q7",
+              "question": "¿Qué fase del análisis de riesgos identifica activos y amenazas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Tratamiento",
+                  "explanation": "Decide qué hacer con los riesgos ya identificados y evaluados."
+                },
+                {
+                  "id": "b",
+                  "text": "Planificación",
+                  "explanation": "Organiza el trabajo, pero no identifica los activos y amenazas."
+                },
+                {
+                  "id": "c",
+                  "text": "Seguimiento",
+                  "explanation": "Revisa los riesgos y controles con el tiempo."
+                },
+                {
+                  "id": "d",
+                  "text": "Identificación",
+                  "explanation": "Correcto. Primero se identifica qué hay que proteger y de qué."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT1"
+            },
+            {
+              "id": "ssrs-ut1-q8",
+              "question": "¿Qué normativa establece principios de privacidad desde el diseño en la UE?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ISO 27001",
+                  "explanation": "Es una norma de gestión de seguridad, no una ley europea de privacidad."
+                },
+                {
+                  "id": "b",
+                  "text": "ENS",
+                  "explanation": "Es el esquema de seguridad del sector público español."
+                },
+                {
+                  "id": "c",
+                  "text": "NIST CSF",
+                  "explanation": "Es un marco de ciberseguridad de Estados Unidos."
+                },
+                {
+                  "id": "d",
+                  "text": "RGPD",
+                  "explanation": "Correcto. Su artículo 25 exige la protección de datos desde el diseño y por defecto."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT1"
+            },
+            {
+              "id": "ssrs-ut1-q9",
+              "question": "¿Qué control correctivo asegura recuperación tras un incidente?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "UEBA",
+                  "explanation": "Es de detección: analiza comportamientos raros."
+                },
+                {
+                  "id": "b",
+                  "text": "VPN",
+                  "explanation": "Es preventivo: protege la comunicación."
+                },
+                {
+                  "id": "c",
+                  "text": "Backups verificados",
+                  "explanation": "Correcto. Permiten restaurar los datos, y al estar verificados se sabe que funcionan."
+                },
+                {
+                  "id": "d",
+                  "text": "MFA",
+                  "explanation": "Es preventivo: dificulta el acceso no autorizado."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT1"
+            },
+            {
+              "id": "ssrs-ut1-q10",
+              "question": "¿Qué técnica mitiga ataques de 'password spraying'?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Backup 3-2-1",
+                  "explanation": "Sirve para recuperar datos."
+                },
+                {
+                  "id": "b",
+                  "text": "Deshabilitar macros",
+                  "explanation": "Protege de documentos maliciosos."
+                },
+                {
+                  "id": "c",
+                  "text": "Segmentación de red",
+                  "explanation": "Limita el movimiento por la red, no los intentos de contraseña."
+                },
+                {
+                  "id": "d",
+                  "text": "MFA",
+                  "explanation": "Correcto. Aunque acierten la contraseña, falta el segundo factor."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT1"
+            },
+            {
+              "id": "ssrs-ut1-q11",
+              "question": "¿Qué es un activo lógico?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Router",
+                  "explanation": "Es un equipo físico."
+                },
+                {
+                  "id": "b",
+                  "text": "CPD",
+                  "explanation": "Es una instalación física."
+                },
+                {
+                  "id": "c",
+                  "text": "Servidor físico",
+                  "explanation": "Es un equipo físico."
+                },
+                {
+                  "id": "d",
+                  "text": "Base de datos",
+                  "explanation": "Correcto. Es información o software, no algo físico."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT1"
+            },
+            {
+              "id": "ssrs-ut1-q12",
+              "question": "¿Qué herramienta detecta comportamientos anómalos en endpoints?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "KMS",
+                  "explanation": "Gestiona claves de cifrado."
+                },
+                {
+                  "id": "b",
+                  "text": "EDR",
+                  "explanation": "Correcto. Endpoint Detection and Response: vigila los equipos y responde a amenazas."
+                },
+                {
+                  "id": "c",
+                  "text": "Backup",
+                  "explanation": "Guarda copias de los datos."
+                },
+                {
+                  "id": "d",
+                  "text": "IAM",
+                  "explanation": "Gestiona identidades y permisos."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT1"
+            },
+            {
+              "id": "ssrs-ut1-q13",
+              "question": "¿Qué estándar regula la seguridad en España en el sector público?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ENS",
+                  "explanation": "Correcto. El Esquema Nacional de Seguridad es obligatorio en el sector público español."
+                },
+                {
+                  "id": "b",
+                  "text": "RGPD",
+                  "explanation": "Regula los datos personales en toda la UE."
+                },
+                {
+                  "id": "c",
+                  "text": "ISO 27001",
+                  "explanation": "Es una norma internacional y voluntaria."
+                },
+                {
+                  "id": "d",
+                  "text": "NIST CSF",
+                  "explanation": "Es un marco de Estados Unidos."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT1"
+            },
+            {
+              "id": "ssrs-ut1-q14",
+              "question": "¿Qué práctica protege la confidencialidad de contraseñas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Gestores de contraseñas",
+                  "explanation": "Correcto. Guardan las contraseñas cifradas y permiten usar una distinta en cada sitio."
+                },
+                {
+                  "id": "b",
+                  "text": "Hash criptográfico",
+                  "explanation": "Lo usa el servidor para almacenarlas; la práctica de protección para el usuario es el gestor."
+                },
+                {
+                  "id": "c",
+                  "text": "VPN",
+                  "explanation": "Protege la conexión, no cómo guardas las contraseñas."
+                },
+                {
+                  "id": "d",
+                  "text": "Backup",
+                  "explanation": "Sirve para recuperar datos."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT1"
+            },
+            {
+              "id": "ssrs-ut1-q15",
+              "question": "¿Qué control se usa para detectar MFA fatigue?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Cifrado TLS",
+                  "explanation": "Protege los datos en tránsito."
+                },
+                {
+                  "id": "b",
+                  "text": "Reglas SIEM",
+                  "explanation": "Correcto. Detectan muchas peticiones MFA seguidas y generan una alerta."
+                },
+                {
+                  "id": "c",
+                  "text": "Política IAM",
+                  "explanation": "Define permisos, pero no detecta el bombardeo de avisos."
+                },
+                {
+                  "id": "d",
+                  "text": "Redundancia N+1",
+                  "explanation": "Da disponibilidad, no detecta ataques."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT1"
+            }
+          ]
+        },
+        {
+          "id": "ut2",
+          "title": "Unidad 2",
+          "questions": [
+            {
+              "id": "ssrs-ut2-q1",
+              "question": "¿Qué es la seguridad física en entornos TIC?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Gestión de usuarios en Linux",
+                  "explanation": "Es seguridad lógica."
+                },
+                {
+                  "id": "b",
+                  "text": "Implementación de TLS",
+                  "explanation": "Es seguridad lógica: cifra comunicaciones."
+                },
+                {
+                  "id": "c",
+                  "text": "Medidas para proteger hardware e instalaciones",
+                  "explanation": "Correcto. Protege lo material: equipos, salas, accesos, energía y clima."
+                },
+                {
+                  "id": "d",
+                  "text": "Configuración de contraseñas seguras",
+                  "explanation": "Es seguridad lógica."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT2"
+            },
+            {
+              "id": "ssrs-ut2-q2",
+              "question": "¿Qué elemento pertenece a la seguridad física?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Configuración de firewalls",
+                  "explanation": "Es seguridad lógica de red."
+                },
+                {
+                  "id": "b",
+                  "text": "Control de accesos biométricos",
+                  "explanation": "Correcto. Controla quién entra físicamente en la sala."
+                },
+                {
+                  "id": "c",
+                  "text": "Gestión de logs",
+                  "explanation": "Es seguridad lógica."
+                },
+                {
+                  "id": "d",
+                  "text": "Cifrado LUKS",
+                  "explanation": "Es seguridad lógica: cifra discos."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT2"
+            },
+            {
+              "id": "ssrs-ut2-q3",
+              "question": "¿Qué parámetros ambientales son críticos en un CPD?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Número de usuarios conectados",
+                  "explanation": "Es un dato de uso del sistema."
+                },
+                {
+                  "id": "b",
+                  "text": "Temperatura y humedad",
+                  "explanation": "Correcto. El calor y la humedad inadecuada dañan los equipos."
+                },
+                {
+                  "id": "c",
+                  "text": "Cantidad de discos duros",
+                  "explanation": "Es un dato de almacenamiento."
+                },
+                {
+                  "id": "d",
+                  "text": "Memoria RAM y CPU",
+                  "explanation": "Son recursos del equipo, no del ambiente."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT2"
+            },
+            {
+              "id": "ssrs-ut2-q4",
+              "question": "¿Qué sistema de extinción protege mejor equipos TIC?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Gases inertizados (FM-200, Novec 1230)",
+                  "explanation": "Correcto. Apagan el fuego sin mojar ni dejar residuos en los equipos."
+                },
+                {
+                  "id": "b",
+                  "text": "Agua a presión",
+                  "explanation": "Provoca cortocircuitos y destruye los equipos."
+                },
+                {
+                  "id": "c",
+                  "text": "Arena química",
+                  "explanation": "Deja residuos y no es adecuada para equipos."
+                },
+                {
+                  "id": "d",
+                  "text": "Extintores de espuma",
+                  "explanation": "La espuma contiene agua y daña los equipos."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT2"
+            },
+            {
+              "id": "ssrs-ut2-q5",
+              "question": "¿Qué es el hardening?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Una técnica de backup",
+                  "explanation": "El backup sirve para recuperar datos."
+                },
+                {
+                  "id": "b",
+                  "text": "Una política de VLAN",
+                  "explanation": "Las VLAN segmentan la red."
+                },
+                {
+                  "id": "c",
+                  "text": "Un tipo de RAID",
+                  "explanation": "El RAID combina discos."
+                },
+                {
+                  "id": "d",
+                  "text": "Configuración segura para reducir vulnerabilidades",
+                  "explanation": "Correcto. Se quitan servicios innecesarios y se ajusta la configuración para reducir riesgos."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT2"
+            },
+            {
+              "id": "ssrs-ut2-q6",
+              "question": "¿Qué organización publica benchmarks de seguridad?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ISO",
+                  "explanation": "Publica normas como la ISO 27001."
+                },
+                {
+                  "id": "b",
+                  "text": "CIS (Center for Internet Security)",
+                  "explanation": "Correcto. Publica los CIS Benchmarks, guías de configuración segura."
+                },
+                {
+                  "id": "c",
+                  "text": "NIST",
+                  "explanation": "Publica marcos y guías como el CSF; los benchmarks conocidos son los del CIS."
+                },
+                {
+                  "id": "d",
+                  "text": "IEEE",
+                  "explanation": "Publica estándares técnicos como el 802.11."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT2"
+            },
+            {
+              "id": "ssrs-ut2-q7",
+              "question": "¿Qué establece el principio de mínimos privilegios?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Permitir todo por defecto",
+                  "explanation": "Es lo contrario: se deniega por defecto."
+                },
+                {
+                  "id": "b",
+                  "text": "Evitar contraseñas",
+                  "explanation": "No tiene relación con las contraseñas."
+                },
+                {
+                  "id": "c",
+                  "text": "Conceder solo permisos necesarios",
+                  "explanation": "Correcto. Cada usuario tiene solo lo que necesita para su trabajo."
+                },
+                {
+                  "id": "d",
+                  "text": "Asignar siempre privilegios de root",
+                  "explanation": "Dar root a todos es justo lo que se evita."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT2"
+            },
+            {
+              "id": "ssrs-ut2-q8",
+              "question": "¿Qué marco gestiona autenticación en Linux?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "WSUS",
+                  "explanation": "Distribuye actualizaciones de Windows."
+                },
+                {
+                  "id": "b",
+                  "text": "PAM",
+                  "explanation": "Correcto. Pluggable Authentication Modules: módulos que controlan la autenticación."
+                },
+                {
+                  "id": "c",
+                  "text": "IIS",
+                  "explanation": "Es el servidor web de Microsoft."
+                },
+                {
+                  "id": "d",
+                  "text": "Ansible",
+                  "explanation": "Automatiza configuraciones."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT2"
+            },
+            {
+              "id": "ssrs-ut2-q9",
+              "question": "¿Qué significa MFA?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Auditoría manual",
+                  "explanation": "No tiene relación con auditorías."
+                },
+                {
+                  "id": "b",
+                  "text": "Almacenamiento redundante",
+                  "explanation": "Eso sería, por ejemplo, un RAID."
+                },
+                {
+                  "id": "c",
+                  "text": "Autenticación multifactor",
+                  "explanation": "Correcto. Combina dos o más factores: algo que sabes, tienes o eres."
+                },
+                {
+                  "id": "d",
+                  "text": "Firewall de aplicaciones",
+                  "explanation": "Eso es un WAF."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT2"
+            },
+            {
+              "id": "ssrs-ut2-q10",
+              "question": "¿Qué herramienta cifra discos en Windows?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "BitLocker",
+                  "explanation": "Correcto. Es el cifrado de disco completo incluido en Windows."
+                },
+                {
+                  "id": "b",
+                  "text": "TPM",
+                  "explanation": "Es el chip que guarda las claves; el cifrado lo hace BitLocker."
+                },
+                {
+                  "id": "c",
+                  "text": "OpenSSL",
+                  "explanation": "Es una biblioteca para cifrado y certificados."
+                },
+                {
+                  "id": "d",
+                  "text": "LUKS",
+                  "explanation": "Es el cifrado de disco de Linux."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT2"
+            },
+            {
+              "id": "ssrs-ut2-q11",
+              "question": "¿Qué estándar usa LUKS habitualmente?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "AES",
+                  "explanation": "Correcto. Es un cifrado simétrico, rápido y seguro para discos."
+                },
+                {
+                  "id": "b",
+                  "text": "SHA1",
+                  "explanation": "Es una función hash obsoleta, no cifra."
+                },
+                {
+                  "id": "c",
+                  "text": "MD5",
+                  "explanation": "Es una función hash insegura, no cifra."
+                },
+                {
+                  "id": "d",
+                  "text": "RSA",
+                  "explanation": "Es asimétrico y lento para cifrar un disco."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT2"
+            },
+            {
+              "id": "ssrs-ut2-q12",
+              "question": "¿Qué protocolo cifra comunicaciones en red?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "SNMP",
+                  "explanation": "Las versiones 1 y 2c no cifran; solo lo permite la v3."
+                },
+                {
+                  "id": "b",
+                  "text": "FTP",
+                  "explanation": "Envía todo en texto plano."
+                },
+                {
+                  "id": "c",
+                  "text": "SMTP",
+                  "explanation": "Por sí solo no cifra el correo."
+                },
+                {
+                  "id": "d",
+                  "text": "TLS",
+                  "explanation": "Correcto. Cifra los datos en tránsito, como en HTTPS."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT2"
+            },
+            {
+              "id": "ssrs-ut2-q13",
+              "question": "¿Qué chip asegura claves y arranque íntegro?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "CPU",
+                  "explanation": "Ejecuta instrucciones; la función de guardar claves es del TPM."
+                },
+                {
+                  "id": "b",
+                  "text": "GPU",
+                  "explanation": "Procesa gráficos."
+                },
+                {
+                  "id": "c",
+                  "text": "SSD",
+                  "explanation": "Es almacenamiento."
+                },
+                {
+                  "id": "d",
+                  "text": "TPM",
+                  "explanation": "Correcto. Guarda claves y mediciones de arranque en hardware protegido."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT2"
+            },
+            {
+              "id": "ssrs-ut2-q14",
+              "question": "¿Qué herramienta de automatización despliega parches?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "DHCP",
+                  "explanation": "Asigna direcciones IP."
+                },
+                {
+                  "id": "b",
+                  "text": "Ansible",
+                  "explanation": "Correcto. Con playbooks aplica parches a muchos equipos a la vez."
+                },
+                {
+                  "id": "c",
+                  "text": "Samba",
+                  "explanation": "Comparte archivos e impresoras."
+                },
+                {
+                  "id": "d",
+                  "text": "Apache",
+                  "explanation": "Es un servidor web."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT2"
+            },
+            {
+              "id": "ssrs-ut2-q15",
+              "question": "¿Qué herramienta recolecta y analiza logs?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Wazuh",
+                  "explanation": "Correcto. Es una plataforma SIEM/XDR open source que centraliza y analiza logs."
+                },
+                {
+                  "id": "b",
+                  "text": "RAID",
+                  "explanation": "Combina discos."
+                },
+                {
+                  "id": "c",
+                  "text": "BitLocker",
+                  "explanation": "Cifra discos en Windows."
+                },
+                {
+                  "id": "d",
+                  "text": "LUKS",
+                  "explanation": "Cifra discos en Linux."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT2"
+            }
+          ]
+        },
+        {
+          "id": "ut3",
+          "title": "Unidad 3",
+          "questions": [
+            {
+              "id": "ssrs-ut3-q1",
+              "question": "¿Qué protocolo añade firmas digitales para validar respuestas DNS?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "DHCP",
+                  "explanation": "Asigna direcciones IP."
+                },
+                {
+                  "id": "b",
+                  "text": "SMTP",
+                  "explanation": "Envía correo."
+                },
+                {
+                  "id": "c",
+                  "text": "ICMP",
+                  "explanation": "Envía mensajes de control, como el ping."
+                },
+                {
+                  "id": "d",
+                  "text": "DNSSEC",
+                  "explanation": "Correcto. Firma los registros DNS para comprobar que no se han falsificado."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT3"
+            },
+            {
+              "id": "ssrs-ut3-q2",
+              "question": "¿Qué técnica separa las consultas DNS internas y externas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Subnetting",
+                  "explanation": "Divide una red IP en subredes."
+                },
+                {
+                  "id": "b",
+                  "text": "Proxy ARP",
+                  "explanation": "Responde peticiones ARP en nombre de otro equipo."
+                },
+                {
+                  "id": "c",
+                  "text": "NAT",
+                  "explanation": "Traduce direcciones privadas y públicas."
+                },
+                {
+                  "id": "d",
+                  "text": "Split-DNS",
+                  "explanation": "Correcto. Da respuestas distintas según la consulta venga de dentro o de fuera."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT3"
+            },
+            {
+              "id": "ssrs-ut3-q3",
+              "question": "¿Qué ataque explota respuestas DNS para saturar a una víctima?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ARP spoofing",
+                  "explanation": "Falsifica la relación IP-MAC en la red local."
+                },
+                {
+                  "id": "b",
+                  "text": "SQL injection",
+                  "explanation": "Ataca la base de datos de una aplicación."
+                },
+                {
+                  "id": "c",
+                  "text": "Amplificación DNS",
+                  "explanation": "Correcto. Con consultas pequeñas y la IP falsificada se envían respuestas enormes a la víctima."
+                },
+                {
+                  "id": "d",
+                  "text": "Ping sweep",
+                  "explanation": "Busca qué equipos están activos."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT3"
+            },
+            {
+              "id": "ssrs-ut3-q4",
+              "question": "¿Qué cabecera HTTP fuerza a los navegadores a usar siempre HTTPS?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "X-Frame-Options",
+                  "explanation": "Evita que la web se cargue dentro de un marco."
+                },
+                {
+                  "id": "b",
+                  "text": "CSP",
+                  "explanation": "Define de dónde se puede cargar contenido."
+                },
+                {
+                  "id": "c",
+                  "text": "HSTS",
+                  "explanation": "Correcto. Strict-Transport-Security: el navegador usa solo HTTPS con ese sitio."
+                },
+                {
+                  "id": "d",
+                  "text": "X-Powered-By",
+                  "explanation": "Solo informa de la tecnología del servidor; conviene ocultarla."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT3"
+            },
+            {
+              "id": "ssrs-ut3-q5",
+              "question": "¿Qué sistema añade una firma digital a los correos electrónicos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "TLS",
+                  "explanation": "Cifra la conexión, no firma el mensaje."
+                },
+                {
+                  "id": "b",
+                  "text": "DKIM",
+                  "explanation": "Correcto. Firma el mensaje con una clave privada y la pública se publica en el DNS."
+                },
+                {
+                  "id": "c",
+                  "text": "FTP",
+                  "explanation": "Transfiere archivos."
+                },
+                {
+                  "id": "d",
+                  "text": "SPF",
+                  "explanation": "Indica qué servidores pueden enviar correo, pero no firma."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT3"
+            },
+            {
+              "id": "ssrs-ut3-q6",
+              "question": "¿Qué protocolo reemplaza FTP plano transmitiendo datos cifrados sobre SSH?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "SFTP",
+                  "explanation": "Correcto. Transfiere archivos dentro de una conexión SSH cifrada."
+                },
+                {
+                  "id": "b",
+                  "text": "POP3",
+                  "explanation": "Sirve para descargar correo."
+                },
+                {
+                  "id": "c",
+                  "text": "HTTP",
+                  "explanation": "Es el protocolo web sin cifrar."
+                },
+                {
+                  "id": "d",
+                  "text": "TFTP",
+                  "explanation": "Es una versión simple de FTP, sin cifrado ni autenticación."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT3"
+            },
+            {
+              "id": "ssrs-ut3-q7",
+              "question": "¿Qué protocolo cifra la señalización en VoIP para proteger mensajes SIP?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ICMP",
+                  "explanation": "Es un protocolo de control de red."
+                },
+                {
+                  "id": "b",
+                  "text": "BGP",
+                  "explanation": "Intercambia rutas entre sistemas autónomos."
+                },
+                {
+                  "id": "c",
+                  "text": "SRTP",
+                  "explanation": "Cifra la voz (el audio), no la señalización."
+                },
+                {
+                  "id": "d",
+                  "text": "TLS",
+                  "explanation": "Correcto. Protege la señalización SIP (SIPS)."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT3"
+            },
+            {
+              "id": "ssrs-ut3-q8",
+              "question": "¿Qué amenaza en VoIP consiste en realizar llamadas internacionales fraudulentas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ARP spoofing",
+                  "explanation": "Falsifica direcciones MAC en la red local."
+                },
+                {
+                  "id": "b",
+                  "text": "Toll fraud",
+                  "explanation": "Correcto. El atacante usa la centralita ajena para hacer llamadas caras."
+                },
+                {
+                  "id": "c",
+                  "text": "Phishing",
+                  "explanation": "Engaña para robar datos, no es fraude de llamadas."
+                },
+                {
+                  "id": "d",
+                  "text": "Ping of death",
+                  "explanation": "Es un ataque con paquetes ping mal formados."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT3"
+            },
+            {
+              "id": "ssrs-ut3-q9",
+              "question": "¿Qué protocolo automatiza la emisión y renovación de certificados TLS gratuitos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "SCP",
+                  "explanation": "Copia archivos por SSH."
+                },
+                {
+                  "id": "b",
+                  "text": "SSLv2",
+                  "explanation": "Es una versión de SSL obsoleta e insegura."
+                },
+                {
+                  "id": "c",
+                  "text": "ACME/Let’s Encrypt",
+                  "explanation": "Correcto. ACME es el protocolo y Let’s Encrypt la autoridad que da certificados gratuitos."
+                },
+                {
+                  "id": "d",
+                  "text": "SMTP",
+                  "explanation": "Envía correo."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT3"
+            },
+            {
+              "id": "ssrs-ut3-q10",
+              "question": "¿Qué técnica incluye el estado de un certificado durante el handshake TLS?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "NAT",
+                  "explanation": "Traduce direcciones IP."
+                },
+                {
+                  "id": "b",
+                  "text": "SPF",
+                  "explanation": "Valida servidores de correo."
+                },
+                {
+                  "id": "c",
+                  "text": "OCSP stapling",
+                  "explanation": "Correcto. El servidor adjunta la respuesta OCSP, que dice si el certificado está revocado."
+                },
+                {
+                  "id": "d",
+                  "text": "CSP",
+                  "explanation": "Controla qué contenido carga una web."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT3"
+            },
+            {
+              "id": "ssrs-ut3-q11",
+              "question": "¿Qué política obliga a los navegadores a usar siempre HTTPS?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "SSLv2",
+                  "explanation": "Es un cifrado obsoleto."
+                },
+                {
+                  "id": "b",
+                  "text": "DNSSEC",
+                  "explanation": "Firma respuestas DNS."
+                },
+                {
+                  "id": "c",
+                  "text": "ICMP",
+                  "explanation": "Es un protocolo de control de red."
+                },
+                {
+                  "id": "d",
+                  "text": "HSTS",
+                  "explanation": "Correcto. Tras recibirla, el navegador no vuelve a usar HTTP con ese sitio."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT3"
+            },
+            {
+              "id": "ssrs-ut3-q12",
+              "question": "¿Qué métrica mide la calidad de un servicio, como latencia o disponibilidad?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "KPI",
+                  "explanation": "Mide objetivos de negocio en general."
+                },
+                {
+                  "id": "b",
+                  "text": "API",
+                  "explanation": "Es una interfaz entre programas."
+                },
+                {
+                  "id": "c",
+                  "text": "SLI",
+                  "explanation": "Correcto. Service Level Indicator: es el valor medido, como latencia o disponibilidad."
+                },
+                {
+                  "id": "d",
+                  "text": "SLA",
+                  "explanation": "Es el acuerdo o contrato, no la medición."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT3"
+            },
+            {
+              "id": "ssrs-ut3-q13",
+              "question": "¿Qué herramienta correlaciona eventos de seguridad y permite orquestar respuestas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "FTP",
+                  "explanation": "Transfiere archivos."
+                },
+                {
+                  "id": "b",
+                  "text": "SIEM/SOAR",
+                  "explanation": "Correcto. El SIEM correlaciona los eventos y el SOAR automatiza la respuesta."
+                },
+                {
+                  "id": "c",
+                  "text": "DNSSEC",
+                  "explanation": "Solo protege el DNS."
+                },
+                {
+                  "id": "d",
+                  "text": "IDS",
+                  "explanation": "Detecta intrusiones, pero no orquesta respuestas."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT3"
+            },
+            {
+              "id": "ssrs-ut3-q14",
+              "question": "¿Qué concepto en cloud define permisos y accesos basados en mínimos privilegios?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "VPN",
+                  "explanation": "Crea un túnel cifrado."
+                },
+                {
+                  "id": "b",
+                  "text": "MPLS",
+                  "explanation": "Es una técnica de transporte en redes de operador."
+                },
+                {
+                  "id": "c",
+                  "text": "SLA",
+                  "explanation": "Es un acuerdo de nivel de servicio."
+                },
+                {
+                  "id": "d",
+                  "text": "IAM",
+                  "explanation": "Correcto. Identity and Access Management: quién puede acceder y a qué."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT3"
+            },
+            {
+              "id": "ssrs-ut3-q15",
+              "question": "¿Qué sistema mantiene inventarios y topologías lógicas de red?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "SMTP",
+                  "explanation": "Envía correo."
+                },
+                {
+                  "id": "b",
+                  "text": "DNS",
+                  "explanation": "Resuelve nombres."
+                },
+                {
+                  "id": "c",
+                  "text": "FTP",
+                  "explanation": "Transfiere archivos."
+                },
+                {
+                  "id": "d",
+                  "text": "CMDB",
+                  "explanation": "Correcto. Guarda los elementos de configuración y sus relaciones."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT3"
+            }
+          ]
+        },
+        {
+          "id": "ut4",
+          "title": "Unidad 4",
+          "questions": [
+            {
+              "id": "ssrs-ut4-q1",
+              "question": "¿Qué tipo de vulnerabilidad permite inyectar código en las entradas de usuario?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "CSRF",
+                  "explanation": "Aprovecha la sesión del usuario para enviar peticiones."
+                },
+                {
+                  "id": "b",
+                  "text": "XSS",
+                  "explanation": "Es un caso concreto que se ejecuta en el navegador; la categoría general es inyección."
+                },
+                {
+                  "id": "c",
+                  "text": "SSRF",
+                  "explanation": "Hace que el servidor lance peticiones."
+                },
+                {
+                  "id": "d",
+                  "text": "Inyección",
+                  "explanation": "Correcto. La entrada del usuario se interpreta como código o consulta, como en SQLi."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT4"
+            },
+            {
+              "id": "ssrs-ut4-q2",
+              "question": "¿Qué vulnerabilidad permite ejecutar scripts en el navegador de otro usuario?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "XSS",
+                  "explanation": "Correcto. Cross-Site Scripting: el script se ejecuta en el navegador de la víctima."
+                },
+                {
+                  "id": "b",
+                  "text": "XXE",
+                  "explanation": "Abusa del procesado de XML."
+                },
+                {
+                  "id": "c",
+                  "text": "CSRF",
+                  "explanation": "Envía peticiones en nombre del usuario, sin inyectar scripts."
+                },
+                {
+                  "id": "d",
+                  "text": "SQLi",
+                  "explanation": "Ataca la base de datos."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT4"
+            },
+            {
+              "id": "ssrs-ut4-q3",
+              "question": "¿Qué ataque explota documentos XML para acceder a archivos internos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "XXE",
+                  "explanation": "Correcto. XML External Entity: usa entidades externas para leer archivos del servidor."
+                },
+                {
+                  "id": "b",
+                  "text": "SSRF",
+                  "explanation": "Fuerza peticiones desde el servidor, no se basa en XML."
+                },
+                {
+                  "id": "c",
+                  "text": "CSRF",
+                  "explanation": "Abusa de la sesión del usuario."
+                },
+                {
+                  "id": "d",
+                  "text": "XSS",
+                  "explanation": "Ejecuta scripts en el navegador."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT4"
+            },
+            {
+              "id": "ssrs-ut4-q4",
+              "question": "¿Qué ataque induce a un usuario autenticado a realizar acciones no deseadas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "CSRF",
+                  "explanation": "Correcto. Aprovecha que la sesión está abierta para enviar peticiones sin que lo sepa."
+                },
+                {
+                  "id": "b",
+                  "text": "XSS",
+                  "explanation": "Ejecuta scripts en el navegador."
+                },
+                {
+                  "id": "c",
+                  "text": "SSRF",
+                  "explanation": "La petición la hace el servidor, no el usuario."
+                },
+                {
+                  "id": "d",
+                  "text": "XXE",
+                  "explanation": "Abusa del procesado de XML."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT4"
+            },
+            {
+              "id": "ssrs-ut4-q5",
+              "question": "¿Qué vulnerabilidad permite a un servidor acceder a recursos internos o externos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "CSRF",
+                  "explanation": "La petición sale del navegador del usuario."
+                },
+                {
+                  "id": "b",
+                  "text": "XSS",
+                  "explanation": "El código se ejecuta en el navegador."
+                },
+                {
+                  "id": "c",
+                  "text": "SQLi",
+                  "explanation": "Ataca la base de datos con consultas."
+                },
+                {
+                  "id": "d",
+                  "text": "SSRF",
+                  "explanation": "Correcto. Server-Side Request Forgery: el atacante hace que el servidor lance peticiones."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT4"
+            },
+            {
+              "id": "ssrs-ut4-q6",
+              "question": "¿Qué herramienta se usa para análisis estático del código fuente?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "OWASP ZAP",
+                  "explanation": "Es análisis dinámico de la web en marcha."
+                },
+                {
+                  "id": "b",
+                  "text": "Burp Suite",
+                  "explanation": "Intercepta y prueba la web en marcha."
+                },
+                {
+                  "id": "c",
+                  "text": "Dradis",
+                  "explanation": "Sirve para organizar hallazgos e informes."
+                },
+                {
+                  "id": "d",
+                  "text": "SonarQube",
+                  "explanation": "Correcto. Es SAST: revisa el código sin ejecutarlo."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT4"
+            },
+            {
+              "id": "ssrs-ut4-q7",
+              "question": "¿Qué herramienta permite analizar vulnerabilidades en dependencias externas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Splunk",
+                  "explanation": "Analiza logs."
+                },
+                {
+                  "id": "b",
+                  "text": "Metasploit",
+                  "explanation": "Sirve para explotar vulnerabilidades."
+                },
+                {
+                  "id": "c",
+                  "text": "OWASP Dependency-Check",
+                  "explanation": "Correcto. Compara las librerías del proyecto con las vulnerabilidades (CVE) conocidas."
+                },
+                {
+                  "id": "d",
+                  "text": "ELK Stack",
+                  "explanation": "Centraliza y visualiza logs."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT4"
+            },
+            {
+              "id": "ssrs-ut4-q8",
+              "question": "¿Qué cabecera obliga al navegador a usar HTTPS?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "X-Frame-Options",
+                  "explanation": "Evita que la web se cargue en un marco."
+                },
+                {
+                  "id": "b",
+                  "text": "CSP",
+                  "explanation": "Controla las fuentes de contenido."
+                },
+                {
+                  "id": "c",
+                  "text": "X-Content-Type-Options",
+                  "explanation": "Evita que el navegador adivine el tipo de archivo."
+                },
+                {
+                  "id": "d",
+                  "text": "HSTS",
+                  "explanation": "Correcto. Fuerza al navegador a conectarse siempre por HTTPS."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT4"
+            },
+            {
+              "id": "ssrs-ut4-q9",
+              "question": "¿Qué cabecera define qué fuentes de contenido son permitidas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "CSP",
+                  "explanation": "Correcto. Content-Security-Policy: lista de orígenes permitidos para scripts, imágenes, etc."
+                },
+                {
+                  "id": "b",
+                  "text": "HSTS",
+                  "explanation": "Obliga a usar HTTPS."
+                },
+                {
+                  "id": "c",
+                  "text": "nosniff",
+                  "explanation": "Evita que el navegador adivine el tipo de archivo."
+                },
+                {
+                  "id": "d",
+                  "text": "X-Frame-Options",
+                  "explanation": "Solo controla los marcos (iframes)."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT4"
+            },
+            {
+              "id": "ssrs-ut4-q10",
+              "question": "¿Qué cabecera evita ataques de clickjacking?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "HSTS",
+                  "explanation": "Obliga a usar HTTPS."
+                },
+                {
+                  "id": "b",
+                  "text": "X-Frame-Options",
+                  "explanation": "Correcto. Impide que otra web cargue la página en un iframe para engañar con los clics."
+                },
+                {
+                  "id": "c",
+                  "text": "nosniff",
+                  "explanation": "Evita que el navegador adivine el tipo de archivo."
+                },
+                {
+                  "id": "d",
+                  "text": "CSP",
+                  "explanation": "Su directiva frame-ancestors también puede evitarlo, pero la cabecera específica es X-Frame-Options."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT4"
+            },
+            {
+              "id": "ssrs-ut4-q11",
+              "question": "¿Qué atributo de cookie impide acceso mediante JavaScript?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "SameSite",
+                  "explanation": "Limita el envío desde otros sitios, útil contra CSRF."
+                },
+                {
+                  "id": "b",
+                  "text": "HttpOnly",
+                  "explanation": "Correcto. JavaScript no puede leer la cookie, lo que reduce el robo de sesión por XSS."
+                },
+                {
+                  "id": "c",
+                  "text": "Domain",
+                  "explanation": "Indica para qué dominio vale la cookie."
+                },
+                {
+                  "id": "d",
+                  "text": "Secure",
+                  "explanation": "Hace que la cookie solo viaje por HTTPS."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT4"
+            },
+            {
+              "id": "ssrs-ut4-q12",
+              "question": "¿Qué técnica de autenticación requiere más de un factor de verificación?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "MFA",
+                  "explanation": "Correcto. Pide al menos dos factores de distinto tipo."
+                },
+                {
+                  "id": "b",
+                  "text": "CAPTCHA",
+                  "explanation": "Comprueba que eres una persona, no tu identidad."
+                },
+                {
+                  "id": "c",
+                  "text": "ABAC",
+                  "explanation": "Da permisos según atributos."
+                },
+                {
+                  "id": "d",
+                  "text": "RBAC",
+                  "explanation": "Da permisos según el rol."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT4"
+            },
+            {
+              "id": "ssrs-ut4-q13",
+              "question": "¿Qué documento lista todas las dependencias de una aplicación?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "GDPR",
+                  "explanation": "Es el reglamento de protección de datos."
+                },
+                {
+                  "id": "b",
+                  "text": "SLA",
+                  "explanation": "Es un acuerdo de servicio."
+                },
+                {
+                  "id": "c",
+                  "text": "CVSS",
+                  "explanation": "Es la puntuación de gravedad de vulnerabilidades."
+                },
+                {
+                  "id": "d",
+                  "text": "SBOM",
+                  "explanation": "Correcto. Software Bill of Materials: la lista de componentes y librerías."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT4"
+            },
+            {
+              "id": "ssrs-ut4-q14",
+              "question": "¿Qué herramienta se usa para centralizar y visualizar logs?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Dradis",
+                  "explanation": "Organiza hallazgos de auditoría."
+                },
+                {
+                  "id": "b",
+                  "text": "Nmap",
+                  "explanation": "Escanea puertos y servicios."
+                },
+                {
+                  "id": "c",
+                  "text": "OWASP ZAP",
+                  "explanation": "Analiza la seguridad de webs."
+                },
+                {
+                  "id": "d",
+                  "text": "ELK Stack",
+                  "explanation": "Correcto. Elasticsearch, Logstash y Kibana: recoge, busca y muestra logs."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT4"
+            },
+            {
+              "id": "ssrs-ut4-q15",
+              "question": "¿Qué informe documenta hallazgos, riesgo y remediaciones?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Informe de usuario",
+                  "explanation": "No es el informe de una auditoría."
+                },
+                {
+                  "id": "b",
+                  "text": "Informe financiero",
+                  "explanation": "Trata de dinero, no de vulnerabilidades."
+                },
+                {
+                  "id": "c",
+                  "text": "Informe técnico",
+                  "explanation": "Correcto. Detalla los fallos, su riesgo y cómo corregirlos, para el equipo técnico."
+                },
+                {
+                  "id": "d",
+                  "text": "Informe ejecutivo",
+                  "explanation": "Resume el riesgo para dirección, sin el detalle técnico."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT4"
+            }
+          ]
+        },
+        {
+          "id": "ut5",
+          "title": "Unidad 5",
+          "questions": [
+            {
+              "id": "ssrs-ut5-q1",
+              "question": "¿Qué técnica permite dividir una red física en varios dominios lógicos independientes?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ARP spoofing",
+                  "explanation": "Es un ataque en la red local."
+                },
+                {
+                  "id": "b",
+                  "text": "MITM",
+                  "explanation": "Es un ataque que intercepta comunicaciones."
+                },
+                {
+                  "id": "c",
+                  "text": "DHCP snooping",
+                  "explanation": "Protege de servidores DHCP falsos."
+                },
+                {
+                  "id": "d",
+                  "text": "VLAN",
+                  "explanation": "Correcto. Separa una red física en varias redes lógicas."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT5"
+            },
+            {
+              "id": "ssrs-ut5-q2",
+              "question": "¿Qué protocolo de seguridad inalámbrica utiliza SAE para una autenticación más robusta?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "WEP",
+                  "explanation": "Es antiguo y se rompe en minutos."
+                },
+                {
+                  "id": "b",
+                  "text": "WPA3",
+                  "explanation": "Correcto. Usa SAE, que resiste los ataques de diccionario sin conexión."
+                },
+                {
+                  "id": "c",
+                  "text": "TKIP",
+                  "explanation": "Es un cifrado antiguo, usado en WPA."
+                },
+                {
+                  "id": "d",
+                  "text": "WPA2",
+                  "explanation": "Su modo personal usa PSK con 4-way handshake."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT5"
+            },
+            {
+              "id": "ssrs-ut5-q3",
+              "question": "¿Qué herramienta se utiliza para detectar y prevenir intrusiones en la red?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "tcpdump",
+                  "explanation": "Captura tráfico por consola, pero no previene."
+                },
+                {
+                  "id": "b",
+                  "text": "Ping",
+                  "explanation": "Solo comprueba si un equipo responde."
+                },
+                {
+                  "id": "c",
+                  "text": "Snort",
+                  "explanation": "Correcto. Es un IDS/IPS que analiza el tráfico con reglas."
+                },
+                {
+                  "id": "d",
+                  "text": "Wireshark",
+                  "explanation": "Captura y muestra tráfico, pero no previene."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT5"
+            },
+            {
+              "id": "ssrs-ut5-q4",
+              "question": "¿Qué protocolo se utiliza para exportar información de flujos de red y detectar anomalías?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ICMP",
+                  "explanation": "Envía mensajes de control."
+                },
+                {
+                  "id": "b",
+                  "text": "ARP",
+                  "explanation": "Relaciona direcciones IP y MAC."
+                },
+                {
+                  "id": "c",
+                  "text": "NetFlow",
+                  "explanation": "Correcto. Exporta quién habla con quién, cuánto y cuándo."
+                },
+                {
+                  "id": "d",
+                  "text": "SMTP",
+                  "explanation": "Envía correo."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT5"
+            },
+            {
+              "id": "ssrs-ut5-q5",
+              "question": "¿Cuál de las siguientes opciones describe mejor el propósito de una VPN?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Permitir accesos públicos",
+                  "explanation": "Es lo contrario: protege un acceso privado."
+                },
+                {
+                  "id": "b",
+                  "text": "Bloquear todo el tráfico saliente",
+                  "explanation": "Eso lo haría un firewall."
+                },
+                {
+                  "id": "c",
+                  "text": "Crear un túnel cifrado para comunicación segura",
+                  "explanation": "Correcto. Protege los datos aunque pasen por una red no segura."
+                },
+                {
+                  "id": "d",
+                  "text": "Aumentar la velocidad de la red",
+                  "explanation": "El cifrado puede incluso reducirla un poco."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT5"
+            },
+            {
+              "id": "ssrs-ut5-q6",
+              "question": "¿Qué protocolo de comunicación segura se recomienda actualmente para HTTPS?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "TLS 1.3",
+                  "explanation": "Correcto. Es la versión más actual, segura y rápida."
+                },
+                {
+                  "id": "b",
+                  "text": "TLS 1.0",
+                  "explanation": "Está retirada por insegura."
+                },
+                {
+                  "id": "c",
+                  "text": "SSL 2.0",
+                  "explanation": "Es obsoleta e insegura."
+                },
+                {
+                  "id": "d",
+                  "text": "SSH 1.0",
+                  "explanation": "No es para HTTPS y además es obsoleta."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT5"
+            },
+            {
+              "id": "ssrs-ut5-q7",
+              "question": "¿Qué política obliga al navegador a usar siempre HTTPS?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "NAT",
+                  "explanation": "Traduce direcciones IP."
+                },
+                {
+                  "id": "b",
+                  "text": "CSP",
+                  "explanation": "Controla las fuentes de contenido."
+                },
+                {
+                  "id": "c",
+                  "text": "HSTS",
+                  "explanation": "Correcto. El navegador se conecta siempre por HTTPS a ese sitio."
+                },
+                {
+                  "id": "d",
+                  "text": "DLP",
+                  "explanation": "Evita fugas de datos."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT5"
+            },
+            {
+              "id": "ssrs-ut5-q8",
+              "question": "¿Qué técnica limita el número de solicitudes o conexiones por unidad de tiempo?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Flooding",
+                  "explanation": "Es un ataque de saturación."
+                },
+                {
+                  "id": "b",
+                  "text": "Rate limiting",
+                  "explanation": "Correcto. Frena abusos, fuerza bruta y parte de los DoS."
+                },
+                {
+                  "id": "c",
+                  "text": "NAT dinámico",
+                  "explanation": "Traduce direcciones, no limita solicitudes."
+                },
+                {
+                  "id": "d",
+                  "text": "VLAN hopping",
+                  "explanation": "Es un ataque para saltar de VLAN."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT5"
+            },
+            {
+              "id": "ssrs-ut5-q9",
+              "question": "¿Qué tecnología distribuye contenido para mitigar ataques y mejorar la disponibilidad?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "DHCP",
+                  "explanation": "Asigna direcciones IP."
+                },
+                {
+                  "id": "b",
+                  "text": "DNS",
+                  "explanation": "Resuelve nombres."
+                },
+                {
+                  "id": "c",
+                  "text": "IDS",
+                  "explanation": "Detecta intrusiones."
+                },
+                {
+                  "id": "d",
+                  "text": "CDN",
+                  "explanation": "Correcto. Reparte el contenido en muchos servidores y absorbe ataques."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT5"
+            },
+            {
+              "id": "ssrs-ut5-q10",
+              "question": "¿Qué extensión de BGP permite distribuir reglas de filtrado contra ataques DDoS?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "STP",
+                  "explanation": "Evita bucles entre switches."
+                },
+                {
+                  "id": "b",
+                  "text": "VRF",
+                  "explanation": "Separa tablas de rutas en un router."
+                },
+                {
+                  "id": "c",
+                  "text": "IPSec",
+                  "explanation": "Cifra tráfico IP."
+                },
+                {
+                  "id": "d",
+                  "text": "Flowspec",
+                  "explanation": "Correcto. Reparte reglas de filtrado entre routers usando BGP."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT5"
+            },
+            {
+              "id": "ssrs-ut5-q11",
+              "question": "¿Qué protocolo móvil puede ser atacado mediante IMSI Catchers?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "WiFi",
+                  "explanation": "Es una red local inalámbrica, no una red móvil."
+                },
+                {
+                  "id": "b",
+                  "text": "NFC",
+                  "explanation": "Es de muy corto alcance y no usa IMSI para conectarse."
+                },
+                {
+                  "id": "c",
+                  "text": "4G",
+                  "explanation": "Correcto. De las opciones, es la única red móvil; el IMSI Catcher se hace pasar por una antena."
+                },
+                {
+                  "id": "d",
+                  "text": "Ethernet",
+                  "explanation": "Es una red cableada."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT5"
+            },
+            {
+              "id": "ssrs-ut5-q12",
+              "question": "¿Qué tecnología de corto alcance se usa en pagos móviles y puede sufrir relay attacks?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Bluetooth",
+                  "explanation": "Tiene más alcance y no es la de pagos contactless."
+                },
+                {
+                  "id": "b",
+                  "text": "LTE",
+                  "explanation": "Es una red móvil de largo alcance."
+                },
+                {
+                  "id": "c",
+                  "text": "ZigBee",
+                  "explanation": "Se usa en domótica."
+                },
+                {
+                  "id": "d",
+                  "text": "NFC",
+                  "explanation": "Correcto. En el relay attack se retransmite la señal entre la tarjeta y el terminal."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT5"
+            },
+            {
+              "id": "ssrs-ut5-q13",
+              "question": "¿Qué arquitectura separa el plano de control y el de datos en las redes?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "VPN",
+                  "explanation": "Es un túnel cifrado."
+                },
+                {
+                  "id": "b",
+                  "text": "SDN",
+                  "explanation": "Correcto. Software Defined Networking: un controlador central dirige la red."
+                },
+                {
+                  "id": "c",
+                  "text": "LAN",
+                  "explanation": "Es una red local."
+                },
+                {
+                  "id": "d",
+                  "text": "WLAN",
+                  "explanation": "Es una red local inalámbrica."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT5"
+            },
+            {
+              "id": "ssrs-ut5-q14",
+              "question": "¿Qué mecanismo valida la correspondencia IP-MAC para evitar ataques ARP falsos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "NAT estático",
+                  "explanation": "Traduce una IP fija por otra."
+                },
+                {
+                  "id": "b",
+                  "text": "DNSSEC",
+                  "explanation": "Firma respuestas DNS."
+                },
+                {
+                  "id": "c",
+                  "text": "Dynamic ARP Inspection",
+                  "explanation": "Correcto. DAI compara los paquetes ARP con la tabla de DHCP snooping."
+                },
+                {
+                  "id": "d",
+                  "text": "Port mirroring",
+                  "explanation": "Copia el tráfico a otro puerto para analizarlo."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT5"
+            },
+            {
+              "id": "ssrs-ut5-q15",
+              "question": "¿Qué tecnología permite controlar el acceso a la red verificando identidad y cumplimiento?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "DHCP",
+                  "explanation": "Asigna direcciones IP."
+                },
+                {
+                  "id": "b",
+                  "text": "NAC",
+                  "explanation": "Correcto. Network Access Control: comprueba quién eres y si el equipo cumple las normas."
+                },
+                {
+                  "id": "c",
+                  "text": "FTP",
+                  "explanation": "Transfiere archivos."
+                },
+                {
+                  "id": "d",
+                  "text": "SMTP",
+                  "explanation": "Envía correo."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT5"
+            }
+          ]
+        },
+        {
+          "id": "ut6",
+          "title": "Unidad 6",
+          "questions": [
+            {
+              "id": "ssrs-ut6-q1",
+              "question": "En iOS, el almacenamiento seguro de credenciales se gestiona mediante:",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "SafeStore",
+                  "explanation": "No es un componente de iOS."
+                },
+                {
+                  "id": "b",
+                  "text": "Vault",
+                  "explanation": "No es el almacén de credenciales de iOS."
+                },
+                {
+                  "id": "c",
+                  "text": "Registry",
+                  "explanation": "Es la base de configuración de Windows."
+                },
+                {
+                  "id": "d",
+                  "text": "Keychain",
+                  "explanation": "Correcto. Es el almacén cifrado de contraseñas y claves de Apple."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT6"
+            },
+            {
+              "id": "ssrs-ut6-q2",
+              "question": "¿Qué componente proporciona almacenamiento de claves protegido por hardware en Android?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Keystore",
+                  "explanation": "Correcto. Guarda las claves de forma que no se puedan extraer, con apoyo del hardware."
+                },
+                {
+                  "id": "b",
+                  "text": "TrustStore",
+                  "explanation": "Guarda certificados de confianza, no claves privadas protegidas."
+                },
+                {
+                  "id": "c",
+                  "text": "BIOS",
+                  "explanation": "Es firmware de PC."
+                },
+                {
+                  "id": "d",
+                  "text": "TPM",
+                  "explanation": "Es el chip típico de los PC."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT6"
+            },
+            {
+              "id": "ssrs-ut6-q3",
+              "question": "¿Qué estándar inalámbrico IoT se basa en IEEE 802.15.4?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "NFC",
+                  "explanation": "Usa otras normas, como la ISO 14443."
+                },
+                {
+                  "id": "b",
+                  "text": "Zigbee",
+                  "explanation": "Correcto. Usa IEEE 802.15.4, con bajo consumo y red en malla."
+                },
+                {
+                  "id": "c",
+                  "text": "Wi-Fi",
+                  "explanation": "Usa IEEE 802.11."
+                },
+                {
+                  "id": "d",
+                  "text": "Bluetooth",
+                  "explanation": "Viene del IEEE 802.15.1."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT6"
+            },
+            {
+              "id": "ssrs-ut6-q4",
+              "question": "¿Qué elemento central en MQTT gestiona la comunicación entre publicadores y suscriptores?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Router",
+                  "explanation": "Encamina paquetes entre redes."
+                },
+                {
+                  "id": "b",
+                  "text": "Gateway",
+                  "explanation": "Conecta redes o protocolos distintos."
+                },
+                {
+                  "id": "c",
+                  "text": "Proxy",
+                  "explanation": "Hace de intermediario web, no es parte de MQTT."
+                },
+                {
+                  "id": "d",
+                  "text": "Broker",
+                  "explanation": "Correcto. Recibe los mensajes y los reparte a los suscriptores de cada tema (topic)."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT6"
+            },
+            {
+              "id": "ssrs-ut6-q5",
+              "question": "¿Cuál es una amenaza común en dispositivos IoT?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Alta redundancia",
+                  "explanation": "Mejora la disponibilidad."
+                },
+                {
+                  "id": "b",
+                  "text": "Uso de credenciales por defecto",
+                  "explanation": "Correcto. Muchos equipos siguen con admin/admin; así se propagó Mirai."
+                },
+                {
+                  "id": "c",
+                  "text": "Actualización automática",
+                  "explanation": "Es una buena práctica."
+                },
+                {
+                  "id": "d",
+                  "text": "Batería de larga duración",
+                  "explanation": "Es una ventaja, no una amenaza."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT6"
+            },
+            {
+              "id": "ssrs-ut6-q6",
+              "question": "¿Qué mecanismo garantiza que un dispositivo solo ejecute firmware firmado?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Root Access",
+                  "explanation": "Es acceso total, lo que aumenta el riesgo."
+                },
+                {
+                  "id": "b",
+                  "text": "BIOS Lock",
+                  "explanation": "No es el mecanismo que verifica firmas."
+                },
+                {
+                  "id": "c",
+                  "text": "Secure Boot",
+                  "explanation": "Correcto. Comprueba la firma del firmware antes de ejecutarlo."
+                },
+                {
+                  "id": "d",
+                  "text": "TPM",
+                  "explanation": "Guarda claves y mediciones, pero no bloquea por sí solo el firmware."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT6"
+            },
+            {
+              "id": "ssrs-ut6-q7",
+              "question": "¿Qué entorno aislado protege operaciones criptográficas dentro del procesador?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Sandbox",
+                  "explanation": "Aísla aplicaciones por software, no es una zona segura del procesador."
+                },
+                {
+                  "id": "b",
+                  "text": "Debug",
+                  "explanation": "Es para depurar y puede ser un riesgo."
+                },
+                {
+                  "id": "c",
+                  "text": "BIOS",
+                  "explanation": "Es firmware de arranque."
+                },
+                {
+                  "id": "d",
+                  "text": "TEE",
+                  "explanation": "Correcto. Trusted Execution Environment: zona aislada y segura del procesador."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT6"
+            },
+            {
+              "id": "ssrs-ut6-q8",
+              "question": "¿Qué función permite eliminar remotamente datos corporativos en caso de pérdida?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Desinstalación masiva",
+                  "explanation": "Quita aplicaciones, no es la función ante una pérdida."
+                },
+                {
+                  "id": "b",
+                  "text": "Factory reboot",
+                  "explanation": "Es solo un reinicio, no borra los datos a distancia."
+                },
+                {
+                  "id": "c",
+                  "text": "Bloqueo biométrico",
+                  "explanation": "Protege el acceso, pero no borra."
+                },
+                {
+                  "id": "d",
+                  "text": "Borrado remoto",
+                  "explanation": "Correcto. Remote wipe: borra los datos a distancia si se pierde el móvil."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT6"
+            },
+            {
+              "id": "ssrs-ut6-q9",
+              "question": "¿Qué servicio de gestión móvil permite separar datos personales y corporativos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "VPN",
+                  "explanation": "Cifra la conexión."
+                },
+                {
+                  "id": "b",
+                  "text": "IDS",
+                  "explanation": "Detecta intrusiones."
+                },
+                {
+                  "id": "c",
+                  "text": "SIEM",
+                  "explanation": "Correlaciona eventos de seguridad."
+                },
+                {
+                  "id": "d",
+                  "text": "MAM",
+                  "explanation": "Correcto. Mobile Application Management: gestiona solo las apps y datos de empresa."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT6"
+            },
+            {
+              "id": "ssrs-ut6-q10",
+              "question": "¿Qué mecanismo protege la confidencialidad de las comunicaciones IoT?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Cifrado TLS",
+                  "explanation": "Correcto. Cifra los datos que viajan entre el dispositivo y el servidor."
+                },
+                {
+                  "id": "b",
+                  "text": "Hash MD5",
+                  "explanation": "Es un hash inseguro y no cifra."
+                },
+                {
+                  "id": "c",
+                  "text": "NAT",
+                  "explanation": "Traduce direcciones, no cifra."
+                },
+                {
+                  "id": "d",
+                  "text": "ACL",
+                  "explanation": "Controla accesos, pero no cifra."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT6"
+            },
+            {
+              "id": "ssrs-ut6-q11",
+              "question": "¿Qué práctica reduce el riesgo de explotación por firmware desactualizado?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Reinicio forzado",
+                  "explanation": "Reiniciar no corrige el firmware."
+                },
+                {
+                  "id": "b",
+                  "text": "Reinicio periódico",
+                  "explanation": "Reiniciar no corrige el firmware."
+                },
+                {
+                  "id": "c",
+                  "text": "Desactivación de red",
+                  "explanation": "Deja el equipo sin servicio y no corrige el fallo."
+                },
+                {
+                  "id": "d",
+                  "text": "Actualización OTA",
+                  "explanation": "Correcto. Over-The-Air: instala parches a distancia."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT6"
+            },
+            {
+              "id": "ssrs-ut6-q12",
+              "question": "¿Qué acción inicial debe realizarse ante un dispositivo comprometido?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Eliminación",
+                  "explanation": "Puede destruir pruebas y no es el primer paso."
+                },
+                {
+                  "id": "b",
+                  "text": "Restauración",
+                  "explanation": "Se hace después, en la recuperación."
+                },
+                {
+                  "id": "c",
+                  "text": "Reconfiguración",
+                  "explanation": "Se hace después de contener y analizar."
+                },
+                {
+                  "id": "d",
+                  "text": "Aislamiento",
+                  "explanation": "Correcto. Se separa de la red para que el ataque no se extienda."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT6"
+            },
+            {
+              "id": "ssrs-ut6-q13",
+              "question": "¿Qué herramienta facilita la gestión centralizada de dispositivos móviles?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "DHCP",
+                  "explanation": "Asigna direcciones IP."
+                },
+                {
+                  "id": "b",
+                  "text": "MDM",
+                  "explanation": "Correcto. Mobile Device Management: configura, controla y bloquea los móviles de la empresa."
+                },
+                {
+                  "id": "c",
+                  "text": "IDS",
+                  "explanation": "Detecta intrusiones."
+                },
+                {
+                  "id": "d",
+                  "text": "DNS",
+                  "explanation": "Resuelve nombres."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT6"
+            },
+            {
+              "id": "ssrs-ut6-q14",
+              "question": "¿Qué componente de red IoT actúa como puente hacia Internet?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Switch",
+                  "explanation": "Conecta equipos dentro de la red local."
+                },
+                {
+                  "id": "b",
+                  "text": "Router",
+                  "explanation": "Encamina paquetes, pero no traduce protocolos IoT como el gateway."
+                },
+                {
+                  "id": "c",
+                  "text": "Gateway",
+                  "explanation": "Correcto. Une los dispositivos IoT con Internet y traduce protocolos."
+                },
+                {
+                  "id": "d",
+                  "text": "Bridge",
+                  "explanation": "Une segmentos de la misma red."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT6"
+            },
+            {
+              "id": "ssrs-ut6-q15",
+              "question": "¿Qué entorno técnico permite registrar mediciones del arranque para detectar manipulaciones?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Measured Boot",
+                  "explanation": "Correcto. Registra en el TPM cada paso del arranque para revisarlo después."
+                },
+                {
+                  "id": "b",
+                  "text": "Fast Boot",
+                  "explanation": "Solo acelera el arranque."
+                },
+                {
+                  "id": "c",
+                  "text": "Dynamic Boot",
+                  "explanation": "No es un mecanismo de seguridad."
+                },
+                {
+                  "id": "d",
+                  "text": "BIOS Boot",
+                  "explanation": "No registra mediciones."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT6"
+            }
+          ]
+        },
+        {
+          "id": "ut7",
+          "title": "Unidad 7",
+          "questions": [
+            {
+              "id": "ssrs-ut7-q1",
+              "question": "¿Qué documento define los principios y directrices generales de seguridad en una organización?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Instructivo",
+                  "explanation": "Explica una tarea muy concreta."
+                },
+                {
+                  "id": "b",
+                  "text": "Política de seguridad",
+                  "explanation": "Correcto. Es el documento de más alto nivel y lo aprueba la dirección."
+                },
+                {
+                  "id": "c",
+                  "text": "Guía",
+                  "explanation": "Da recomendaciones."
+                },
+                {
+                  "id": "d",
+                  "text": "Procedimiento",
+                  "explanation": "Detalla pasos, no principios."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT7"
+            },
+            {
+              "id": "ssrs-ut7-q2",
+              "question": "¿Qué documento detalla los pasos operativos para ejecutar una tarea de seguridad?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Procedimiento",
+                  "explanation": "Correcto. Explica paso a paso cómo hacer la tarea."
+                },
+                {
+                  "id": "b",
+                  "text": "Política",
+                  "explanation": "Da principios generales."
+                },
+                {
+                  "id": "c",
+                  "text": "Plan",
+                  "explanation": "Organiza acciones y plazos."
+                },
+                {
+                  "id": "d",
+                  "text": "Informe",
+                  "explanation": "Presenta resultados."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT7"
+            },
+            {
+              "id": "ssrs-ut7-q3",
+              "question": "¿Qué tipo de documento ofrece recomendaciones y buenas prácticas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Política",
+                  "explanation": "Es de obligado cumplimiento."
+                },
+                {
+                  "id": "b",
+                  "text": "Norma",
+                  "explanation": "Es de obligado cumplimiento."
+                },
+                {
+                  "id": "c",
+                  "text": "Estándar",
+                  "explanation": "Fija requisitos concretos obligatorios."
+                },
+                {
+                  "id": "d",
+                  "text": "Guía",
+                  "explanation": "Correcto. Orienta y recomienda; no es obligatoria."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT7"
+            },
+            {
+              "id": "ssrs-ut7-q4",
+              "question": "¿Qué base de datos contiene información de activos tecnológicos y sus relaciones?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "LDAP",
+                  "explanation": "Es un protocolo de directorio."
+                },
+                {
+                  "id": "b",
+                  "text": "SQL",
+                  "explanation": "Es un lenguaje de consulta."
+                },
+                {
+                  "id": "c",
+                  "text": "SIEM",
+                  "explanation": "Gestiona eventos de seguridad."
+                },
+                {
+                  "id": "d",
+                  "text": "CMDB",
+                  "explanation": "Correcto. Configuration Management Database: activos y sus relaciones."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT7"
+            },
+            {
+              "id": "ssrs-ut7-q5",
+              "question": "¿Qué documento lista los controles aplicables y su estado de implementación?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "SoA",
+                  "explanation": "Correcto. Statement of Applicability: la declaración de aplicabilidad de la ISO 27001."
+                },
+                {
+                  "id": "b",
+                  "text": "Plan CAPA",
+                  "explanation": "Recoge acciones correctivas y preventivas."
+                },
+                {
+                  "id": "c",
+                  "text": "Plan estratégico",
+                  "explanation": "Marca objetivos a largo plazo."
+                },
+                {
+                  "id": "d",
+                  "text": "KPI",
+                  "explanation": "Es un indicador."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT7"
+            },
+            {
+              "id": "ssrs-ut7-q6",
+              "question": "¿Qué análisis identifica las diferencias entre la situación actual y los requisitos normativos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Auditoría",
+                  "explanation": "Comprueba el cumplimiento con evidencias; el análisis de diferencias es el gap analysis."
+                },
+                {
+                  "id": "b",
+                  "text": "Monitoreo",
+                  "explanation": "Vigila de forma continua."
+                },
+                {
+                  "id": "c",
+                  "text": "Gap analysis",
+                  "explanation": "Correcto. Compara dónde estás con dónde deberías estar."
+                },
+                {
+                  "id": "d",
+                  "text": "Benchmarking",
+                  "explanation": "Compara con otras organizaciones."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT7"
+            },
+            {
+              "id": "ssrs-ut7-q7",
+              "question": "¿Qué herramienta de mejora continua se basa en las fases Plan-Do-Check-Act?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ROI",
+                  "explanation": "Es el retorno de la inversión."
+                },
+                {
+                  "id": "b",
+                  "text": "CAPA",
+                  "explanation": "Son acciones correctivas y preventivas."
+                },
+                {
+                  "id": "c",
+                  "text": "CMDB",
+                  "explanation": "Es una base de datos de activos."
+                },
+                {
+                  "id": "d",
+                  "text": "PDCA",
+                  "explanation": "Correcto. Planificar, Hacer, Verificar y Actuar: el ciclo de Deming."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT7"
+            },
+            {
+              "id": "ssrs-ut7-q8",
+              "question": "¿Qué tipo de indicador mide el rendimiento de los controles de seguridad?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ROI",
+                  "explanation": "Mide la rentabilidad."
+                },
+                {
+                  "id": "b",
+                  "text": "SLA",
+                  "explanation": "Es un acuerdo de servicio."
+                },
+                {
+                  "id": "c",
+                  "text": "KRI",
+                  "explanation": "Mide el riesgo, no el rendimiento."
+                },
+                {
+                  "id": "d",
+                  "text": "KPI",
+                  "explanation": "Correcto. Key Performance Indicator: mide si los controles funcionan bien."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT7"
+            },
+            {
+              "id": "ssrs-ut7-q9",
+              "question": "¿Qué tipo de acción busca evitar la aparición futura de incidentes?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Preventiva",
+                  "explanation": "Correcto. Actúa antes de que ocurra el problema."
+                },
+                {
+                  "id": "b",
+                  "text": "Correctiva",
+                  "explanation": "Elimina la causa de algo que ya ha ocurrido."
+                },
+                {
+                  "id": "c",
+                  "text": "Reactiva",
+                  "explanation": "Responde cuando ya ha ocurrido."
+                },
+                {
+                  "id": "d",
+                  "text": "Documental",
+                  "explanation": "Solo deja constancia por escrito."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT7"
+            },
+            {
+              "id": "ssrs-ut7-q10",
+              "question": "¿Qué tipo de iniciativa genera beneficios inmediatos y de rápida ejecución?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Quick win",
+                  "explanation": "Correcto. Es una mejora rápida, con poco esfuerzo y resultado inmediato."
+                },
+                {
+                  "id": "b",
+                  "text": "Estratégica",
+                  "explanation": "Da resultados a largo plazo."
+                },
+                {
+                  "id": "c",
+                  "text": "Preventiva",
+                  "explanation": "Evita incidentes, pero no implica rapidez."
+                },
+                {
+                  "id": "d",
+                  "text": "Planificada",
+                  "explanation": "Solo indica que está programada."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación SSRS UT7"
+            },
+            {
+              "id": "ssrs-ut7-q11",
+              "question": "¿Qué herramienta permite generar automáticamente informes de seguridad?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "CMDB",
+                  "explanation": "Guarda activos y relaciones."
+                },
+                {
+                  "id": "b",
+                  "text": "VPN",
+                  "explanation": "Crea un túnel cifrado."
+                },
+                {
+                  "id": "c",
+                  "text": "LDAP",
+                  "explanation": "Es un protocolo de directorio."
+                },
+                {
+                  "id": "d",
+                  "text": "SIEM",
+                  "explanation": "Correcto. Reúne los eventos y genera informes y alertas."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT7"
+            },
+            {
+              "id": "ssrs-ut7-q12",
+              "question": "¿Qué plataforma integra documentación, flujos de trabajo y auditoría?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "SIEM",
+                  "explanation": "Analiza eventos, no gestiona flujos de trabajo documentales."
+                },
+                {
+                  "id": "b",
+                  "text": "DHCP",
+                  "explanation": "Asigna direcciones IP."
+                },
+                {
+                  "id": "c",
+                  "text": "ITSM",
+                  "explanation": "Correcto. IT Service Management: gestiona servicios, tickets y registros, como ServiceNow."
+                },
+                {
+                  "id": "d",
+                  "text": "VPN",
+                  "explanation": "Crea un túnel cifrado."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación SSRS UT7"
+            },
+            {
+              "id": "ssrs-ut7-q13",
+              "question": "¿Qué ciclo operativo de mejora continua utiliza indicadores KPI/KRI?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ROI",
+                  "explanation": "Es el retorno de la inversión."
+                },
+                {
+                  "id": "b",
+                  "text": "SWOT",
+                  "explanation": "Es el análisis DAFO."
+                },
+                {
+                  "id": "c",
+                  "text": "RACI",
+                  "explanation": "Es una matriz de responsabilidades."
+                },
+                {
+                  "id": "d",
+                  "text": "PDCA",
+                  "explanation": "Correcto. En la fase Check se revisan los indicadores para decidir mejoras."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT7"
+            },
+            {
+              "id": "ssrs-ut7-q14",
+              "question": "¿Qué herramienta facilita la colaboración documental con control de versiones?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "SIEM",
+                  "explanation": "Analiza eventos de seguridad."
+                },
+                {
+                  "id": "b",
+                  "text": "Proxy",
+                  "explanation": "Es un intermediario de red."
+                },
+                {
+                  "id": "c",
+                  "text": "VPN",
+                  "explanation": "Crea un túnel cifrado."
+                },
+                {
+                  "id": "d",
+                  "text": "Wiki corporativa",
+                  "explanation": "Correcto. Permite editar entre varios y ver el historial de cambios."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación SSRS UT7"
+            },
+            {
+              "id": "ssrs-ut7-q15",
+              "question": "¿Qué plan define las acciones de seguridad a corto, medio y largo plazo?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Política de acceso",
+                  "explanation": "Define quién puede acceder y a qué."
+                },
+                {
+                  "id": "b",
+                  "text": "Roadmap de seguridad",
+                  "explanation": "Correcto. Ordena en el tiempo las acciones y prioridades de seguridad."
+                },
+                {
+                  "id": "c",
+                  "text": "Plan de continuidad",
+                  "explanation": "Define cómo seguir funcionando tras un desastre."
+                },
+                {
+                  "id": "d",
+                  "text": "CMDB",
+                  "explanation": "Es una base de datos de activos."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación SSRS UT7"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fdh",
       "name": "Fundamentos del Hardware",
       "finalExamSize": 30,
-      "units": []
+      "units": [
+        {
+          "id": "ut1",
+          "title": "Unidad 1",
+          "questions": [
+            {
+              "id": "fdh-ut1-q1",
+              "question": "¿Qué arquitectura utiliza un único bus para instrucciones y datos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ARM",
+                  "explanation": "Es una familia de procesadores RISC, no define un bus único."
+                },
+                {
+                  "id": "b",
+                  "text": "Harvard",
+                  "explanation": "Es justo la contraria: usa buses separados para instrucciones y datos."
+                },
+                {
+                  "id": "c",
+                  "text": "Von Neumann",
+                  "explanation": "Correcto. Instrucciones y datos comparten la misma memoria y el mismo bus."
+                },
+                {
+                  "id": "d",
+                  "text": "RISC",
+                  "explanation": "Es un tipo de juego de instrucciones (reducido), no una organización de buses."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT1"
+            },
+            {
+              "id": "fdh-ut1-q2",
+              "question": "¿Qué arquitectura separa físicamente el bus de datos y el de instrucciones?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Von Neumann",
+                  "explanation": "Usa un único bus compartido para instrucciones y datos."
+                },
+                {
+                  "id": "b",
+                  "text": "RISC",
+                  "explanation": "Se refiere a instrucciones simples y reducidas, no a los buses."
+                },
+                {
+                  "id": "c",
+                  "text": "CISC",
+                  "explanation": "Se refiere a instrucciones complejas, no a los buses."
+                },
+                {
+                  "id": "d",
+                  "text": "Harvard",
+                  "explanation": "Correcto. Tiene memorias y buses independientes, así puede leer instrucción y dato a la vez."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT1"
+            },
+            {
+              "id": "fdh-ut1-q3",
+              "question": "¿Qué componente ejecuta instrucciones y coordina el funcionamiento global?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "HDD",
+                  "explanation": "Solo guarda datos de forma permanente."
+                },
+                {
+                  "id": "b",
+                  "text": "CPU",
+                  "explanation": "Correcto. Es el procesador: ejecuta las instrucciones y coordina al resto de componentes."
+                },
+                {
+                  "id": "c",
+                  "text": "Chipset",
+                  "explanation": "Gestiona la comunicación entre componentes de la placa, pero no ejecuta los programas."
+                },
+                {
+                  "id": "d",
+                  "text": "RAM",
+                  "explanation": "Guarda temporalmente lo que se está usando, pero no ejecuta nada."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT1"
+            },
+            {
+              "id": "fdh-ut1-q4",
+              "question": "¿Qué elemento de la CPU realiza operaciones matemáticas y lógicas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Caché",
+                  "explanation": "Memoria rápida que guarda los datos más usados, no hace cálculos."
+                },
+                {
+                  "id": "b",
+                  "text": "Unidad de Control",
+                  "explanation": "Interpreta las instrucciones y dirige al resto, pero no calcula."
+                },
+                {
+                  "id": "c",
+                  "text": "ALU",
+                  "explanation": "Correcto. Es la Unidad Aritmético-Lógica: sumas, restas, comparaciones, AND, OR..."
+                },
+                {
+                  "id": "d",
+                  "text": "Registros",
+                  "explanation": "Son pequeñas memorias internas que guardan los datos de la operación."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT1"
+            },
+            {
+              "id": "fdh-ut1-q5",
+              "question": "¿Qué memoria es volátil y almacena datos temporalmente?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ROM",
+                  "explanation": "No es volátil: conserva su contenido sin corriente."
+                },
+                {
+                  "id": "b",
+                  "text": "RAM",
+                  "explanation": "Correcto. Es la memoria principal de trabajo y se borra al apagar el equipo."
+                },
+                {
+                  "id": "c",
+                  "text": "Caché",
+                  "explanation": "También es volátil, pero su función es acelerar el acceso de la CPU; la memoria de trabajo es la RAM."
+                },
+                {
+                  "id": "d",
+                  "text": "Virtual",
+                  "explanation": "Es espacio de disco usado como ampliación de la RAM, no una memoria física volátil."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT1"
+            },
+            {
+              "id": "fdh-ut1-q6",
+              "question": "¿Qué memoria contiene el firmware inicial de un sistema?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "RAM",
+                  "explanation": "Se vacía al apagar, así que no puede conservar el firmware."
+                },
+                {
+                  "id": "b",
+                  "text": "Caché",
+                  "explanation": "Es volátil y solo acelera el acceso de la CPU a los datos."
+                },
+                {
+                  "id": "c",
+                  "text": "ROM",
+                  "explanation": "Correcto. Es una memoria no volátil que guarda el firmware de arranque (hoy suele ser flash)."
+                },
+                {
+                  "id": "d",
+                  "text": "Virtual",
+                  "explanation": "Es espacio de disco que usa el sistema operativo ya arrancado."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT1"
+            },
+            {
+              "id": "fdh-ut1-q7",
+              "question": "¿Qué dispositivo de almacenamiento no tiene partes móviles?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "HDD",
+                  "explanation": "Tiene platos que giran y un cabezal que se mueve."
+                },
+                {
+                  "id": "b",
+                  "text": "DVD",
+                  "explanation": "El disco gira dentro del lector óptico."
+                },
+                {
+                  "id": "c",
+                  "text": "Cinta magnética",
+                  "explanation": "La cinta se desplaza y se enrolla para leer y escribir."
+                },
+                {
+                  "id": "d",
+                  "text": "SSD",
+                  "explanation": "Correcto. Usa memoria flash, sin platos ni cabezales; por eso es rápido y resiste golpes."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT1"
+            },
+            {
+              "id": "fdh-ut1-q8",
+              "question": "¿Qué dispositivo combina tecnología HDD con memoria flash?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "RAM",
+                  "explanation": "Es memoria volátil de trabajo, no almacenamiento."
+                },
+                {
+                  "id": "b",
+                  "text": "SSHD",
+                  "explanation": "Correcto. Es un disco híbrido: platos de HDD con una pequeña parte de memoria flash."
+                },
+                {
+                  "id": "c",
+                  "text": "ROM",
+                  "explanation": "Es memoria de solo lectura, no un disco híbrido."
+                },
+                {
+                  "id": "d",
+                  "text": "SSD",
+                  "explanation": "Solo usa memoria flash, sin platos."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT1"
+            },
+            {
+              "id": "fdh-ut1-q9",
+              "question": "¿Qué firmware clásico inicializa el hardware al arrancar un PC?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "POST",
+                  "explanation": "Es la comprobación que hace la BIOS al encender, no el firmware."
+                },
+                {
+                  "id": "b",
+                  "text": "CMOS",
+                  "explanation": "Es la memoria donde se guarda la configuración de la BIOS."
+                },
+                {
+                  "id": "c",
+                  "text": "BIOS",
+                  "explanation": "Correcto. Es el firmware tradicional que inicializa el hardware y busca el arranque."
+                },
+                {
+                  "id": "d",
+                  "text": "UEFI",
+                  "explanation": "Hace esa función, pero es el sustituto moderno, no el clásico."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT1"
+            },
+            {
+              "id": "fdh-ut1-q10",
+              "question": "¿Qué reemplazo moderno de la BIOS permite Secure Boot y discos >2TB?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "CMOS",
+                  "explanation": "Solo guarda la configuración del firmware."
+                },
+                {
+                  "id": "b",
+                  "text": "Bootloader",
+                  "explanation": "Es el cargador del sistema operativo; lo lanza el firmware."
+                },
+                {
+                  "id": "c",
+                  "text": "POST",
+                  "explanation": "Es la prueba inicial del hardware."
+                },
+                {
+                  "id": "d",
+                  "text": "UEFI",
+                  "explanation": "Correcto. Sustituye a la BIOS, admite Secure Boot y arranca desde discos GPT de más de 2 TB."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT1"
+            },
+            {
+              "id": "fdh-ut1-q11",
+              "question": "¿Qué prueba inicial verifica los componentes básicos del hardware?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Hand-off",
+                  "explanation": "Es el momento en que el firmware cede el control al cargador del sistema."
+                },
+                {
+                  "id": "b",
+                  "text": "POST",
+                  "explanation": "Correcto. Power-On Self-Test: comprueba CPU, RAM, vídeo, etc. al encender."
+                },
+                {
+                  "id": "c",
+                  "text": "Kernel",
+                  "explanation": "Es el núcleo del sistema operativo y se carga más tarde."
+                },
+                {
+                  "id": "d",
+                  "text": "CMOS",
+                  "explanation": "Es la memoria de configuración, no una prueba."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT1"
+            },
+            {
+              "id": "fdh-ut1-q12",
+              "question": "¿Qué bus transporta datos entre CPU, memoria y periféricos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Bus de control",
+                  "explanation": "Lleva las señales de orden y sincronización (leer, escribir...)."
+                },
+                {
+                  "id": "b",
+                  "text": "Bus de direcciones",
+                  "explanation": "Indica la posición de memoria o dispositivo, no lleva los datos."
+                },
+                {
+                  "id": "c",
+                  "text": "Bus PCIe",
+                  "explanation": "Es un bus de expansión para tarjetas y SSD, no el bus general de datos."
+                },
+                {
+                  "id": "d",
+                  "text": "Bus de datos",
+                  "explanation": "Correcto. Por él viaja la información que se lee o se escribe."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT1"
+            },
+            {
+              "id": "fdh-ut1-q13",
+              "question": "¿Qué componente conecta todos los elementos del ordenador en un circuito principal?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "CPU",
+                  "explanation": "Procesa, pero va montada en el socket de la placa base."
+                },
+                {
+                  "id": "b",
+                  "text": "HDD",
+                  "explanation": "Es un disco que se conecta a la placa."
+                },
+                {
+                  "id": "c",
+                  "text": "Placa base",
+                  "explanation": "Correcto. Es el circuito principal donde se conectan CPU, RAM, discos y tarjetas."
+                },
+                {
+                  "id": "d",
+                  "text": "SSD",
+                  "explanation": "Es una unidad de almacenamiento que se conecta a la placa."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT1"
+            },
+            {
+              "id": "fdh-ut1-q14",
+              "question": "¿Qué conector interno se usa para discos duros tradicionales?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "USB header",
+                  "explanation": "Sirve para llevar los puertos USB al frontal de la caja."
+                },
+                {
+                  "id": "b",
+                  "text": "M.2",
+                  "explanation": "Se usa para SSD en formato de tarjeta, no para discos duros."
+                },
+                {
+                  "id": "c",
+                  "text": "SATA",
+                  "explanation": "Correcto. Es la conexión habitual de los HDD y SSD de 2,5 pulgadas."
+                },
+                {
+                  "id": "d",
+                  "text": "PCIe",
+                  "explanation": "Se usa para tarjetas de expansión y unidades NVMe."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT1"
+            },
+            {
+              "id": "fdh-ut1-q15",
+              "question": "¿Qué interfaz interna compacta se emplea en SSD NVMe?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "IDE",
+                  "explanation": "Conexión antigua de cable ancho para discos viejos."
+                },
+                {
+                  "id": "b",
+                  "text": "SATA",
+                  "explanation": "Usa cable y es más lenta; NVMe no funciona sobre SATA."
+                },
+                {
+                  "id": "c",
+                  "text": "PCIe",
+                  "explanation": "Es el bus por el que viajan los datos NVMe; el conector compacto es el M.2."
+                },
+                {
+                  "id": "d",
+                  "text": "M.2",
+                  "explanation": "Correcto. Es el formato compacto que se atornilla a la placa, habitual en los SSD NVMe."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT1"
+            },
+            {
+              "id": "fdh-ut1-q16",
+              "question": "¿Qué periférico es considerado dispositivo de entrada?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Teclado",
+                  "explanation": "Correcto. Envía datos del usuario al ordenador."
+                },
+                {
+                  "id": "b",
+                  "text": "Monitor",
+                  "explanation": "Es de salida: muestra la imagen."
+                },
+                {
+                  "id": "c",
+                  "text": "Altavoces",
+                  "explanation": "Son de salida: reproducen sonido."
+                },
+                {
+                  "id": "d",
+                  "text": "Impresora",
+                  "explanation": "Es de salida: pasa la información a papel."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT1"
+            },
+            {
+              "id": "fdh-ut1-q17",
+              "question": "¿Qué periférico es mixto (entrada y salida)?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Pantalla táctil",
+                  "explanation": "Correcto. Muestra la imagen (salida) y recoge las pulsaciones (entrada)."
+                },
+                {
+                  "id": "b",
+                  "text": "Altavoces",
+                  "explanation": "Solo son de salida."
+                },
+                {
+                  "id": "c",
+                  "text": "Ratón",
+                  "explanation": "Solo es de entrada."
+                },
+                {
+                  "id": "d",
+                  "text": "Teclado",
+                  "explanation": "Se considera de entrada."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT1"
+            },
+            {
+              "id": "fdh-ut1-q18",
+              "question": "¿Qué interfaz transmite audio y vídeo digital en televisores y consolas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "VGA",
+                  "explanation": "Es analógica y solo lleva vídeo."
+                },
+                {
+                  "id": "b",
+                  "text": "HDMI",
+                  "explanation": "Correcto. Lleva audio y vídeo digital por un solo cable y es el estándar en teles y consolas."
+                },
+                {
+                  "id": "c",
+                  "text": "DVI",
+                  "explanation": "Está pensada para vídeo de monitores, no es la de teles y consolas."
+                },
+                {
+                  "id": "d",
+                  "text": "DisplayPort",
+                  "explanation": "También lleva audio y vídeo, pero se usa sobre todo en monitores de PC."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT1"
+            },
+            {
+              "id": "fdh-ut1-q19",
+              "question": "¿Qué interfaz se prefiere en entornos profesionales (altas resoluciones y multimonitor)?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "HDMI",
+                  "explanation": "Es más propia de teles y consolas y no permite encadenar monitores como DisplayPort."
+                },
+                {
+                  "id": "b",
+                  "text": "DisplayPort",
+                  "explanation": "Correcto. Da mucho ancho de banda y permite encadenar varios monitores (MST)."
+                },
+                {
+                  "id": "c",
+                  "text": "USB",
+                  "explanation": "Es una conexión general de periféricos, no la interfaz de vídeo de referencia."
+                },
+                {
+                  "id": "d",
+                  "text": "VGA",
+                  "explanation": "Es analógica y antigua, con peor calidad en altas resoluciones."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT1"
+            },
+            {
+              "id": "fdh-ut1-q20",
+              "question": "¿Qué tecnología inalámbrica se usa para pagos contactless?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Bluetooth",
+                  "explanation": "Conecta periféricos a unos metros; el pago contactless usa NFC."
+                },
+                {
+                  "id": "b",
+                  "text": "Wi-Fi",
+                  "explanation": "Se usa para redes locales, con mucho más alcance."
+                },
+                {
+                  "id": "c",
+                  "text": "Zigbee",
+                  "explanation": "Se usa en domótica y sensores de bajo consumo."
+                },
+                {
+                  "id": "d",
+                  "text": "NFC",
+                  "explanation": "Correcto. Funciona a pocos centímetros, ideal para pagar acercando tarjeta o móvil."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT1"
+            }
+          ]
+        },
+        {
+          "id": "ut2",
+          "title": "Unidad 2",
+          "questions": [
+            {
+              "id": "fdh-ut2-q1",
+              "question": "¿Qué elemento debe conectarse siempre a tierra común para reducir ESD?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Tapete ESD",
+                  "explanation": "Correcto. El tapete antiestático se conecta a tierra para descargar la electricidad estática."
+                },
+                {
+                  "id": "b",
+                  "text": "GPU",
+                  "explanation": "Es un componente que hay que proteger, no un elemento de protección."
+                },
+                {
+                  "id": "c",
+                  "text": "Ventilador",
+                  "explanation": "Solo refrigera, no protege de la estática."
+                },
+                {
+                  "id": "d",
+                  "text": "Destornillador",
+                  "explanation": "Es una herramienta de montaje y no se conecta a tierra."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT2"
+            },
+            {
+              "id": "fdh-ut2-q2",
+              "question": "¿Qué herramienta comprueba la continuidad de la pulsera ESD?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Tarjeta POST",
+                  "explanation": "Muestra códigos de error del arranque de la placa."
+                },
+                {
+                  "id": "b",
+                  "text": "Tester de continuidad",
+                  "explanation": "Correcto. Comprueba que la pulsera hace buen contacto y descarga a tierra."
+                },
+                {
+                  "id": "c",
+                  "text": "Cámara térmica",
+                  "explanation": "Detecta zonas calientes, no continuidad eléctrica."
+                },
+                {
+                  "id": "d",
+                  "text": "PSU tester",
+                  "explanation": "Comprueba los voltajes de la fuente de alimentación."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT2"
+            },
+            {
+              "id": "fdh-ut2-q4",
+              "question": "¿Qué consumible es esencial para limpiar CPU y disipador antes de aplicar pasta térmica?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Agua destilada",
+                  "explanation": "No disuelve bien la pasta y tarda en secarse."
+                },
+                {
+                  "id": "b",
+                  "text": "Silicona térmica",
+                  "explanation": "Es material para transmitir calor, no para limpiar."
+                },
+                {
+                  "id": "c",
+                  "text": "Limpiador multiusos",
+                  "explanation": "Deja residuos y puede dañar los componentes."
+                },
+                {
+                  "id": "d",
+                  "text": "Alcohol isopropílico 99%",
+                  "explanation": "Correcto. Quita la pasta vieja, se evapora rápido y no deja residuos."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT2"
+            },
+            {
+              "id": "fdh-ut2-q5",
+              "question": "¿Qué herramienta verifica voltajes de la PSU sin cargar el sistema?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Cámara térmica",
+                  "explanation": "Mide temperatura, no voltaje."
+                },
+                {
+                  "id": "b",
+                  "text": "PSU tester",
+                  "explanation": "Correcto. Se conecta a la fuente y muestra los voltajes sin montar el equipo."
+                },
+                {
+                  "id": "c",
+                  "text": "Multímetro",
+                  "explanation": "Mide voltajes, pero es de uso general; la herramienta específica para la fuente es el PSU tester."
+                },
+                {
+                  "id": "d",
+                  "text": "Tarjeta POST",
+                  "explanation": "Necesita la placa encendida y da códigos de arranque."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT2"
+            },
+            {
+              "id": "fdh-ut2-q6",
+              "question": "¿Qué comando de Linux lista discos y particiones detectadas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "top",
+                  "explanation": "Muestra los procesos y el uso de CPU y memoria."
+                },
+                {
+                  "id": "b",
+                  "text": "lsblk",
+                  "explanation": "Correcto. Lista los dispositivos de bloque: discos, particiones y puntos de montaje."
+                },
+                {
+                  "id": "c",
+                  "text": "ifconfig",
+                  "explanation": "Muestra y configura las interfaces de red."
+                },
+                {
+                  "id": "d",
+                  "text": "pwd",
+                  "explanation": "Muestra la carpeta en la que estás."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT2"
+            },
+            {
+              "id": "fdh-ut2-q7",
+              "question": "¿Qué checklist asegura la compatibilidad entre CPU, RAM, GPU y PSU?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Plan de mantenimiento",
+                  "explanation": "Organiza revisiones y limpiezas posteriores al montaje."
+                },
+                {
+                  "id": "b",
+                  "text": "Lista de compras",
+                  "explanation": "Solo dice qué comprar, no si encaja entre sí."
+                },
+                {
+                  "id": "c",
+                  "text": "Registro de incidencias",
+                  "explanation": "Recoge los problemas que han ocurrido."
+                },
+                {
+                  "id": "d",
+                  "text": "Checklist de compatibilidad",
+                  "explanation": "Correcto. Revisa socket, tipo de RAM, espacio y potencia antes de comprar o montar."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT2"
+            },
+            {
+              "id": "fdh-ut2-q8",
+              "question": "¿Qué acción permite actualizar la BIOS en placas con CPU no reconocida?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "BIOS Flashback",
+                  "explanation": "Correcto. Actualiza la BIOS desde un USB sin que la CPU tenga que funcionar."
+                },
+                {
+                  "id": "b",
+                  "text": "Instalar Windows",
+                  "explanation": "Si la CPU no se reconoce, el equipo ni siquiera arranca."
+                },
+                {
+                  "id": "c",
+                  "text": "Formatear el disco",
+                  "explanation": "La BIOS está en un chip de la placa, no en el disco."
+                },
+                {
+                  "id": "d",
+                  "text": "Cambiar la GPU",
+                  "explanation": "La tarjeta gráfica no influye en que se reconozca la CPU."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT2"
+            },
+            {
+              "id": "fdh-ut2-q9",
+              "question": "¿Qué paso inicial es crítico al montar una CPU en socket LGA?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Alinear la marca triangular y asentar sin forzar",
+                  "explanation": "Correcto. Así entra en la posición correcta y no se doblan los pines del socket."
+                },
+                {
+                  "id": "b",
+                  "text": "Conectar PSU",
+                  "explanation": "Se conecta después, y siempre se monta sin corriente."
+                },
+                {
+                  "id": "c",
+                  "text": "Colocar pasta térmica primero",
+                  "explanation": "Se aplica con la CPU ya colocada, antes del disipador."
+                },
+                {
+                  "id": "d",
+                  "text": "Instalar RAM antes de CPU",
+                  "explanation": "El orden de la RAM no es lo crítico para colocar la CPU."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT2"
+            },
+            {
+              "id": "fdh-ut2-q11",
+              "question": "¿Qué ranuras se usan habitualmente para dual-channel de RAM?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "B1/C1",
+                  "explanation": "Las placas domésticas de dos canales no tienen canal C."
+                },
+                {
+                  "id": "b",
+                  "text": "A1/B1",
+                  "explanation": "También están en canales distintos, pero los fabricantes suelen recomendar A2/B2."
+                },
+                {
+                  "id": "c",
+                  "text": "C2/D2",
+                  "explanation": "Los canales C y D son de plataformas de cuatro canales."
+                },
+                {
+                  "id": "d",
+                  "text": "A2/B2",
+                  "explanation": "Correcto. Con dos módulos, la mayoría de placas recomiendan la 2.ª y la 4.ª ranura."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT2"
+            },
+            {
+              "id": "fdh-ut2-q12",
+              "question": "¿Qué prueba se recomienda antes de montar la placa en el chasis?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "CrystalDiskMark",
+                  "explanation": "Mide la velocidad de los discos con Windows ya instalado."
+                },
+                {
+                  "id": "b",
+                  "text": "Bench test",
+                  "explanation": "Correcto. Se prueba fuera de la caja con lo mínimo para detectar fallos antes de montarlo todo."
+                },
+                {
+                  "id": "c",
+                  "text": "MemTest86",
+                  "explanation": "Prueba a fondo la RAM, no el montaje básico."
+                },
+                {
+                  "id": "d",
+                  "text": "Cinebench",
+                  "explanation": "Mide el rendimiento de la CPU con el equipo ya funcionando."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT2"
+            },
+            {
+              "id": "fdh-ut2-q13",
+              "question": "¿Qué certificación mínima es aconsejable en PSUs para estaciones de trabajo?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Sin certificación",
+                  "explanation": "No garantiza ni eficiencia ni calidad."
+                },
+                {
+                  "id": "b",
+                  "text": "80 Plus White",
+                  "explanation": "Es el nivel básico, se queda corto para una estación de trabajo."
+                },
+                {
+                  "id": "c",
+                  "text": "60 Plus",
+                  "explanation": "No existe como certificación."
+                },
+                {
+                  "id": "d",
+                  "text": "80 Plus Gold",
+                  "explanation": "Correcto. Asegura una eficiencia alta, adecuada para equipos con mucha carga de trabajo."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT2"
+            },
+            {
+              "id": "fdh-ut2-q14",
+              "question": "¿Qué comando de Linux muestra información de CPU y flags?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "lscpu",
+                  "explanation": "Correcto. Muestra modelo, núcleos, hilos, caché y flags del procesador."
+                },
+                {
+                  "id": "b",
+                  "text": "uname -a",
+                  "explanation": "Muestra la versión del kernel y la arquitectura, no los flags."
+                },
+                {
+                  "id": "c",
+                  "text": "dmesg",
+                  "explanation": "Muestra los mensajes del kernel."
+                },
+                {
+                  "id": "d",
+                  "text": "lsusb",
+                  "explanation": "Lista los dispositivos USB."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT2"
+            },
+            {
+              "id": "fdh-ut2-q18",
+              "question": "¿Qué herramienta mide rendimiento de I/O en Linux con cargas personalizadas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "iperf3",
+                  "explanation": "Mide la velocidad de la red."
+                },
+                {
+                  "id": "b",
+                  "text": "MemTest86",
+                  "explanation": "Comprueba errores en la RAM."
+                },
+                {
+                  "id": "c",
+                  "text": "fio",
+                  "explanation": "Correcto. Flexible I/O Tester: simula lecturas y escrituras a medida sobre el disco."
+                },
+                {
+                  "id": "d",
+                  "text": "stress-ng",
+                  "explanation": "Sirve para someter a carga el sistema, no para medir el disco con detalle."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT2"
+            },
+            {
+              "id": "fdh-ut2-q19",
+              "question": "¿Qué herramienta mide el throughput de red entre dos hosts?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "sensors",
+                  "explanation": "Muestra temperaturas y voltajes."
+                },
+                {
+                  "id": "b",
+                  "text": "fio",
+                  "explanation": "Mide el rendimiento del disco, no de la red."
+                },
+                {
+                  "id": "c",
+                  "text": "iperf3",
+                  "explanation": "Correcto. Un equipo hace de servidor y otro de cliente, y mide la velocidad entre ambos."
+                },
+                {
+                  "id": "d",
+                  "text": "smartctl",
+                  "explanation": "Consulta el estado SMART de los discos."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT2"
+            },
+            {
+              "id": "fdh-ut2-q20",
+              "question": "¿Qué documento operativo recoge procedimientos paso a paso para incidencias?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Inventario",
+                  "explanation": "Es la lista de equipos y componentes."
+                },
+                {
+                  "id": "b",
+                  "text": "Checklist de limpieza",
+                  "explanation": "Solo cubre tareas de limpieza."
+                },
+                {
+                  "id": "c",
+                  "text": "Runbook",
+                  "explanation": "Correcto. Es la guía paso a paso para resolver una incidencia o tarea concreta."
+                },
+                {
+                  "id": "d",
+                  "text": "Factura",
+                  "explanation": "Es un documento de compra."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT2"
+            }
+          ]
+        },
+        {
+          "id": "ut3",
+          "title": "Unidad 3",
+          "questions": [
+            {
+              "id": "fdh-ut3-q1",
+              "question": "¿Qué tipo de software incluye procesadores de texto, hojas de cálculo y presentaciones?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Software de sistema",
+                  "explanation": "Gestiona el equipo, como el sistema operativo."
+                },
+                {
+                  "id": "b",
+                  "text": "Software de programación",
+                  "explanation": "Son herramientas para crear programas, como los compiladores."
+                },
+                {
+                  "id": "c",
+                  "text": "Software ofimático",
+                  "explanation": "Correcto. Son los programas de oficina, como Microsoft Office o LibreOffice."
+                },
+                {
+                  "id": "d",
+                  "text": "Firmware",
+                  "explanation": "Es el software grabado en el propio hardware."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT3"
+            },
+            {
+              "id": "fdh-ut3-q2",
+              "question": "¿Qué característica distingue al software libre?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Permite acceso, uso, modificación y distribución del código",
+                  "explanation": "Correcto. Son las libertades que definen al software libre."
+                },
+                {
+                  "id": "b",
+                  "text": "Solo para Linux",
+                  "explanation": "Hay software libre para Windows, macOS y otros, como LibreOffice."
+                },
+                {
+                  "id": "c",
+                  "text": "No se puede usar sin Internet",
+                  "explanation": "La conexión no tiene que ver con el tipo de licencia."
+                },
+                {
+                  "id": "d",
+                  "text": "Solo con fines comerciales",
+                  "explanation": "Se puede usar para cualquier fin, comercial o no."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT3"
+            },
+            {
+              "id": "fdh-ut3-q3",
+              "question": "¿Qué función cumple un sistema operativo?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Servir solo para crear programas",
+                  "explanation": "Eso lo hacen las herramientas de programación."
+                },
+                {
+                  "id": "b",
+                  "text": "Sustituir al firmware de la placa",
+                  "explanation": "El firmware sigue siendo necesario para arrancar."
+                },
+                {
+                  "id": "c",
+                  "text": "Almacenar datos sin procesarlos",
+                  "explanation": "Eso lo hace una unidad de almacenamiento."
+                },
+                {
+                  "id": "d",
+                  "text": "Gestionar hardware, software y recursos del sistema",
+                  "explanation": "Correcto. Hace de intermediario entre el equipo, los programas y el usuario."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT3"
+            },
+            {
+              "id": "fdh-ut3-q4",
+              "question": "¿Qué diferencia principal presenta una aplicación portable?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "No requiere instalación en el sistema",
+                  "explanation": "Correcto. Se ejecuta directamente, por ejemplo desde un USB."
+                },
+                {
+                  "id": "b",
+                  "text": "No guarda datos en dispositivos externos",
+                  "explanation": "Al contrario, suele guardar sus datos en el propio USB."
+                },
+                {
+                  "id": "c",
+                  "text": "Solo funciona como administrador",
+                  "explanation": "Normalmente no necesita permisos de administrador."
+                },
+                {
+                  "id": "d",
+                  "text": "Necesita Internet",
+                  "explanation": "Puede funcionar sin conexión."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT3"
+            },
+            {
+              "id": "fdh-ut3-q5",
+              "question": "¿Qué sucede si se elimina un programa sin seguir el procedimiento adecuado?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Pueden quedar archivos residuales que afecten al sistema",
+                  "explanation": "Correcto. Quedan restos de archivos, servicios o claves de registro."
+                },
+                {
+                  "id": "b",
+                  "text": "Se restablece el SO",
+                  "explanation": "El sistema operativo no se restaura por borrar un programa."
+                },
+                {
+                  "id": "c",
+                  "text": "El sistema se optimiza solo",
+                  "explanation": "Los restos pueden incluso empeorar el funcionamiento."
+                },
+                {
+                  "id": "d",
+                  "text": "Se convierte en portable",
+                  "explanation": "Borrar la carpeta no cambia el tipo de programa."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT3"
+            },
+            {
+              "id": "fdh-ut3-q7",
+              "question": "¿Qué licencia implica pagar para usar el software, sin acceso al código fuente?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Propietaria",
+                  "explanation": "Correcto. El código es cerrado y el uso está limitado por la licencia del fabricante."
+                },
+                {
+                  "id": "b",
+                  "text": "GNU GPL",
+                  "explanation": "Es una licencia libre, con acceso al código."
+                },
+                {
+                  "id": "c",
+                  "text": "Creative Commons",
+                  "explanation": "Se usa sobre todo para obras como textos, fotos o música."
+                },
+                {
+                  "id": "d",
+                  "text": "Pública",
+                  "explanation": "Permite usar el software libremente, sin esa restricción."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT3"
+            },
+            {
+              "id": "fdh-ut3-q8",
+              "question": "¿Qué utilidad tienen las copias de seguridad de software y datos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Eliminar programas innecesarios",
+                  "explanation": "Para eso se usa la desinstalación."
+                },
+                {
+                  "id": "b",
+                  "text": "Sustituir al antivirus",
+                  "explanation": "Se complementan: la copia recupera y el antivirus protege."
+                },
+                {
+                  "id": "c",
+                  "text": "Garantizar la recuperación en caso de fallo o pérdida",
+                  "explanation": "Correcto. Permiten restaurar la información si algo falla o se borra."
+                },
+                {
+                  "id": "d",
+                  "text": "Hacer portable cualquier app",
+                  "explanation": "Copiar un programa no lo convierte en portable."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT3"
+            },
+            {
+              "id": "fdh-ut3-q9",
+              "question": "¿Qué gestor de paquetes se usa en sistemas Linux?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "NTFS",
+                  "explanation": "Es el sistema de archivos de Windows."
+                },
+                {
+                  "id": "b",
+                  "text": "BIOS",
+                  "explanation": "Es el firmware de la placa base."
+                },
+                {
+                  "id": "c",
+                  "text": "APT",
+                  "explanation": "Correcto. Es el gestor de paquetes de Debian, Ubuntu y derivadas."
+                },
+                {
+                  "id": "d",
+                  "text": "MS-DOS",
+                  "explanation": "Es un sistema operativo antiguo de Microsoft."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT3"
+            },
+            {
+              "id": "fdh-ut3-q10",
+              "question": "¿Qué información debe incluir un inventario de software?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Documentos de texto y multimedia",
+                  "explanation": "Son archivos de usuario, no software."
+                },
+                {
+                  "id": "b",
+                  "text": "Solo configuración del hardware",
+                  "explanation": "Eso corresponde al inventario de hardware."
+                },
+                {
+                  "id": "c",
+                  "text": "Programas instalados y sus licencias",
+                  "explanation": "Correcto. Permite controlar versiones, licencias y actualizaciones."
+                },
+                {
+                  "id": "d",
+                  "text": "Contraseñas de usuarios",
+                  "explanation": "Nunca deben guardarse en un inventario."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT3"
+            },
+            {
+              "id": "fdh-ut3-q11",
+              "question": "¿Qué son las utilidades de recuperación de datos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Programas que restauran archivos eliminados o dañados",
+                  "explanation": "Correcto. Por ejemplo, Recuva o TestDisk."
+                },
+                {
+                  "id": "b",
+                  "text": "Gestión de redes sociales",
+                  "explanation": "No tiene relación con recuperar archivos."
+                },
+                {
+                  "id": "c",
+                  "text": "Diseño de bases de datos",
+                  "explanation": "Eso se hace con gestores y herramientas de bases de datos."
+                },
+                {
+                  "id": "d",
+                  "text": "Edición gráfica",
+                  "explanation": "Eso son programas como GIMP o Photoshop."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT3"
+            },
+            {
+              "id": "fdh-ut3-q15",
+              "question": "¿Qué diferencia hay entre software de aplicación y de sistema?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Hacen lo mismo",
+                  "explanation": "Tienen funciones distintas."
+                },
+                {
+                  "id": "b",
+                  "text": "El de sistema solo incluye antivirus",
+                  "explanation": "Incluye sistema operativo, drivers y utilidades."
+                },
+                {
+                  "id": "c",
+                  "text": "El de aplicación sustituye al firmware",
+                  "explanation": "Una aplicación no puede hacer la función del firmware."
+                },
+                {
+                  "id": "d",
+                  "text": "El primero satisface necesidades del usuario y el segundo gestiona el hardware",
+                  "explanation": "Correcto. Word es de aplicación; Windows es de sistema."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT3"
+            },
+            {
+              "id": "fdh-ut3-q16",
+              "question": "¿Qué riesgo implica usar software sin licencia?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Vulneración legal y riesgos de seguridad",
+                  "explanation": "Correcto. Puede traer sanciones y malware, y no recibe soporte."
+                },
+                {
+                  "id": "b",
+                  "text": "Backups más rápidos",
+                  "explanation": "No influye en las copias de seguridad."
+                },
+                {
+                  "id": "c",
+                  "text": "Mayor optimización",
+                  "explanation": "No mejora el rendimiento."
+                },
+                {
+                  "id": "d",
+                  "text": "Actualizaciones automáticas",
+                  "explanation": "Es al revés: suele quedarse sin actualizaciones."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT3"
+            },
+            {
+              "id": "fdh-ut3-q17",
+              "question": "¿Qué utilidad tiene un antivirus?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Crear presentaciones",
+                  "explanation": "Eso lo hace PowerPoint o Impress."
+                },
+                {
+                  "id": "b",
+                  "text": "Detectar y eliminar malware",
+                  "explanation": "Correcto. Analiza archivos y procesos para encontrar programas maliciosos."
+                },
+                {
+                  "id": "c",
+                  "text": "Gestionar hojas de cálculo",
+                  "explanation": "Eso lo hace Excel o Calc."
+                },
+                {
+                  "id": "d",
+                  "text": "Optimizar la red",
+                  "explanation": "No mejora la velocidad de la red."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT3"
+            },
+            {
+              "id": "fdh-ut3-q18",
+              "question": "¿Qué tipo de software se emplea para edición multimedia?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Programas de audio, vídeo e imagen",
+                  "explanation": "Correcto. Por ejemplo, Audacity, DaVinci Resolve o GIMP."
+                },
+                {
+                  "id": "b",
+                  "text": "Gestores de BBDD",
+                  "explanation": "Organizan y consultan datos."
+                },
+                {
+                  "id": "c",
+                  "text": "Firmware",
+                  "explanation": "Controla el hardware a bajo nivel."
+                },
+                {
+                  "id": "d",
+                  "text": "Procesadores de texto",
+                  "explanation": "Sirven para redactar documentos."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT3"
+            },
+            {
+              "id": "fdh-ut3-q20",
+              "question": "¿Qué se consigue con herramientas de optimización del sistema?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Mejorar rendimiento y estabilidad del equipo",
+                  "explanation": "Correcto. Limpian temporales, controlan el inicio y ordenan el disco."
+                },
+                {
+                  "id": "b",
+                  "text": "Sustituir el software propietario",
+                  "explanation": "No reemplazan otros programas."
+                },
+                {
+                  "id": "c",
+                  "text": "Aumentar el tamaño físico del disco",
+                  "explanation": "Pueden liberar espacio, pero la capacidad física no cambia."
+                },
+                {
+                  "id": "d",
+                  "text": "Desinstalar todo a la vez",
+                  "explanation": "No es su objetivo y dejaría el equipo sin programas."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT3"
+            }
+          ]
+        },
+        {
+          "id": "ut4",
+          "title": "Unidad 4",
+          "questions": [
+            {
+              "id": "fdh-ut4-q1",
+              "question": "¿Qué es una instalación tradicional de un sistema operativo?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Aplicar una imagen WIM",
+                  "explanation": "Es un despliegue por imagen ya preparada."
+                },
+                {
+                  "id": "b",
+                  "text": "Clonar con partclone",
+                  "explanation": "Copia particiones ya hechas, no instala desde cero."
+                },
+                {
+                  "id": "c",
+                  "text": "Usar PXE",
+                  "explanation": "Es un arranque por red, propio de despliegues."
+                },
+                {
+                  "id": "d",
+                  "text": "Ejecutar el instalador y configurar manual o automáticamente",
+                  "explanation": "Correcto. Se arranca el instalador y se siguen los pasos, a mano o con respuestas preparadas."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT4"
+            },
+            {
+              "id": "fdh-ut4-q2",
+              "question": "¿Qué es una 'golden image'?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Un gestor de arranque",
+                  "explanation": "Eso es GRUB2 o Windows Boot Manager."
+                },
+                {
+                  "id": "b",
+                  "text": "Un snapshot de RAM",
+                  "explanation": "No es una captura de la memoria, sino de un sistema preparado."
+                },
+                {
+                  "id": "c",
+                  "text": "Un archivo de logs",
+                  "explanation": "Los logs registran eventos, no sirven para desplegar."
+                },
+                {
+                  "id": "d",
+                  "text": "Imagen maestra optimizada para desplegar en múltiples equipos",
+                  "explanation": "Correcto. Se prepara una vez y sirve de modelo para todos los equipos."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT4"
+            },
+            {
+              "id": "fdh-ut4-q3",
+              "question": "¿Qué ventaja principal ofrece la clonación frente a la instalación manual?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Personalización extrema",
+                  "explanation": "Es al revés: todos los equipos quedan iguales."
+                },
+                {
+                  "id": "b",
+                  "text": "Rapidez y homogeneidad en el despliegue",
+                  "explanation": "Correcto. Todos los equipos quedan iguales y en mucho menos tiempo."
+                },
+                {
+                  "id": "c",
+                  "text": "Menor consumo eléctrico",
+                  "explanation": "No es el motivo para clonar."
+                },
+                {
+                  "id": "d",
+                  "text": "Detecta siempre hardware nuevo",
+                  "explanation": "Con hardware distinto pueden faltar drivers."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT4"
+            },
+            {
+              "id": "fdh-ut4-q4",
+              "question": "¿Qué herramienta de Windows generaliza una instalación antes de crear una imagen?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "MDT",
+                  "explanation": "Automatiza despliegues, pero la generalización la hace Sysprep."
+                },
+                {
+                  "id": "b",
+                  "text": "DISM",
+                  "explanation": "Captura, aplica y modifica imágenes, pero no generaliza el sistema."
+                },
+                {
+                  "id": "c",
+                  "text": "Rufus",
+                  "explanation": "Crea memorias USB de arranque."
+                },
+                {
+                  "id": "d",
+                  "text": "Sysprep",
+                  "explanation": "Correcto. Quita los datos únicos del equipo, como el SID, con la opción /generalize."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT4"
+            },
+            {
+              "id": "fdh-ut4-q7",
+              "question": "¿Qué formato de particionado se asocia de forma nativa a UEFI?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "NTFS",
+                  "explanation": "Es un sistema de archivos, no una tabla de particiones."
+                },
+                {
+                  "id": "b",
+                  "text": "MBR",
+                  "explanation": "Es el formato antiguo, asociado a la BIOS."
+                },
+                {
+                  "id": "c",
+                  "text": "EXT4",
+                  "explanation": "Es un sistema de archivos de Linux."
+                },
+                {
+                  "id": "d",
+                  "text": "GPT",
+                  "explanation": "Correcto. Es la tabla de particiones de UEFI: más de 2 TB y hasta 128 particiones en Windows."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT4"
+            },
+            {
+              "id": "fdh-ut4-q8",
+              "question": "¿Qué es Secure Boot en un firmware UEFI?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Backup en nube",
+                  "explanation": "No hace copias de seguridad."
+                },
+                {
+                  "id": "b",
+                  "text": "Configuración de RAID",
+                  "explanation": "El RAID se configura aparte, en la controladora o el sistema."
+                },
+                {
+                  "id": "c",
+                  "text": "Activación de licencias",
+                  "explanation": "No tiene relación con las licencias de Windows."
+                },
+                {
+                  "id": "d",
+                  "text": "Verificación de firmas digitales de arranque",
+                  "explanation": "Correcto. Solo deja arrancar software firmado y de confianza."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT4"
+            },
+            {
+              "id": "fdh-ut4-q9",
+              "question": "¿Qué comando de Linux crea un USB arrancable a partir de una ISO híbrida?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "mkfs",
+                  "explanation": "Formatea una partición con un sistema de archivos."
+                },
+                {
+                  "id": "b",
+                  "text": "rsync",
+                  "explanation": "Sincroniza archivos y carpetas."
+                },
+                {
+                  "id": "c",
+                  "text": "cp",
+                  "explanation": "Se usa para copiar archivos; la herramienta de referencia para grabar la ISO es dd."
+                },
+                {
+                  "id": "d",
+                  "text": "dd",
+                  "explanation": "Correcto. Copia la ISO bloque a bloque en el USB, por ejemplo dd if=imagen.iso of=/dev/sdX."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT4"
+            },
+            {
+              "id": "fdh-ut4-q10",
+              "question": "¿Qué gestor de arranque se usa comúnmente en Linux moderno?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "GRUB2",
+                  "explanation": "Correcto. Es el gestor por defecto en la mayoría de distribuciones."
+                },
+                {
+                  "id": "b",
+                  "text": "LILO",
+                  "explanation": "Es un gestor de Linux antiguo y ya abandonado."
+                },
+                {
+                  "id": "c",
+                  "text": "NTLDR",
+                  "explanation": "Es el cargador antiguo de Windows XP."
+                },
+                {
+                  "id": "d",
+                  "text": "SYSLINUX",
+                  "explanation": "Es ligero y se usa sobre todo en USB y medios de instalación."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT4"
+            },
+            {
+              "id": "fdh-ut4-q11",
+              "question": "¿Qué protocolo permite arrancar un equipo por red para desplegar un SO?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "PXE",
+                  "explanation": "Correcto. El equipo arranca desde la tarjeta de red usando DHCP y TFTP."
+                },
+                {
+                  "id": "b",
+                  "text": "DNS",
+                  "explanation": "Traduce nombres a direcciones IP."
+                },
+                {
+                  "id": "c",
+                  "text": "FTP",
+                  "explanation": "Transfiere archivos, pero no arranca equipos."
+                },
+                {
+                  "id": "d",
+                  "text": "SMB",
+                  "explanation": "Comparte archivos e impresoras en red."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT4"
+            },
+            {
+              "id": "fdh-ut4-q12",
+              "question": "¿Qué herramienta de Windows restaura el gestor de arranque con el comando 'bcdboot'?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "diskpart",
+                  "explanation": "Gestiona discos y particiones."
+                },
+                {
+                  "id": "b",
+                  "text": "bootrec /fixboot",
+                  "explanation": "También repara el arranque, pero escribe el sector de arranque y es otro comando."
+                },
+                {
+                  "id": "c",
+                  "text": "bcdboot",
+                  "explanation": "Correcto. Copia los archivos de arranque y crea de nuevo el almacén BCD."
+                },
+                {
+                  "id": "d",
+                  "text": "sysprep",
+                  "explanation": "Generaliza Windows antes de capturar una imagen."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT4"
+            },
+            {
+              "id": "fdh-ut4-q14",
+              "question": "¿Qué utilidad de Linux gestiona arreglos RAID por software?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "mdadm",
+                  "explanation": "Correcto. Crea, supervisa y repara RAID por software en Linux."
+                },
+                {
+                  "id": "b",
+                  "text": "parted",
+                  "explanation": "Crea y modifica particiones."
+                },
+                {
+                  "id": "c",
+                  "text": "fsarchiver",
+                  "explanation": "Guarda y restaura sistemas de archivos."
+                },
+                {
+                  "id": "d",
+                  "text": "tune2fs",
+                  "explanation": "Ajusta parámetros de sistemas ext2/ext3/ext4."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT4"
+            },
+            {
+              "id": "fdh-ut4-q16",
+              "question": "¿Qué técnica asegura que una imagen no esté corrupta tras transferirse?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Crear snapshot",
+                  "explanation": "Guarda un estado, pero no verifica la copia."
+                },
+                {
+                  "id": "b",
+                  "text": "Verificación de hash (SHA256)",
+                  "explanation": "Correcto. Si el hash coincide con el original, el archivo ha llegado íntegro."
+                },
+                {
+                  "id": "c",
+                  "text": "Reiniciar tras copiar",
+                  "explanation": "No comprueba el contenido del archivo."
+                },
+                {
+                  "id": "d",
+                  "text": "Guardar en DVD",
+                  "explanation": "Solo cambia el soporte, no comprueba nada."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT4"
+            },
+            {
+              "id": "fdh-ut4-q17",
+              "question": "¿Qué técnica de Linux captura una instantánea del sistema de archivos para clonación consistente?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "dd",
+                  "explanation": "Copia bloques, pero si el sistema está en uso la copia puede quedar inconsistente."
+                },
+                {
+                  "id": "b",
+                  "text": "Secure Boot",
+                  "explanation": "Verifica firmas en el arranque, no hace instantáneas."
+                },
+                {
+                  "id": "c",
+                  "text": "Snapshot LVM o btrfs",
+                  "explanation": "Correcto. Congela el estado en un instante y permite copiarlo sin cambios a medias."
+                },
+                {
+                  "id": "d",
+                  "text": "wbadmin",
+                  "explanation": "Es la herramienta de copias de Windows."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT4"
+            },
+            {
+              "id": "fdh-ut4-q19",
+              "question": "¿Qué buena práctica es esencial antes de capturar una imagen de sistema?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Instalar drivers específicos",
+                  "explanation": "Haría la imagen menos válida para otros equipos."
+                },
+                {
+                  "id": "b",
+                  "text": "Limpiar temporales y credenciales",
+                  "explanation": "Correcto. La imagen ocupa menos y no reparte contraseñas ni datos privados."
+                },
+                {
+                  "id": "c",
+                  "text": "Ejecutar chkdsk",
+                  "explanation": "Revisa el disco, pero no prepara la imagen para repartirla."
+                },
+                {
+                  "id": "d",
+                  "text": "Cambiar UUIDs",
+                  "explanation": "Se hace, si hace falta, en los equipos ya clonados."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT4"
+            },
+            {
+              "id": "fdh-ut4-q20",
+              "question": "¿Qué se recomienda para validar una imagen antes de desplegarla masivamente?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Guardarla en DVD",
+                  "explanation": "Solo es almacenarla."
+                },
+                {
+                  "id": "b",
+                  "text": "Alinear particiones",
+                  "explanation": "Mejora el rendimiento, pero no valida la imagen."
+                },
+                {
+                  "id": "c",
+                  "text": "Ejecutar bcdboot",
+                  "explanation": "Repara el arranque, no prueba la imagen."
+                },
+                {
+                  "id": "d",
+                  "text": "Probarla en máquina virtual o hardware representativo",
+                  "explanation": "Correcto. Así se detectan fallos antes de repetirlos en todos los equipos."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT4"
+            }
+          ]
+        },
+        {
+          "id": "ut5",
+          "title": "Unidad 5",
+          "questions": [
+            {
+              "id": "fdh-ut5-q1",
+              "question": "¿Qué distingue habitualmente la memoria empresarial frente a la personal?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Menor capacidad",
+                  "explanation": "Los servidores admiten mucha más memoria."
+                },
+                {
+                  "id": "b",
+                  "text": "Uso de memoria ECC",
+                  "explanation": "Correcto. Detecta y corrige errores de memoria, clave en servidores."
+                },
+                {
+                  "id": "c",
+                  "text": "Bajo coste",
+                  "explanation": "Suele ser más cara."
+                },
+                {
+                  "id": "d",
+                  "text": "Mayor velocidad",
+                  "explanation": "No suele ser más rápida; se busca fiabilidad."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT5"
+            },
+            {
+              "id": "fdh-ut5-q2",
+              "question": "¿Qué significa hot-swap en servidores empresariales?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Ampliar memoria",
+                  "explanation": "Es una ampliación, no un cambio en caliente."
+                },
+                {
+                  "id": "b",
+                  "text": "Sustitución en caliente de componentes",
+                  "explanation": "Correcto. Se cambian discos o fuentes sin apagar el servidor."
+                },
+                {
+                  "id": "c",
+                  "text": "Actualizar firmware",
+                  "explanation": "Es una tarea de software y a menudo exige reiniciar."
+                },
+                {
+                  "id": "d",
+                  "text": "Instalar drivers",
+                  "explanation": "Es una tarea de software."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT5"
+            },
+            {
+              "id": "fdh-ut5-q4",
+              "question": "¿Qué es un SLA en hardware y servicios empresariales?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Acuerdo de nivel de servicio",
+                  "explanation": "Correcto. Fija por contrato tiempos de respuesta, disponibilidad y penalizaciones."
+                },
+                {
+                  "id": "b",
+                  "text": "Protocolo de red",
+                  "explanation": "Es un acuerdo, no un protocolo."
+                },
+                {
+                  "id": "c",
+                  "text": "Estándar eléctrico",
+                  "explanation": "No regula la electricidad."
+                },
+                {
+                  "id": "d",
+                  "text": "Un tipo de UPS",
+                  "explanation": "Los tipos de UPS son offline, line-interactive y online."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT5"
+            },
+            {
+              "id": "fdh-ut5-q5",
+              "question": "¿Qué estándar de particionado es habitual en servidores modernos con UEFI?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "EXT4",
+                  "explanation": "Es un sistema de archivos de Linux."
+                },
+                {
+                  "id": "b",
+                  "text": "GPT",
+                  "explanation": "Correcto. Admite discos de más de 2 TB y guarda una copia de la tabla de particiones."
+                },
+                {
+                  "id": "c",
+                  "text": "MBR",
+                  "explanation": "Es el esquema antiguo, limitado a 2 TB y 4 particiones primarias."
+                },
+                {
+                  "id": "d",
+                  "text": "NTFS",
+                  "explanation": "Es un sistema de archivos de Windows."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT5"
+            },
+            {
+              "id": "fdh-ut5-q7",
+              "question": "¿Qué redundancia eléctrica implica duplicidad completa de la cadena de alimentación?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "N",
+                  "explanation": "Es lo justo para funcionar, sin redundancia."
+                },
+                {
+                  "id": "b",
+                  "text": "2N",
+                  "explanation": "Correcto. Hay dos cadenas completas e independientes; si cae una, la otra aguanta todo."
+                },
+                {
+                  "id": "c",
+                  "text": "N+N",
+                  "explanation": "Duplica los módulos necesarios; en el temario, la cadena completa duplicada se llama 2N."
+                },
+                {
+                  "id": "d",
+                  "text": "N+1",
+                  "explanation": "Solo añade un elemento de reserva."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT5"
+            },
+            {
+              "id": "fdh-ut5-q8",
+              "question": "¿Qué métrica mide la eficiencia energética de un CPD?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "SLA",
+                  "explanation": "Es un acuerdo de nivel de servicio."
+                },
+                {
+                  "id": "b",
+                  "text": "ECC",
+                  "explanation": "Es memoria con corrección de errores."
+                },
+                {
+                  "id": "c",
+                  "text": "PUE",
+                  "explanation": "Correcto. Energía total del CPD dividida entre la que usan los equipos TI; ideal, cerca de 1."
+                },
+                {
+                  "id": "d",
+                  "text": "RAID",
+                  "explanation": "Es una forma de combinar discos."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT5"
+            },
+            {
+              "id": "fdh-ut5-q9",
+              "question": "¿Qué tipo de UPS se recomienda en CPD críticos por su doble conversión?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "UPS line-interactive",
+                  "explanation": "Regula la tensión, pero tiene un pequeño tiempo de conmutación."
+                },
+                {
+                  "id": "b",
+                  "text": "UPS offline",
+                  "explanation": "Es la más básica: solo entra cuando se va la luz."
+                },
+                {
+                  "id": "c",
+                  "text": "UPS online (double conversion)",
+                  "explanation": "Correcto. Convierte la corriente de forma continua (AC-DC-AC), sin corte al fallar la red."
+                },
+                {
+                  "id": "d",
+                  "text": "UPS modular",
+                  "explanation": "Describe cómo se amplía, no el tipo de conversión."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT5"
+            },
+            {
+              "id": "fdh-ut5-q10",
+              "question": "¿Qué componente facilita distribución eléctrica y monitorización por outlet en racks?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Generador diésel",
+                  "explanation": "Da energía en cortes largos, no reparte por toma."
+                },
+                {
+                  "id": "b",
+                  "text": "PDU inteligente",
+                  "explanation": "Correcto. Reparte la corriente en el rack y mide el consumo de cada toma."
+                },
+                {
+                  "id": "c",
+                  "text": "Busbar simple",
+                  "explanation": "Distribuye corriente, pero no monitoriza por toma."
+                },
+                {
+                  "id": "d",
+                  "text": "UPS offline",
+                  "explanation": "Da respaldo de batería, no monitoriza cada toma."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT5"
+            },
+            {
+              "id": "fdh-ut5-q11",
+              "question": "¿Qué herramienta open source permite inventario y gestión de activos IT con agentes?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "SCCM",
+                  "explanation": "Hace inventario, pero es de Microsoft y de pago."
+                },
+                {
+                  "id": "b",
+                  "text": "NetBox",
+                  "explanation": "Documenta redes y racks, pero no recoge inventario con agentes."
+                },
+                {
+                  "id": "c",
+                  "text": "Zabbix",
+                  "explanation": "Es open source, pero sirve para monitorizar."
+                },
+                {
+                  "id": "d",
+                  "text": "GLPI + FusionInventory",
+                  "explanation": "Correcto. GLPI gestiona los activos y los agentes de FusionInventory envían los datos."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT5"
+            },
+            {
+              "id": "fdh-ut5-q14",
+              "question": "¿Qué técnica de refrigeración organiza racks en pasillos fríos y calientes?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "CRAH",
+                  "explanation": "Es una unidad que enfría el aire con agua fría, no una distribución de racks."
+                },
+                {
+                  "id": "b",
+                  "text": "Refrigeración líquida",
+                  "explanation": "Enfría con líquido, no por la colocación de los racks."
+                },
+                {
+                  "id": "c",
+                  "text": "Hot aisle / Cold aisle",
+                  "explanation": "Correcto. Alterna pasillos de aire frío y caliente para que no se mezclen."
+                },
+                {
+                  "id": "d",
+                  "text": "Free cooling",
+                  "explanation": "Aprovecha el aire frío del exterior."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT5"
+            },
+            {
+              "id": "fdh-ut5-q15",
+              "question": "¿Qué base de datos recoge relaciones entre activos y configuraciones (ITIL)?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "CMDB",
+                  "explanation": "Correcto. Configuration Management Database: guarda los elementos y cómo se relacionan."
+                },
+                {
+                  "id": "b",
+                  "text": "LDAP",
+                  "explanation": "Es un protocolo de directorio de usuarios y recursos."
+                },
+                {
+                  "id": "c",
+                  "text": "SQL",
+                  "explanation": "Es un lenguaje de consulta de bases de datos."
+                },
+                {
+                  "id": "d",
+                  "text": "DCIM",
+                  "explanation": "Gestiona la infraestructura física del CPD."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT5"
+            },
+            {
+              "id": "fdh-ut5-q17",
+              "question": "¿Qué herramienta de Microsoft permite inventario y despliegue en entornos Windows empresariales?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "OCS Inventory",
+                  "explanation": "Hace inventario, pero es open source, no de Microsoft."
+                },
+                {
+                  "id": "b",
+                  "text": "NetBox",
+                  "explanation": "Documenta redes y racks, y no es de Microsoft."
+                },
+                {
+                  "id": "c",
+                  "text": "SCCM / Intune",
+                  "explanation": "Correcto. Inventarían equipos y despliegan software; SCCM en local e Intune en la nube."
+                },
+                {
+                  "id": "d",
+                  "text": "ServiceNow",
+                  "explanation": "Es una plataforma ITSM de otra empresa."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT5"
+            },
+            {
+              "id": "fdh-ut5-q18",
+              "question": "¿Qué es PUE en eficiencia energética de CPD?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "UPS modular",
+                  "explanation": "Es un tipo de SAI ampliable."
+                },
+                {
+                  "id": "b",
+                  "text": "Plan de continuidad",
+                  "explanation": "Define cómo seguir trabajando tras un desastre."
+                },
+                {
+                  "id": "c",
+                  "text": "Política de seguridad",
+                  "explanation": "Es un documento de normas de seguridad."
+                },
+                {
+                  "id": "d",
+                  "text": "Power Usage Effectiveness",
+                  "explanation": "Correcto. Es la relación entre la energía total del CPD y la de los equipos TI."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT5"
+            },
+            {
+              "id": "fdh-ut5-q19",
+              "question": "¿Qué buena práctica se recomienda antes de la puesta en servicio de un CPD?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Montar RAID 0",
+                  "explanation": "No tiene redundancia, mala idea en un CPD."
+                },
+                {
+                  "id": "b",
+                  "text": "Inventariado físico y lógico completo",
+                  "explanation": "Correcto. Permite saber qué hay, dónde está y cómo está configurado."
+                },
+                {
+                  "id": "c",
+                  "text": "Instalar antivirus",
+                  "explanation": "Es útil, pero no es la práctica clave de la puesta en servicio."
+                },
+                {
+                  "id": "d",
+                  "text": "Instalar drivers de GPU",
+                  "explanation": "Es una tarea puntual de algunos equipos."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT5"
+            },
+            {
+              "id": "fdh-ut5-q20",
+              "question": "¿Qué contrato es habitual en hardware empresarial para soporte inmediato 24x7?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Licencia GNU",
+                  "explanation": "Es una licencia de software libre."
+                },
+                {
+                  "id": "b",
+                  "text": "Contrato de soporte con SLA 24x7",
+                  "explanation": "Correcto. Garantiza atención a cualquier hora con tiempos de respuesta pactados."
+                },
+                {
+                  "id": "c",
+                  "text": "Seguro de hogar",
+                  "explanation": "No cubre soporte técnico empresarial."
+                },
+                {
+                  "id": "d",
+                  "text": "Certificado SSL",
+                  "explanation": "Sirve para cifrar y autenticar webs."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT5"
+            }
+          ]
+        },
+        {
+          "id": "ut6",
+          "title": "Unidad 6",
+          "questions": [
+            {
+              "id": "fdh-ut6-q1",
+              "question": "¿Qué significa LOTO en prevención de riesgos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Lock-Out Tag-Out",
+                  "explanation": "Correcto. Bloquear y etiquetar la fuente de energía para que nadie la conecte."
+                },
+                {
+                  "id": "b",
+                  "text": "Local Operations Testing Order",
+                  "explanation": "Es un nombre inventado."
+                },
+                {
+                  "id": "c",
+                  "text": "Level Of Total Operation",
+                  "explanation": "Es un nombre inventado."
+                },
+                {
+                  "id": "d",
+                  "text": "Line Of Technical Output",
+                  "explanation": "Es un nombre inventado."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT6"
+            },
+            {
+              "id": "fdh-ut6-q3",
+              "question": "¿Qué norma regula los guantes dieléctricos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "IEC 61340",
+                  "explanation": "Trata de la electricidad estática (ESD)."
+                },
+                {
+                  "id": "b",
+                  "text": "ISO 45001",
+                  "explanation": "Trata de la gestión de seguridad y salud en el trabajo."
+                },
+                {
+                  "id": "c",
+                  "text": "EN 374",
+                  "explanation": "Es la de guantes contra productos químicos y microorganismos."
+                },
+                {
+                  "id": "d",
+                  "text": "EN 60903",
+                  "explanation": "Correcto. Es la norma de guantes aislantes para trabajos con tensión."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT6"
+            },
+            {
+              "id": "fdh-ut6-q4",
+              "question": "¿Qué debe incluir un registro de entrega de EPI?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Precio de adquisición",
+                  "explanation": "Es un dato de compras, no de la entrega."
+                },
+                {
+                  "id": "b",
+                  "text": "Fecha, lote, firma del receptor",
+                  "explanation": "Correcto. Demuestra qué se entregó, cuándo y a quién."
+                },
+                {
+                  "id": "c",
+                  "text": "Marca del fabricante",
+                  "explanation": "Por sí sola no acredita la entrega."
+                },
+                {
+                  "id": "d",
+                  "text": "Nombre del proveedor",
+                  "explanation": "Es un dato de compras."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT6"
+            },
+            {
+              "id": "fdh-ut6-q7",
+              "question": "¿Qué procedimiento garantiza la ausencia de tensión antes de intervenir?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Control de acceso",
+                  "explanation": "Limita quién entra, no corta la corriente."
+                },
+                {
+                  "id": "b",
+                  "text": "Checklist de limpieza",
+                  "explanation": "Solo organiza la limpieza."
+                },
+                {
+                  "id": "c",
+                  "text": "LOTO",
+                  "explanation": "Correcto. Se corta, se bloquea y se etiqueta la energía, y se verifica antes de tocar."
+                },
+                {
+                  "id": "d",
+                  "text": "Procedimiento RAEE",
+                  "explanation": "Trata de los residuos electrónicos."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT6"
+            },
+            {
+              "id": "fdh-ut6-q9",
+              "question": "¿Qué mascarilla se recomienda en limpieza con aspiradora HEPA en CPD?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Mascarilla quirúrgica",
+                  "explanation": "No ajusta bien ni protege del polvo fino."
+                },
+                {
+                  "id": "b",
+                  "text": "Semimáscara de gases",
+                  "explanation": "Es para gases y vapores, no para polvo."
+                },
+                {
+                  "id": "c",
+                  "text": "FFP2 o FFP3",
+                  "explanation": "Correcto. Filtran las partículas finas de polvo y siguen la norma europea."
+                },
+                {
+                  "id": "d",
+                  "text": "N95",
+                  "explanation": "Es parecida a la FFP2, pero es la clasificación de Estados Unidos."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT6"
+            },
+            {
+              "id": "fdh-ut6-q10",
+              "question": "¿Qué tipo de residuo es un EPI contaminado?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Residuos urbanos",
+                  "explanation": "No puede ir a la basura normal."
+                },
+                {
+                  "id": "b",
+                  "text": "Residuo especial",
+                  "explanation": "Correcto. Necesita una gestión separada por el riesgo de contaminación."
+                },
+                {
+                  "id": "c",
+                  "text": "Chatarra metálica",
+                  "explanation": "Un EPI contaminado no se recicla como metal."
+                },
+                {
+                  "id": "d",
+                  "text": "Material reutilizable",
+                  "explanation": "Al estar contaminado no debe volver a usarse."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT6"
+            },
+            {
+              "id": "fdh-ut6-q11",
+              "question": "¿Qué significa RAEE?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Registro Ambiental Europeo de Energía",
+                  "explanation": "No es el significado de las siglas."
+                },
+                {
+                  "id": "b",
+                  "text": "Reglamento de Activos Eléctricos Especiales",
+                  "explanation": "No es el significado de las siglas."
+                },
+                {
+                  "id": "c",
+                  "text": "Residuos de Aparatos Eléctricos y Electrónicos",
+                  "explanation": "Correcto. Son los equipos eléctricos y electrónicos desechados."
+                },
+                {
+                  "id": "d",
+                  "text": "Requisitos de Almacenamiento Ecológico",
+                  "explanation": "No es el significado de las siglas."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT6"
+            },
+            {
+              "id": "fdh-ut6-q12",
+              "question": "¿Qué método de sanitización aplica borrado lógico en HDD?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Purge",
+                  "explanation": "Es un borrado más profundo, que resiste técnicas de laboratorio."
+                },
+                {
+                  "id": "b",
+                  "text": "Destroy",
+                  "explanation": "Es la destrucción física del soporte."
+                },
+                {
+                  "id": "c",
+                  "text": "Format rápido",
+                  "explanation": "Solo borra el índice, los datos siguen ahí."
+                },
+                {
+                  "id": "d",
+                  "text": "Clear",
+                  "explanation": "Correcto. Sobrescribe los datos con comandos normales; el disco se puede reutilizar."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT6"
+            },
+            {
+              "id": "fdh-ut6-q13",
+              "question": "¿Qué método de sanitización se prefiere en SSD/NVMe con soporte del fabricante?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Purge",
+                  "explanation": "Correcto. Usa funciones del propio disco, como el borrado seguro o criptográfico."
+                },
+                {
+                  "id": "b",
+                  "text": "Clear",
+                  "explanation": "Sobrescribir no llega a todas las celdas de un SSD."
+                },
+                {
+                  "id": "c",
+                  "text": "Destroy",
+                  "explanation": "Destruye el disco; no hace falta si admite un borrado seguro."
+                },
+                {
+                  "id": "d",
+                  "text": "Compresión",
+                  "explanation": "Reduce el tamaño de los datos, no los borra."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT6"
+            },
+            {
+              "id": "fdh-ut6-q14",
+              "question": "¿Qué norma regula las mascarillas FFP2/FFP3?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "EN 60903",
+                  "explanation": "Es la de guantes dieléctricos."
+                },
+                {
+                  "id": "b",
+                  "text": "EN 374",
+                  "explanation": "Es la de guantes contra productos químicos."
+                },
+                {
+                  "id": "c",
+                  "text": "EN 149",
+                  "explanation": "Correcto. Es la norma europea de mascarillas filtrantes contra partículas."
+                },
+                {
+                  "id": "d",
+                  "text": "ISO 45001",
+                  "explanation": "Trata de la gestión de seguridad y salud laboral."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT6"
+            },
+            {
+              "id": "fdh-ut6-q16",
+              "question": "¿Qué indicador mide la eficiencia energética en un CPD?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "MTTR",
+                  "explanation": "Es el tiempo medio de reparación."
+                },
+                {
+                  "id": "b",
+                  "text": "KPI general",
+                  "explanation": "Es cualquier indicador de rendimiento, no uno de energía."
+                },
+                {
+                  "id": "c",
+                  "text": "SLA contractual",
+                  "explanation": "Es el nivel de servicio pactado."
+                },
+                {
+                  "id": "d",
+                  "text": "PUE (Power Usage Effectiveness)",
+                  "explanation": "Correcto. Cuanto más cerca de 1, menos energía se pierde fuera de los equipos TI."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT6"
+            },
+            {
+              "id": "fdh-ut6-q17",
+              "question": "¿Qué procedimiento documenta la retirada segura de equipos electrónicos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Checklist EPI",
+                  "explanation": "Comprueba los equipos de protección."
+                },
+                {
+                  "id": "b",
+                  "text": "Gestión RAEE",
+                  "explanation": "Correcto. Registra la retirada, el transporte y el tratamiento de los equipos."
+                },
+                {
+                  "id": "c",
+                  "text": "Procedimiento de backup",
+                  "explanation": "Trata de las copias de seguridad."
+                },
+                {
+                  "id": "d",
+                  "text": "Protocolo LOTO",
+                  "explanation": "Sirve para cortar y bloquear la energía."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT6"
+            },
+            {
+              "id": "fdh-ut6-q18",
+              "question": "¿Qué normativa establece sistemas de gestión de seguridad y salud laboral?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ISO 14001",
+                  "explanation": "Trata de la gestión ambiental."
+                },
+                {
+                  "id": "b",
+                  "text": "NIST SP 800-88",
+                  "explanation": "Es la guía de borrado seguro de soportes."
+                },
+                {
+                  "id": "c",
+                  "text": "ISO 45001",
+                  "explanation": "Correcto. Es la norma internacional de seguridad y salud en el trabajo."
+                },
+                {
+                  "id": "d",
+                  "text": "IEC 60364",
+                  "explanation": "Trata de instalaciones eléctricas de baja tensión."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT6"
+            },
+            {
+              "id": "fdh-ut6-q19",
+              "question": "¿Qué acción corresponde a la “S” de Clasificar en las 5S?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Sustituir hardware",
+                  "explanation": "Es una tarea de mantenimiento."
+                },
+                {
+                  "id": "b",
+                  "text": "Separar lo necesario de lo innecesario",
+                  "explanation": "Correcto. Es Seiri, la primera S: quedarse solo con lo que se usa."
+                },
+                {
+                  "id": "c",
+                  "text": "Señalizar pasillos de evacuación",
+                  "explanation": "Es una medida de emergencia, no la S de Clasificar."
+                },
+                {
+                  "id": "d",
+                  "text": "Simular incidencias",
+                  "explanation": "No forma parte de las 5S."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT6"
+            },
+            {
+              "id": "fdh-ut6-q20",
+              "question": "¿Qué debe incluir un contrato con un gestor RAEE?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Certificado de destrucción o reciclado",
+                  "explanation": "Correcto. Demuestra que los equipos se han tratado correctamente."
+                },
+                {
+                  "id": "b",
+                  "text": "Nombre comercial del gestor",
+                  "explanation": "Por sí solo no demuestra el tratamiento."
+                },
+                {
+                  "id": "c",
+                  "text": "Número de empleados",
+                  "explanation": "No aporta garantía sobre los residuos."
+                },
+                {
+                  "id": "d",
+                  "text": "Planos de las instalaciones",
+                  "explanation": "No hacen falta para gestionar residuos."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT6"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "sad",
