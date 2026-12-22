@@ -802,7 +802,8 @@ window.LINKIA_FLASHCARDS = {
         { "q": "Comprobar el certificado de un servidor remoto:", "a": "openssl s_client -connect host:443" },
         { "q": "¿Qué es un bastion host?", "a": "Punto único y endurecido para el acceso administrativo" },
         { "q": "Buena práctica en SSH:", "a": "Desactivar el login por contraseña (usar claves) y el login de root" },
-        { "q": "Sistema que da credenciales temporales para accesos críticos:", "a": "PAM (Privileged Access Management)" }
+        { "q": "Sistema que da credenciales temporales para accesos críticos:", "a": "PAM (Privileged Access Management)" },
+        { "q": "Split tunneling frente a full tunneling:", "a": "Split: solo el tráfico corporativo va por la VPN; full: todo" }
       ]
     },
     {
@@ -842,7 +843,8 @@ window.LINKIA_FLASHCARDS = {
         { "q": "Log que se revisa primero en Squid:", "a": "access.log" },
         { "q": "Probar una URL a través del proxy:", "a": "curl -x http://proxy:3128 URL" },
         { "q": "Porcentaje de peticiones servidas desde la caché:", "a": "Hit ratio" },
-        { "q": "¿Qué es SSO?", "a": "Single Sign-On: un solo inicio de sesión" }
+        { "q": "¿Qué es SSO?", "a": "Single Sign-On: un solo inicio de sesión" },
+        { "q": "Proxy directo frente a proxy inverso:", "a": "Directo: clientes que salen a Internet; inverso: publica servidores internos" }
       ]
     },
     {
@@ -862,7 +864,23 @@ window.LINKIA_FLASHCARDS = {
         { "q": "Balanceo por turnos:", "a": "Round Robin" },
         { "q": "Balanceador L4/L7 con health checks:", "a": "HAProxy" },
         { "q": "Almacenamiento para bases de datos críticas:", "a": "SAN" },
-        { "q": "Escalar añadiendo más instancias:", "a": "Escalado horizontal" }
+        { "q": "Escalar añadiendo más instancias:", "a": "Escalado horizontal" },
+        { "q": "Objetivo de la alta disponibilidad:", "a": "Minimizar las interrupciones y mantener el servicio" },
+        { "q": "¿Qué es un SPOF?", "a": "Single Point of Failure: un punto cuyo fallo tumba todo el servicio" },
+        { "q": "Failover y failback:", "a": "Failover pasa al respaldo; failback vuelve al nodo principal" },
+        { "q": "Caída máxima al año con 99,9 % / 99,99 % / 99,999 %:", "a": "≈ 8,8 h / ≈ 53 min / ≈ 5 min" },
+        { "q": "Tecnología que reparte peticiones entre servidores:", "a": "El balanceador de carga" },
+        { "q": "RAID 5:", "a": "Paridad distribuida; aguanta el fallo de un disco (mínimo 3 discos)" },
+        { "q": "¿Qué es el split-brain?", "a": "Dos nodos de un clúster creen ser el principal a la vez" },
+        { "q": "¿Qué es STONITH (fencing)?", "a": "Aislar o apagar el nodo defectuoso para que no corrompa datos" },
+        { "q": "Protocolo para compartir una IP virtual entre equipos:", "a": "VRRP (en Linux, con Keepalived)" },
+        { "q": "Activo-activo frente a activo-pasivo:", "a": "En activo-activo todos los nodos atienden carga; en activo-pasivo uno espera" },
+        { "q": "Software de clúster HA en Linux:", "a": "Pacemaker + Corosync" },
+        { "q": "Migrar una VM encendida a otro host:", "a": "Live Migration (vMotion en VMware)" },
+        { "q": "Almacenamiento compartido de un clúster:", "a": "SAN o NAS" },
+        { "q": "¿Qué es un health check?", "a": "Una comprobación periódica de que la aplicación responde bien" },
+        { "q": "Estrategia ante un desastre que afecta a todo un sitio:", "a": "Disaster Recovery multi-sitio (otra región)" },
+        { "q": "Cómo se valida un sistema de alta disponibilidad:", "a": "Con simulacros periódicos de fallo" }
       ]
     },
     {
@@ -1167,7 +1185,12 @@ window.LINKIA_FLASHCARDS = {
         { "q": "¿Qué mitiga el password spraying?", "a": "MFA" },
         { "q": "Ejemplo de activo lógico:", "a": "Una base de datos" },
         { "q": "¿Qué hace un EDR?", "a": "Detecta comportamientos anómalos en los equipos" },
-        { "q": "¿Con qué se detecta la MFA fatigue?", "a": "Con reglas en el SIEM" }
+        { "q": "¿Con qué se detecta la MFA fatigue?", "a": "Con reglas en el SIEM" },
+        { "q": "¿Qué significan las siglas CID?", "a": "Confidencialidad, Integridad y Disponibilidad" },
+        { "q": "Control típico para proteger la disponibilidad:", "a": "Redundancia (por ejemplo N+1)" },
+        { "q": "¿Qué es el spear-phishing?", "a": "Phishing con correos dirigidos y personalizados a una víctima concreta" },
+        { "q": "Modelo que integra la seguridad desde el inicio del desarrollo (shift-left):", "a": "DevSecOps" },
+        { "q": "Controles que limitan privilegios en cloud:", "a": "IAM (identidades y permisos) y PAM (cuentas privilegiadas)" }
       ]
     },
     {
@@ -1186,7 +1209,20 @@ window.LINKIA_FLASHCARDS = {
         { "q": "Algoritmo que usa LUKS habitualmente:", "a": "AES" },
         { "q": "Chip que guarda claves y ayuda al arranque íntegro:", "a": "TPM" },
         { "q": "Herramienta para desplegar parches de forma automática:", "a": "Ansible" },
-        { "q": "Herramienta que recolecta y analiza logs:", "a": "Wazuh" }
+        { "q": "Herramienta que recolecta y analiza logs:", "a": "Wazuh" },
+        { "q": "Sistema de videovigilancia de las instalaciones:", "a": "CCTV (circuito cerrado de televisión)" },
+        { "q": "¿Qué hace un SAI (UPS)?", "a": "Mantiene la energía con baterías durante un corte eléctrico" },
+        { "q": "Riesgo de una mala refrigeración en un CPD:", "a": "Sobrecalentamiento de los equipos" },
+        { "q": "¿Qué es la seguridad perimetral física?", "a": "Proteger los accesos exteriores al edificio (vallas, tornos, puertas)" },
+        { "q": "Norma de seguridad de la información que incluye controles físicos:", "a": "ISO 27001" },
+        { "q": "Cómo se protege físicamente un rack:", "a": "Con cerradura de llave o control electrónico" },
+        { "q": "Principio de mínimo privilegio:", "a": "Dar a cada usuario solo los permisos que necesita" },
+        { "q": "Técnica que protege los datos en reposo:", "a": "El cifrado (ej. BitLocker, LUKS)" },
+        { "q": "Log de Linux para auditar accesos:", "a": "/var/log/auth.log" },
+        { "q": "Práctica para reducir la superficie de ataque:", "a": "Deshabilitar los servicios innecesarios" },
+        { "q": "Comando de Linux para ver los permisos de un archivo:", "a": "ls -l" },
+        { "q": "Copia incremental frente a diferencial:", "a": "Incremental: cambios desde la última copia; diferencial: desde la última completa" },
+        { "q": "¿Qué es la defensa en profundidad?", "a": "Combinar varias capas de seguridad física y lógica" }
       ]
     },
     {
@@ -1225,7 +1261,20 @@ window.LINKIA_FLASHCARDS = {
         { "q": "¿Qué hace Secure en una cookie?", "a": "Hace que solo se envíe por HTTPS" },
         { "q": "¿Qué es un SBOM?", "a": "La lista de todas las dependencias de una aplicación" },
         { "q": "¿Para qué sirve ELK Stack?", "a": "Para centralizar y visualizar logs" },
-        { "q": "Informe técnico frente a informe ejecutivo:", "a": "El técnico detalla hallazgos y soluciones; el ejecutivo resume para dirección" }
+        { "q": "Informe técnico frente a informe ejecutivo:", "a": "El técnico detalla hallazgos y soluciones; el ejecutivo resume para dirección" },
+        { "q": "Función de un servidor web:", "a": "Recibir peticiones HTTP/HTTPS y devolver recursos" },
+        { "q": "Protocolo web cifrado:", "a": "HTTPS (HTTP sobre TLS)" },
+        { "q": "Ventaja de HTTP/2 y HTTP/3:", "a": "Multiplexación: varios recursos por una conexión y menos latencia" },
+        { "q": "¿Qué es la inyección SQL?", "a": "Meter código SQL en entradas web para manipular la base de datos" },
+        { "q": "Medida principal contra la inyección SQL:", "a": "Consultas parametrizadas (prepared statements)" },
+        { "q": "Ranking de vulnerabilidades web más críticas:", "a": "OWASP Top 10" },
+        { "q": "Atributos de cookie Secure / HttpOnly / SameSite:", "a": "Solo HTTPS / no accesible por JavaScript / ayuda contra CSRF" },
+        { "q": "Cómo ocultar la versión del servidor web:", "a": "ServerTokens Prod (Apache) / server_tokens off (Nginx)" },
+        { "q": "¿Qué hace un WAF?", "a": "Filtra peticiones HTTP maliciosas (SQLi, XSS) antes de que lleguen a la web" },
+        { "q": "Log con las peticiones HTTP de Apache/Nginx:", "a": "access.log (los fallos van a error.log)" },
+        { "q": "Herramienta de terminal para ver cabeceras HTTP:", "a": "curl (curl -I)" },
+        { "q": "¿Qué es IDOR?", "a": "Acceder a recursos ajenos cambiando un identificador en la URL" },
+        { "q": "Cómo limitar el daño si comprometen un servidor web:", "a": "Usuario sin privilegios y servidor en la DMZ" }
       ]
     },
     {

@@ -3834,6 +3834,146 @@ window.LINKIA_QUIZ_DATA_2 = {
               ],
               "correctOptionId": "b",
               "source": "Autoevaluación SSRS UT1"
+            },
+            {
+              "id": "ssrs-ut1-q16",
+              "question": "¿Qué significa la 'C' de la tríada CID?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Confidencialidad",
+                  "explanation": "Correcto. CID = Confidencialidad, Integridad y Disponibilidad."
+                },
+                {
+                  "id": "b",
+                  "text": "Control",
+                  "explanation": "No forma parte de la tríada; los controles sirven para proteger sus tres pilares."
+                },
+                {
+                  "id": "c",
+                  "text": "Cifrado",
+                  "explanation": "El cifrado es una técnica para lograr la confidencialidad, no el pilar en sí."
+                },
+                {
+                  "id": "d",
+                  "text": "Continuidad",
+                  "explanation": "La continuidad de negocio está relacionada con la disponibilidad, pero no es la 'C'."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut1-q17",
+              "question": "¿Qué control protege disponibilidad?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Cifrado de discos",
+                  "explanation": "Protege la confidencialidad de los datos, no la disponibilidad."
+                },
+                {
+                  "id": "b",
+                  "text": "Redundancia N+1",
+                  "explanation": "Correcto. Tener un elemento de reserva mantiene el servicio si uno falla."
+                },
+                {
+                  "id": "c",
+                  "text": "Hash criptográfico",
+                  "explanation": "Sirve para comprobar la integridad."
+                },
+                {
+                  "id": "d",
+                  "text": "Gestor de contraseñas",
+                  "explanation": "Protege la confidencialidad de las credenciales."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut1-q18",
+              "question": "¿Qué vector usan campañas de spear-phishing?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Ataques DDoS",
+                  "explanation": "Buscan tumbar un servicio, no engañar a una persona."
+                },
+                {
+                  "id": "b",
+                  "text": "Escaneo de puertos",
+                  "explanation": "Es una técnica de reconocimiento técnico, no de engaño."
+                },
+                {
+                  "id": "c",
+                  "text": "Correos electrónicos dirigidos",
+                  "explanation": "Correcto. Son correos personalizados para una persona o empresa concreta."
+                },
+                {
+                  "id": "d",
+                  "text": "Memorias USB abandonadas",
+                  "explanation": "Eso se llama baiting, otra técnica de ingeniería social."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut1-q19",
+              "question": "¿Qué modelo de seguridad es 'shift-left'?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Zero Trust",
+                  "explanation": "Se basa en no confiar por defecto en nadie, no en adelantar la seguridad en el desarrollo."
+                },
+                {
+                  "id": "b",
+                  "text": "Defensa perimetral",
+                  "explanation": "Protege el borde de la red, no el ciclo de desarrollo."
+                },
+                {
+                  "id": "c",
+                  "text": "ITIL",
+                  "explanation": "Es un marco de gestión de servicios TI."
+                },
+                {
+                  "id": "d",
+                  "text": "DevSecOps",
+                  "explanation": "Correcto. Lleva la seguridad 'a la izquierda', a las primeras fases del desarrollo."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut1-q20",
+              "question": "¿Qué control limita privilegios en cloud?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "IAM/PAM",
+                  "explanation": "Correcto. IAM gestiona identidades y permisos; PAM controla las cuentas privilegiadas."
+                },
+                {
+                  "id": "b",
+                  "text": "CDN",
+                  "explanation": "Es una red de distribución de contenido; mejora la velocidad, no los permisos."
+                },
+                {
+                  "id": "c",
+                  "text": "Balanceador de carga",
+                  "explanation": "Reparte el tráfico entre servidores."
+                },
+                {
+                  "id": "d",
+                  "text": "Backups",
+                  "explanation": "Sirven para recuperar datos, no para limitar privilegios."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
             }
           ]
         },
@@ -4260,6 +4400,398 @@ window.LINKIA_QUIZ_DATA_2 = {
               ],
               "correctOptionId": "a",
               "source": "Autoevaluación SSRS UT2"
+            },
+            {
+              "id": "ssrs-ut2-q16",
+              "question": "¿Qué sistema permite vigilar instalaciones TIC en tiempo real?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "SIEM",
+                  "explanation": "Vigila eventos lógicos (logs), no las instalaciones físicas."
+                },
+                {
+                  "id": "b",
+                  "text": "CCTV",
+                  "explanation": "Correcto. El circuito cerrado de televisión graba y muestra las cámaras en directo."
+                },
+                {
+                  "id": "c",
+                  "text": "SAI",
+                  "explanation": "Da energía durante un corte eléctrico."
+                },
+                {
+                  "id": "d",
+                  "text": "IDS",
+                  "explanation": "Detecta intrusiones en la red, no vigila salas."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut2-q17",
+              "question": "¿Qué dispositivo garantiza energía durante un corte eléctrico?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "PDU",
+                  "explanation": "Reparte la corriente en el rack, pero no la mantiene si hay un corte."
+                },
+                {
+                  "id": "b",
+                  "text": "Regleta con interruptor",
+                  "explanation": "Solo reparte la corriente; sin batería no aguanta un corte."
+                },
+                {
+                  "id": "c",
+                  "text": "SAI (UPS)",
+                  "explanation": "Correcto. El Sistema de Alimentación Ininterrumpida da energía con sus baterías."
+                },
+                {
+                  "id": "d",
+                  "text": "Fuente de alimentación (PSU)",
+                  "explanation": "Convierte la corriente para el equipo, pero se apaga si falla la luz."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut2-q18",
+              "question": "¿Qué riesgo provoca una mala refrigeración en un CPD?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Pérdida de conexión a Internet",
+                  "explanation": "No es la consecuencia directa de una mala refrigeración."
+                },
+                {
+                  "id": "b",
+                  "text": "Robo de datos",
+                  "explanation": "Es un riesgo de seguridad lógica, no ambiental."
+                },
+                {
+                  "id": "c",
+                  "text": "Exceso de humedad en los cables de red",
+                  "explanation": "La humedad se controla aparte; el riesgo de la refrigeración es el calor."
+                },
+                {
+                  "id": "d",
+                  "text": "Sobrecalentamiento de equipos",
+                  "explanation": "Correcto. El calor provoca fallos, apagados y acorta la vida del hardware."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut2-q19",
+              "question": "¿Qué es la seguridad perimetral física?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Protección de accesos externos al edificio",
+                  "explanation": "Correcto. Vallas, tornos, puertas y controles en el exterior del edificio."
+                },
+                {
+                  "id": "b",
+                  "text": "Un firewall en el borde de la red",
+                  "explanation": "Eso es seguridad perimetral lógica, no física."
+                },
+                {
+                  "id": "c",
+                  "text": "El cifrado de los discos",
+                  "explanation": "Es seguridad lógica de los datos."
+                },
+                {
+                  "id": "d",
+                  "text": "La copia de seguridad fuera de la empresa",
+                  "explanation": "Es una medida de recuperación, no de control de accesos."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut2-q20",
+              "question": "¿Qué norma o estándar regula la seguridad de la información incluyendo controles físicos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ISO 9001",
+                  "explanation": "Es la norma de gestión de la calidad."
+                },
+                {
+                  "id": "b",
+                  "text": "ISO 27001",
+                  "explanation": "Correcto. Incluye controles organizativos, de personas, físicos y tecnológicos."
+                },
+                {
+                  "id": "c",
+                  "text": "ISO 14001",
+                  "explanation": "Es la norma de gestión medioambiental."
+                },
+                {
+                  "id": "d",
+                  "text": "RGPD",
+                  "explanation": "Regula la protección de datos personales, no es un estándar de controles de seguridad."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut2-q21",
+              "question": "¿Qué buena práctica protege racks de servidores?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Dejar las puertas del rack abiertas para ventilar",
+                  "explanation": "Cualquiera podría manipular los equipos."
+                },
+                {
+                  "id": "b",
+                  "text": "Etiquetar las contraseñas en los equipos",
+                  "explanation": "Expone las credenciales a cualquiera que pase."
+                },
+                {
+                  "id": "c",
+                  "text": "Cerraduras con llave o control electrónico",
+                  "explanation": "Correcto. Solo el personal autorizado puede abrir el rack."
+                },
+                {
+                  "id": "d",
+                  "text": "Colocar el rack en una zona de paso",
+                  "explanation": "Aumenta el riesgo de accesos no autorizados."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut2-q22",
+              "question": "¿Qué es la seguridad lógica?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Protección de edificios e instalaciones",
+                  "explanation": "Eso es seguridad física."
+                },
+                {
+                  "id": "b",
+                  "text": "Control de la temperatura del CPD",
+                  "explanation": "Es una medida ambiental (física)."
+                },
+                {
+                  "id": "c",
+                  "text": "Uso de vigilantes de seguridad",
+                  "explanation": "Es una medida física."
+                },
+                {
+                  "id": "d",
+                  "text": "Protección de software, datos y accesos digitales",
+                  "explanation": "Correcto. Incluye contraseñas, permisos, cifrado, antivirus, etc."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut2-q23",
+              "question": "¿Qué principio limita los permisos de usuario al mínimo necesario?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Mínimo privilegio",
+                  "explanation": "Correcto. Cada usuario tiene solo los permisos que necesita para su trabajo."
+                },
+                {
+                  "id": "b",
+                  "text": "Defensa en profundidad",
+                  "explanation": "Consiste en poner varias capas de protección."
+                },
+                {
+                  "id": "c",
+                  "text": "Separación de funciones",
+                  "explanation": "Reparte tareas críticas entre varias personas; está relacionado pero no es lo mismo."
+                },
+                {
+                  "id": "d",
+                  "text": "Zero Trust",
+                  "explanation": "Consiste en no confiar por defecto y verificar siempre."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut2-q24",
+              "question": "¿Qué técnica protege datos en reposo mediante transformación criptográfica?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Compresión",
+                  "explanation": "Reduce el tamaño, pero no protege los datos."
+                },
+                {
+                  "id": "b",
+                  "text": "Cifrado",
+                  "explanation": "Correcto. Sin la clave los datos guardados no se pueden leer (ej. BitLocker, LUKS)."
+                },
+                {
+                  "id": "c",
+                  "text": "Hash",
+                  "explanation": "Sirve para comprobar integridad; no se puede descifrar para recuperar los datos."
+                },
+                {
+                  "id": "d",
+                  "text": "Copia de seguridad",
+                  "explanation": "Protege frente a la pérdida, no frente a quien lee los datos."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut2-q25",
+              "question": "¿Qué archivo suele usarse para auditar accesos en sistemas Linux?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "/etc/passwd",
+                  "explanation": "Contiene la lista de usuarios, no registra accesos."
+                },
+                {
+                  "id": "b",
+                  "text": "/etc/hosts",
+                  "explanation": "Resuelve nombres de equipo localmente."
+                },
+                {
+                  "id": "c",
+                  "text": "/var/log/auth.log",
+                  "explanation": "Correcto. Registra inicios de sesión, sudo y accesos SSH (en Debian/Ubuntu)."
+                },
+                {
+                  "id": "d",
+                  "text": "/var/log/apache2/access.log",
+                  "explanation": "Registra las peticiones al servidor web, no los inicios de sesión."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut2-q26",
+              "question": "¿Qué práctica reduce superficie de ataque en servidores?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Abrir todos los puertos para evitar fallos",
+                  "explanation": "Aumenta la superficie de ataque."
+                },
+                {
+                  "id": "b",
+                  "text": "Usar la misma contraseña en todos los servicios",
+                  "explanation": "Si se filtra una, caen todos."
+                },
+                {
+                  "id": "c",
+                  "text": "Desactivar las actualizaciones",
+                  "explanation": "Deja vulnerabilidades sin corregir."
+                },
+                {
+                  "id": "d",
+                  "text": "Deshabilitar servicios innecesarios",
+                  "explanation": "Correcto. Cada servicio activo es una posible puerta de entrada."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut2-q27",
+              "question": "¿Qué comando en Linux muestra permisos de un archivo?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ls -l",
+                  "explanation": "Correcto. Muestra los permisos (rwx), el propietario y el grupo."
+                },
+                {
+                  "id": "b",
+                  "text": "chmod",
+                  "explanation": "Cambia los permisos, no los muestra."
+                },
+                {
+                  "id": "c",
+                  "text": "pwd",
+                  "explanation": "Muestra el directorio actual."
+                },
+                {
+                  "id": "d",
+                  "text": "cat",
+                  "explanation": "Muestra el contenido del archivo."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut2-q28",
+              "question": "¿Qué es una copia de seguridad incremental?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Copia todos los datos cada vez",
+                  "explanation": "Eso es una copia completa."
+                },
+                {
+                  "id": "b",
+                  "text": "Copia solo datos modificados desde el último respaldo",
+                  "explanation": "Correcto. Es rápida y ocupa poco, pero para restaurar hacen falta todas las copias."
+                },
+                {
+                  "id": "c",
+                  "text": "Copia los cambios desde la última copia completa",
+                  "explanation": "Eso es una copia diferencial."
+                },
+                {
+                  "id": "d",
+                  "text": "Copia solo el sistema operativo",
+                  "explanation": "No define qué datos se copian, sino cuándo."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut2-q29",
+              "question": "¿Qué principio combina seguridad física y lógica para reducir riesgos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Mínimo privilegio",
+                  "explanation": "Limita permisos, pero no combina capas físicas y lógicas."
+                },
+                {
+                  "id": "b",
+                  "text": "Seguridad por oscuridad",
+                  "explanation": "Confía en ocultar cosas; no es una buena práctica."
+                },
+                {
+                  "id": "c",
+                  "text": "Defensa en profundidad",
+                  "explanation": "Correcto. Varias capas de protección: si una falla, actúa la siguiente."
+                },
+                {
+                  "id": "d",
+                  "text": "Deny-by-default",
+                  "explanation": "Es la política base de un firewall."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Banco de una compañera (repaso extra)"
             }
           ]
         },
@@ -5112,6 +5644,398 @@ window.LINKIA_QUIZ_DATA_2 = {
               ],
               "correctOptionId": "c",
               "source": "Autoevaluación SSRS UT4"
+            },
+            {
+              "id": "ssrs-ut4-q16",
+              "question": "¿Cuál es la función principal de un servidor web en el modelo cliente-servidor?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Asignar direcciones IP a los clientes",
+                  "explanation": "Eso lo hace un servidor DHCP."
+                },
+                {
+                  "id": "b",
+                  "text": "Traducir nombres de dominio a IP",
+                  "explanation": "Eso lo hace un servidor DNS."
+                },
+                {
+                  "id": "c",
+                  "text": "Filtrar el tráfico entre redes",
+                  "explanation": "Eso lo hace un firewall."
+                },
+                {
+                  "id": "d",
+                  "text": "Recibir peticiones HTTP/HTTPS y devolver recursos o respuestas",
+                  "explanation": "Correcto. El navegador pide y el servidor web responde con páginas o datos."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut4-q17",
+              "question": "¿Qué protocolo cifra y autentica las comunicaciones web en tránsito?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "HTTPS",
+                  "explanation": "Correcto. Es HTTP sobre TLS: cifra los datos y autentica al servidor con su certificado."
+                },
+                {
+                  "id": "b",
+                  "text": "HTTP",
+                  "explanation": "Envía todo en texto claro."
+                },
+                {
+                  "id": "c",
+                  "text": "FTP",
+                  "explanation": "Es para transferir archivos y no cifra."
+                },
+                {
+                  "id": "d",
+                  "text": "Telnet",
+                  "explanation": "Es acceso remoto sin cifrar."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut4-q18",
+              "question": "¿Qué ventaja ofrece HTTP/2 y HTTP/3 frente a HTTP/1.1?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Eliminan la necesidad de usar TLS",
+                  "explanation": "En la práctica los navegadores los usan siempre con TLS."
+                },
+                {
+                  "id": "b",
+                  "text": "Multiplexación y menor latencia en múltiples recursos",
+                  "explanation": "Correcto. Envían varios recursos a la vez por una sola conexión."
+                },
+                {
+                  "id": "c",
+                  "text": "Solo permiten una petición por conexión",
+                  "explanation": "Eso es una limitación de HTTP/1.1."
+                },
+                {
+                  "id": "d",
+                  "text": "Sustituyen al DNS",
+                  "explanation": "No tienen nada que ver con la resolución de nombres."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut4-q19",
+              "question": "¿Qué vulnerabilidad permite ejecutar consultas maliciosas en la base de datos desde entradas web?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "XSS",
+                  "explanation": "Inyecta JavaScript en el navegador de otros usuarios, no en la base de datos."
+                },
+                {
+                  "id": "b",
+                  "text": "CSRF",
+                  "explanation": "Fuerza al usuario a hacer acciones sin querer."
+                },
+                {
+                  "id": "c",
+                  "text": "SQL Injection",
+                  "explanation": "Correcto. El atacante mete código SQL en un formulario o en la URL."
+                },
+                {
+                  "id": "d",
+                  "text": "Clickjacking",
+                  "explanation": "Engaña al usuario para que pulse en elementos ocultos."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut4-q20",
+              "question": "¿Qué medida previene eficazmente la inyección SQL en el desarrollo?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Ocultar los mensajes de error",
+                  "explanation": "Ayuda, pero no evita la inyección."
+                },
+                {
+                  "id": "b",
+                  "text": "Usar HTTPS",
+                  "explanation": "Cifra el tráfico, pero no impide que se inyecte SQL."
+                },
+                {
+                  "id": "c",
+                  "text": "Cambiar el puerto de la base de datos",
+                  "explanation": "No afecta a cómo se construyen las consultas."
+                },
+                {
+                  "id": "d",
+                  "text": "Consultas parametrizadas (prepared statements)",
+                  "explanation": "Correcto. Separan el código SQL de los datos del usuario."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut4-q21",
+              "question": "¿Qué proyecto publica el ranking estándar de vulnerabilidades web más críticas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "OWASP Top 10",
+                  "explanation": "Correcto. Es la lista de referencia de los riesgos web más importantes."
+                },
+                {
+                  "id": "b",
+                  "text": "CVE",
+                  "explanation": "Es un catálogo con un identificador para cada vulnerabilidad, no un ranking web."
+                },
+                {
+                  "id": "c",
+                  "text": "MITRE ATT&CK",
+                  "explanation": "Clasifica tácticas y técnicas de atacantes."
+                },
+                {
+                  "id": "d",
+                  "text": "ISO 27001",
+                  "explanation": "Es una norma de gestión de la seguridad."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut4-q22",
+              "question": "¿Qué atributo de cookie asegura su envío únicamente sobre conexiones HTTPS?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "HttpOnly",
+                  "explanation": "Impide que JavaScript lea la cookie."
+                },
+                {
+                  "id": "b",
+                  "text": "Secure",
+                  "explanation": "Correcto. Con Secure la cookie nunca viaja por HTTP sin cifrar."
+                },
+                {
+                  "id": "c",
+                  "text": "SameSite",
+                  "explanation": "Controla el envío en peticiones entre sitios (ayuda contra CSRF)."
+                },
+                {
+                  "id": "d",
+                  "text": "Expires",
+                  "explanation": "Indica cuándo caduca la cookie."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut4-q23",
+              "question": "¿Qué atributo de cookie ayuda a mitigar ataques CSRF?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Secure",
+                  "explanation": "Obliga a usar HTTPS, pero no frena el CSRF."
+                },
+                {
+                  "id": "b",
+                  "text": "HttpOnly",
+                  "explanation": "Protege frente al robo de cookies por XSS, no frente a CSRF."
+                },
+                {
+                  "id": "c",
+                  "text": "SameSite",
+                  "explanation": "Correcto. Evita que la cookie se envíe en peticiones lanzadas desde otros sitios."
+                },
+                {
+                  "id": "d",
+                  "text": "Path",
+                  "explanation": "Limita la ruta en la que se envía la cookie."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut4-q24",
+              "question": "¿Qué buena práctica de bastionado web oculta versión del servidor en cabeceras?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Activar el listado de directorios",
+                  "explanation": "Expone archivos; es una mala práctica."
+                },
+                {
+                  "id": "b",
+                  "text": "Mostrar los errores detallados al usuario",
+                  "explanation": "Revela información interna."
+                },
+                {
+                  "id": "c",
+                  "text": "Usar el puerto 8080",
+                  "explanation": "Cambiar el puerto no oculta la versión."
+                },
+                {
+                  "id": "d",
+                  "text": "Desactivar ServerTokens / server_tokens off",
+                  "explanation": "Correcto. Así el atacante no sabe qué versión exacta buscar para explotar."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut4-q25",
+              "question": "¿Qué función aporta un WAF delante de una aplicación web?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Filtrar peticiones HTTP maliciosas como SQLI y XSS",
+                  "explanation": "Correcto. Analiza el tráfico web y bloquea ataques conocidos."
+                },
+                {
+                  "id": "b",
+                  "text": "Acelerar la carga con caché",
+                  "explanation": "Eso lo hace una CDN o un proxy caché."
+                },
+                {
+                  "id": "c",
+                  "text": "Asignar certificados TLS",
+                  "explanation": "Eso lo hace una autoridad de certificación."
+                },
+                {
+                  "id": "d",
+                  "text": "Hacer copias de seguridad de la web",
+                  "explanation": "No es su función."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut4-q26",
+              "question": "¿Qué archivo de registro muestra peticiones HTTP recibidas por Nginx o Apache?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "error.log",
+                  "explanation": "Guarda los errores del servidor, no cada petición."
+                },
+                {
+                  "id": "b",
+                  "text": "access.log",
+                  "explanation": "Correcto. Guarda cada petición: IP, fecha, URL y código de respuesta."
+                },
+                {
+                  "id": "c",
+                  "text": "auth.log",
+                  "explanation": "Registra inicios de sesión del sistema."
+                },
+                {
+                  "id": "d",
+                  "text": "syslog",
+                  "explanation": "Es el registro general del sistema."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut4-q27",
+              "question": "¿Qué herramienta permite probar cabeceras y respuestas HTTP desde terminal?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ping",
+                  "explanation": "Comprueba si un equipo responde, sin HTTP."
+                },
+                {
+                  "id": "b",
+                  "text": "nslookup",
+                  "explanation": "Consulta el DNS."
+                },
+                {
+                  "id": "c",
+                  "text": "curl",
+                  "explanation": "Correcto. Por ejemplo, curl -I muestra las cabeceras de la respuesta."
+                },
+                {
+                  "id": "d",
+                  "text": "traceroute",
+                  "explanation": "Muestra el camino de los paquetes."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut4-q28",
+              "question": "¿Qué vulnerabilidad ocurre cuando un usuario accede a recursos ajenos modificando un identificador en la URL?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "SSRF",
+                  "explanation": "Hace que el servidor haga peticiones a otros sistemas."
+                },
+                {
+                  "id": "b",
+                  "text": "XSS",
+                  "explanation": "Inyecta JavaScript en el navegador de otros."
+                },
+                {
+                  "id": "c",
+                  "text": "CSRF",
+                  "explanation": "Fuerza acciones del usuario sin que lo sepa."
+                },
+                {
+                  "id": "d",
+                  "text": "IDOR",
+                  "explanation": "Correcto. Insecure Direct Object Reference: el servidor no comprueba si el recurso es tuyo."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut4-q29",
+              "question": "¿Qué práctica reduce el impacto en caso de compromiso de un servidor web?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Ejecutar el servicio con usuario sin privilegios y en DMZ",
+                  "explanation": "Correcto. Si lo atacan, el intruso tiene pocos permisos y queda separado de la red interna."
+                },
+                {
+                  "id": "b",
+                  "text": "Ejecutarlo como root",
+                  "explanation": "Si lo comprometen, el atacante controla todo el sistema."
+                },
+                {
+                  "id": "c",
+                  "text": "Ponerlo en la red interna junto a los servidores críticos",
+                  "explanation": "Facilita que el atacante salte al resto."
+                },
+                {
+                  "id": "d",
+                  "text": "Desactivar los logs",
+                  "explanation": "Impide investigar lo ocurrido."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
             }
           ]
         },
@@ -11498,6 +12422,34 @@ window.LINKIA_QUIZ_DATA_2 = {
               ],
               "correctOptionId": "a",
               "source": "Autoevaluación SAD UT3"
+            },
+            {
+              "id": "sad-ut3-q21",
+              "question": "¿Qué diferencia hay entre Split Tunneling y Full Tunneling en una VPN?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Split cifra y Full no",
+                  "explanation": "Los dos cifran lo que pasa por el túnel."
+                },
+                {
+                  "id": "b",
+                  "text": "Full solo se usa en VPN site-to-site",
+                  "explanation": "También se usa en acceso remoto."
+                },
+                {
+                  "id": "c",
+                  "text": "Split envía solo tráfico corporativo por la VPN y Full envía todo el tráfico",
+                  "explanation": "Correcto. Full es más controlado; Split ahorra ancho de banda."
+                },
+                {
+                  "id": "d",
+                  "text": "Son dos nombres para lo mismo",
+                  "explanation": "Se diferencian en qué tráfico pasa por la VPN."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Banco de una compañera (repaso extra)"
             }
           ]
         },
@@ -12064,6 +13016,34 @@ window.LINKIA_QUIZ_DATA_2 = {
               ],
               "correctOptionId": "b",
               "source": "Autoevaluación SAD UT4"
+            },
+            {
+              "id": "sad-ut4-q21",
+              "question": "¿Qué herramienta permite centralizar y correlacionar logs de firewalls, proxies y VPN?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "IDS",
+                  "explanation": "Detecta intrusiones en el tráfico, pero no centraliza los logs de todo."
+                },
+                {
+                  "id": "b",
+                  "text": "VPN",
+                  "explanation": "Crea túneles cifrados."
+                },
+                {
+                  "id": "c",
+                  "text": "NAT",
+                  "explanation": "Traduce direcciones IP."
+                },
+                {
+                  "id": "d",
+                  "text": "SIEM",
+                  "explanation": "Correcto. Recoge los registros de todos los equipos y genera alertas al relacionarlos."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Banco de una compañera (repaso extra)"
             }
           ]
         },
@@ -12630,6 +13610,34 @@ window.LINKIA_QUIZ_DATA_2 = {
               ],
               "correctOptionId": "d",
               "source": "Autoevaluación SAD UT5"
+            },
+            {
+              "id": "sad-ut5-q21",
+              "question": "¿Qué función cumple un proxy directo?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Intermediar peticiones salientes de clientes hacia Internet",
+                  "explanation": "Correcto. Los clientes salen a Internet a través de él (filtrado, caché, control)."
+                },
+                {
+                  "id": "b",
+                  "text": "Publicar servidores internos hacia Internet",
+                  "explanation": "Eso es un proxy inverso."
+                },
+                {
+                  "id": "c",
+                  "text": "Asignar IP a los clientes",
+                  "explanation": "Eso lo hace DHCP."
+                },
+                {
+                  "id": "d",
+                  "text": "Cifrar los discos de los clientes",
+                  "explanation": "No es su función."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
             }
           ]
         },
@@ -13196,6 +14204,482 @@ window.LINKIA_QUIZ_DATA_2 = {
               ],
               "correctOptionId": "a",
               "source": "Autoevaluación SAD UT6"
+            },
+            {
+              "id": "sad-ut6-q21",
+              "question": "¿Cuál es el objetivo principal de la alta disponibilidad (HA)?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Cifrar todos los datos",
+                  "explanation": "Eso protege la confidencialidad."
+                },
+                {
+                  "id": "b",
+                  "text": "Minimizar interrupciones y mantener continuidad operativa",
+                  "explanation": "Correcto. Que el servicio siga funcionando aunque falle algún componente."
+                },
+                {
+                  "id": "c",
+                  "text": "Reducir el coste del hardware",
+                  "explanation": "La HA suele costar más, porque duplica elementos."
+                },
+                {
+                  "id": "d",
+                  "text": "Aumentar la velocidad de Internet",
+                  "explanation": "No es su objetivo."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut6-q22",
+              "question": "¿Qué significa SPOF en infraestructuras críticas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Secure Protocol Of Firewall",
+                  "explanation": "No existe; es una invención."
+                },
+                {
+                  "id": "b",
+                  "text": "Single Packet Over Fiber",
+                  "explanation": "No existe."
+                },
+                {
+                  "id": "c",
+                  "text": "Single Point of Failure",
+                  "explanation": "Correcto. Un componente que, si falla, tira todo el servicio."
+                },
+                {
+                  "id": "d",
+                  "text": "System Power Off Failure",
+                  "explanation": "No existe."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut6-q23",
+              "question": "¿Qué diferencia existe entre failover y failback?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Son lo mismo",
+                  "explanation": "Son movimientos opuestos."
+                },
+                {
+                  "id": "b",
+                  "text": "Failover es una copia de seguridad y failback la restauración",
+                  "explanation": "Hablan de nodos o servicios, no de backups."
+                },
+                {
+                  "id": "c",
+                  "text": "Failback conmuta al respaldo y failover vuelve al principal",
+                  "explanation": "Está al revés."
+                },
+                {
+                  "id": "d",
+                  "text": "Failover conmuta al respaldo y failback retorna al nodo principal",
+                  "explanation": "Correcto. Primero se pasa al respaldo y, una vez reparado, se vuelve al principal."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut6-q24",
+              "question": "¿Qué nivel de disponibilidad equivale a \"cuatro nueves\" (99,99%)?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Menos de 53 minutos de caída al año",
+                  "explanation": "Correcto. 0,01 % de un año son unos 52,6 minutos."
+                },
+                {
+                  "id": "b",
+                  "text": "Menos de 9 horas al año",
+                  "explanation": "Eso corresponde a tres nueves (99,9 %), unas 8,8 horas."
+                },
+                {
+                  "id": "c",
+                  "text": "Menos de 5 minutos al año",
+                  "explanation": "Eso corresponde a cinco nueves (99,999 %)."
+                },
+                {
+                  "id": "d",
+                  "text": "Menos de 3 días al año",
+                  "explanation": "Eso corresponde a un 99 %, unos 3,65 días."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut6-q25",
+              "question": "¿Qué tecnología permite distribuir carga entre varios servidores?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Switch no gestionable",
+                  "explanation": "Conecta equipos, pero no reparte carga entre servidores."
+                },
+                {
+                  "id": "b",
+                  "text": "Balanceador de carga",
+                  "explanation": "Correcto. Reparte las peticiones entre varios servidores y deja de usar los que fallan."
+                },
+                {
+                  "id": "c",
+                  "text": "Proxy directo",
+                  "explanation": "Intermedia las salidas de los clientes a Internet."
+                },
+                {
+                  "id": "d",
+                  "text": "SAI",
+                  "explanation": "Da energía durante un corte."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut6-q26",
+              "question": "¿Qué nivel RAID ofrece tolerancia a fallo de un disco mediante paridad distribuida?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "RAID 0",
+                  "explanation": "Reparte los datos sin redundancia: si falla un disco, se pierde todo."
+                },
+                {
+                  "id": "b",
+                  "text": "RAID 1",
+                  "explanation": "Hace espejo; no usa paridad."
+                },
+                {
+                  "id": "c",
+                  "text": "RAID 5",
+                  "explanation": "Correcto. Reparte la paridad entre todos los discos y aguanta la caída de uno."
+                },
+                {
+                  "id": "d",
+                  "text": "RAID 6",
+                  "explanation": "Usa doble paridad y aguanta la caída de dos discos."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut6-q27",
+              "question": "¿Qué problema ocurre en un clúster cuando dos nodos creen ser el principal?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Shadowing",
+                  "explanation": "Es una regla de firewall oculta por otra."
+                },
+                {
+                  "id": "b",
+                  "text": "Deadlock",
+                  "explanation": "Es un bloqueo entre procesos que se esperan mutuamente."
+                },
+                {
+                  "id": "c",
+                  "text": "Flapping",
+                  "explanation": "Es un servicio que cambia de estado una y otra vez."
+                },
+                {
+                  "id": "d",
+                  "text": "Split-brain",
+                  "explanation": "Correcto. Los dos escriben a la vez y pueden corromper los datos."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut6-q28",
+              "question": "¿Qué mecanismo evita corrupción de datos aislando un nodo defectuoso en un clúster?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "STONITH / Fencing",
+                  "explanation": "Correcto. 'Shoot The Other Node In The Head': apaga o aísla el nodo dudoso."
+                },
+                {
+                  "id": "b",
+                  "text": "Heartbeat",
+                  "explanation": "Detecta la caída de un nodo, pero no lo aísla."
+                },
+                {
+                  "id": "c",
+                  "text": "Round Robin",
+                  "explanation": "Es un algoritmo de reparto de carga."
+                },
+                {
+                  "id": "d",
+                  "text": "Snapshot",
+                  "explanation": "Es una instantánea del sistema."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut6-q29",
+              "question": "¿Qué protocolo permite compartir una IP virtual (VIP) entre routers o balanceadores?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "DHCP",
+                  "explanation": "Asigna IP a los clientes."
+                },
+                {
+                  "id": "b",
+                  "text": "VRRP",
+                  "explanation": "Correcto. Si el equipo principal cae, otro asume la IP virtual."
+                },
+                {
+                  "id": "c",
+                  "text": "ARP",
+                  "explanation": "Traduce direcciones IP a MAC."
+                },
+                {
+                  "id": "d",
+                  "text": "STP",
+                  "explanation": "Evita bucles en la red conmutada."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut6-q30",
+              "question": "¿Qué herramienta Linux se utiliza habitualmente para gestionar IP virtual en HA?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "iptables",
+                  "explanation": "Filtra tráfico; no gestiona la IP virtual."
+                },
+                {
+                  "id": "b",
+                  "text": "Squid",
+                  "explanation": "Es un proxy caché."
+                },
+                {
+                  "id": "c",
+                  "text": "Keepalived",
+                  "explanation": "Correcto. Implementa VRRP y mueve la IP virtual al nodo que sigue vivo."
+                },
+                {
+                  "id": "d",
+                  "text": "rsync",
+                  "explanation": "Sincroniza archivos."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut6-q31",
+              "question": "¿Qué ventaja tiene una arquitectura activo-activo frente a activo-pasivo?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Es más barata porque usa un solo nodo",
+                  "explanation": "Usa varios nodos, todos trabajando."
+                },
+                {
+                  "id": "b",
+                  "text": "No necesita sincronizar datos",
+                  "explanation": "Al contrario: necesita sincronizar entre nodos activos."
+                },
+                {
+                  "id": "c",
+                  "text": "Elimina la necesidad de copias de seguridad",
+                  "explanation": "La HA no sustituye a los backups."
+                },
+                {
+                  "id": "d",
+                  "text": "Aprovecha todos los nodos simultáneamente para atender carga",
+                  "explanation": "Correcto. Todos trabajan a la vez; en activo-pasivo uno espera sin trabajar."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut6-q32",
+              "question": "¿Qué herramienta open source permite crear clústeres HA en Linux?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Pacemaker + Corosync",
+                  "explanation": "Correcto. Corosync comunica los nodos y Pacemaker gestiona los recursos."
+                },
+                {
+                  "id": "b",
+                  "text": "Apache",
+                  "explanation": "Es un servidor web."
+                },
+                {
+                  "id": "c",
+                  "text": "Wireshark",
+                  "explanation": "Analiza tráfico de red."
+                },
+                {
+                  "id": "d",
+                  "text": "Nmap",
+                  "explanation": "Escanea puertos."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut6-q33",
+              "question": "¿Qué técnica permite migrar máquinas virtuales en ejecución sin cortar servicio?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Snapshot",
+                  "explanation": "Guarda el estado de la VM, pero no la mueve de host."
+                },
+                {
+                  "id": "b",
+                  "text": "Live Migration",
+                  "explanation": "Correcto. Mueve la VM encendida de un host a otro (vMotion en VMware)."
+                },
+                {
+                  "id": "c",
+                  "text": "Clonación en frío",
+                  "explanation": "Requiere apagar la máquina."
+                },
+                {
+                  "id": "d",
+                  "text": "P2V",
+                  "explanation": "Convierte un equipo físico en virtual."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut6-q34",
+              "question": "¿Qué componente permite almacenar datos compartidos entre nodos de un clúster?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Disco local de cada nodo",
+                  "explanation": "Si cae ese nodo, los demás no pueden ver sus datos."
+                },
+                {
+                  "id": "b",
+                  "text": "Memoria RAM",
+                  "explanation": "Es volátil y propia de cada equipo."
+                },
+                {
+                  "id": "c",
+                  "text": "SAN / NAS",
+                  "explanation": "Correcto. Es almacenamiento en red al que acceden todos los nodos."
+                },
+                {
+                  "id": "d",
+                  "text": "Memoria USB",
+                  "explanation": "No es una solución de almacenamiento compartido."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut6-q35",
+              "question": "¿Qué tipo de comprobación verifica que una aplicación responde correctamente?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Ping",
+                  "explanation": "Solo comprueba que el equipo responde, no la aplicación."
+                },
+                {
+                  "id": "b",
+                  "text": "Backup",
+                  "explanation": "Es una copia de seguridad."
+                },
+                {
+                  "id": "c",
+                  "text": "Traceroute",
+                  "explanation": "Muestra la ruta de los paquetes."
+                },
+                {
+                  "id": "d",
+                  "text": "Health check",
+                  "explanation": "Correcto. Comprueba periódicamente el servicio y saca de la rotación los que fallan."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut6-q36",
+              "question": "¿Qué estrategia replica infraestructura en otra región geográfica para desastres mayores?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Disaster Recovery multi-sitio",
+                  "explanation": "Correcto. Si cae un sitio entero, el otro asume el servicio."
+                },
+                {
+                  "id": "b",
+                  "text": "RAID 1",
+                  "explanation": "Protege frente al fallo de un disco, no de un edificio entero."
+                },
+                {
+                  "id": "c",
+                  "text": "Snapshot local",
+                  "explanation": "Se queda en el mismo sitio y caería con él."
+                },
+                {
+                  "id": "d",
+                  "text": "Balanceo Round Robin",
+                  "explanation": "Reparte carga, pero no protege de un desastre regional."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut6-q37",
+              "question": "¿Qué prueba es imprescindible para validar un sistema de alta disponibilidad?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Revisar la documentación una vez",
+                  "explanation": "No demuestra que el sistema funcione."
+                },
+                {
+                  "id": "b",
+                  "text": "Simulacros periódicos de fallo",
+                  "explanation": "Correcto. Solo provocando fallos se comprueba que el failover funciona."
+                },
+                {
+                  "id": "c",
+                  "text": "Medir la velocidad de Internet",
+                  "explanation": "No valida la alta disponibilidad."
+                },
+                {
+                  "id": "d",
+                  "text": "Actualizar el antivirus",
+                  "explanation": "Es una medida de seguridad, no una prueba de HA."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Banco de una compañera (repaso extra)"
             }
           ]
         },
