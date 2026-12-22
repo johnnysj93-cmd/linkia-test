@@ -1042,7 +1042,12 @@ window.LINKIA_FLASHCARDS = {
         { "q": "Comando de Linux que lista discos y particiones:", "a": "lsblk" },
         { "q": "Comando de Linux que muestra la CPU y sus flags:", "a": "lscpu" },
         { "q": "¿Qué mide fio y qué mide iperf3?", "a": "fio, el disco (I/O); iperf3, la red entre dos equipos" },
-        { "q": "¿Qué es un runbook?", "a": "Un documento con los pasos para resolver incidencias" }
+        { "q": "¿Qué es un runbook?", "a": "Un documento con los pasos para resolver incidencias" },
+        { "q": "Humedad relativa recomendada para reducir la ESD:", "a": "Entre el 30 % y el 60 %" },
+        { "q": "Patrón de apriete al fijar un disipador:", "a": "Cruzado (en diagonal y poco a poco)" },
+        { "q": "Protocolo que aprovecha al máximo un SSD NVMe:", "a": "El propio NVMe (sobre PCIe), no AHCI" },
+        { "q": "Opción de la BIOS necesaria para usar BitLocker:", "a": "TPM 2.0 activado" },
+        { "q": "Herramienta de Linux para actualizar el firmware de forma segura:", "a": "fwupd (comando fwupdmgr)" }
       ]
     },
     {
@@ -1061,7 +1066,12 @@ window.LINKIA_FLASHCARDS = {
         { "q": "¿Qué hace una utilidad de recuperación de datos?", "a": "Restaura archivos eliminados o dañados" },
         { "q": "Software de aplicación frente a software de sistema:", "a": "El de aplicación sirve al usuario; el de sistema gestiona el hardware" },
         { "q": "Riesgos de usar software sin licencia:", "a": "Problemas legales y de seguridad" },
-        { "q": "¿Para qué sirven las herramientas de optimización?", "a": "Para mejorar el rendimiento y la estabilidad del equipo" }
+        { "q": "¿Para qué sirven las herramientas de optimización?", "a": "Para mejorar el rendimiento y la estabilidad del equipo" },
+        { "q": "Herramienta de seguridad básica en cualquier equipo:", "a": "El antivirus" },
+        { "q": "Riesgo de una actualización mal gestionada:", "a": "Incompatibilidades y fallos en el sistema" },
+        { "q": "Qué se revisa antes de instalar software en una empresa:", "a": "La compatibilidad y las licencias" },
+        { "q": "¿Qué es el firmware?", "a": "El software grabado en el hardware que lo controla a bajo nivel (ej. BIOS/UEFI)" },
+        { "q": "¿Para qué sirve la documentación técnica de un software?", "a": "Para facilitar la instalación, el uso y la resolución de problemas" }
       ]
     },
     {
@@ -1081,7 +1091,12 @@ window.LINKIA_FLASHCARDS = {
         { "q": "¿Cómo se comprueba que una imagen no está corrupta?", "a": "Comparando su hash (SHA256)" },
         { "q": "Instantáneas en Linux para clonar de forma consistente:", "a": "Snapshots de LVM o btrfs" },
         { "q": "¿Qué se limpia antes de capturar una imagen?", "a": "Los temporales y las credenciales" },
-        { "q": "¿Cómo se valida una imagen antes del despliegue masivo?", "a": "Probándola en una máquina virtual o en hardware representativo" }
+        { "q": "¿Cómo se valida una imagen antes del despliegue masivo?", "a": "Probándola en una máquina virtual o en hardware representativo" },
+        { "q": "Comando de Windows que captura una imagen WIM:", "a": "DISM /Capture-Image" },
+        { "q": "Herramienta de Linux que clona solo los bloques usados:", "a": "Partclone (dd copia todo el disco)" },
+        { "q": "Herramienta de Linux para volúmenes lógicos:", "a": "LVM" },
+        { "q": "Formato de imagen de Microsoft con varias imágenes y compresión:", "a": "WIM (Windows Imaging Format)" },
+        { "q": "Comando de Windows para copias de seguridad del sistema:", "a": "wbadmin" }
       ]
     },
     {
@@ -1100,7 +1115,12 @@ window.LINKIA_FLASHCARDS = {
         { "q": "¿Qué es hot aisle / cold aisle?", "a": "Organizar los racks en pasillos calientes y fríos" },
         { "q": "¿Qué es una CMDB?", "a": "La base de datos de activos, configuraciones y sus relaciones" },
         { "q": "Herramientas de Microsoft para inventario y despliegue:", "a": "SCCM / Intune" },
-        { "q": "¿Qué se hace antes de poner en servicio un CPD?", "a": "Un inventario físico y lógico completo" }
+        { "q": "¿Qué se hace antes de poner en servicio un CPD?", "a": "Un inventario físico y lógico completo" },
+        { "q": "Gestión remota de servidores Dell / HPE:", "a": "iDRAC (Dell) / iLO (HPE)" },
+        { "q": "Organismo de las recomendaciones de temperatura y humedad del CPD:", "a": "ASHRAE (clases A1-A4)" },
+        { "q": "¿Qué es un asset tag?", "a": "Una etiqueta física con un identificador único para inventariar el equipo" },
+        { "q": "Protocolo para hablar con el BMC (ipmitool):", "a": "IPMI" },
+        { "q": "Norma de seguridad de la información aplicable a un CPD:", "a": "ISO/IEC 27001" }
       ]
     },
     {
@@ -1120,7 +1140,12 @@ window.LINKIA_FLASHCARDS = {
         { "q": "Clear, Purge y Destroy:", "a": "Borrado lógico, borrado profundo y destrucción física" },
         { "q": "Método de borrado preferido en SSD/NVMe:", "a": "Purge" },
         { "q": "Primera S de las 5S (Clasificar):", "a": "Separar lo necesario de lo innecesario" },
-        { "q": "¿Qué debe aportar un gestor RAEE?", "a": "Un certificado de destrucción o reciclado" }
+        { "q": "¿Qué debe aportar un gestor RAEE?", "a": "Un certificado de destrucción o reciclado" },
+        { "q": "Riesgo de manipular placas (PCB) sin protección:", "a": "Las descargas electrostáticas (ESD)" },
+        { "q": "EPI para manipular baterías Li-ion dañadas:", "a": "Guantes químicos y pantalla facial" },
+        { "q": "Documento que cruza probabilidad y severidad de los riesgos:", "a": "La matriz de riesgos" },
+        { "q": "Norma de protección contra la ESD:", "a": "IEC 61340" },
+        { "q": "Técnica de mejora continua de orden y limpieza:", "a": "Las 5S (clasificar, ordenar, limpiar, estandarizar y mantener)" }
       ]
     }
   ],

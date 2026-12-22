@@ -7027,6 +7027,34 @@ window.LINKIA_QUIZ_DATA_2 = {
               "source": "Autoevaluación FDH UT2"
             },
             {
+              "id": "fdh-ut2-q3",
+              "question": "¿Qué rango de humedad relativa (RH) se recomienda para reducir ESD?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "10-20%",
+                  "explanation": "Un aire tan seco favorece que se acumule electricidad estática."
+                },
+                {
+                  "id": "b",
+                  "text": "30-60%",
+                  "explanation": "Correcto. Con una humedad media la carga estática se disipa mejor y no hay condensación."
+                },
+                {
+                  "id": "c",
+                  "text": "70-90%",
+                  "explanation": "Demasiada humedad provoca condensación y corrosión en los componentes."
+                },
+                {
+                  "id": "d",
+                  "text": "0%",
+                  "explanation": "Sin humedad el riesgo de descargas electrostáticas es máximo."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT2"
+            },
+            {
               "id": "fdh-ut2-q4",
               "question": "¿Qué consumible es esencial para limpiar CPU y disipador antes de aplicar pasta térmica?",
               "options": [
@@ -7195,6 +7223,34 @@ window.LINKIA_QUIZ_DATA_2 = {
               "source": "Autoevaluación FDH UT2"
             },
             {
+              "id": "fdh-ut2-q10",
+              "question": "¿Qué patrón de apriete se recomienda al fijar un disipador?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Circular, tornillo a tornillo hasta el tope",
+                  "explanation": "Apretar uno a uno hasta el final inclina el disipador y reparte mal la presión."
+                },
+                {
+                  "id": "b",
+                  "text": "Solo los dos tornillos superiores",
+                  "explanation": "Hay que apretar todos; si no, el disipador no asienta bien."
+                },
+                {
+                  "id": "c",
+                  "text": "Cruzado",
+                  "explanation": "Correcto. Se aprieta en diagonal y poco a poco para repartir la presión sobre la CPU."
+                },
+                {
+                  "id": "d",
+                  "text": "Lo más fuerte posible desde el primer tornillo",
+                  "explanation": "Un apriete excesivo y desigual puede dañar la CPU o la placa."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT2"
+            },
+            {
               "id": "fdh-ut2-q11",
               "question": "¿Qué ranuras se usan habitualmente para dual-channel de RAM?",
               "options": [
@@ -7304,6 +7360,90 @@ window.LINKIA_QUIZ_DATA_2 = {
                 }
               ],
               "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT2"
+            },
+            {
+              "id": "fdh-ut2-q15",
+              "question": "¿Qué protocolo de almacenamiento optimiza discos NVMe?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "AHCI",
+                  "explanation": "Es el protocolo pensado para discos SATA; limita a un SSD NVMe."
+                },
+                {
+                  "id": "b",
+                  "text": "IDE",
+                  "explanation": "Es un modo antiguo para discos PATA, muy lento."
+                },
+                {
+                  "id": "c",
+                  "text": "SCSI",
+                  "explanation": "Es un protocolo clásico de servidores, no el nativo de NVMe."
+                },
+                {
+                  "id": "d",
+                  "text": "NVMe",
+                  "explanation": "Correcto. NVMe es el propio protocolo, diseñado para SSD por PCIe con muchas colas en paralelo."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT2"
+            },
+            {
+              "id": "fdh-ut2-q16",
+              "question": "¿Qué parámetro debe habilitarse en BIOS para usar BitLocker?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "TPM 2.0",
+                  "explanation": "Correcto. BitLocker guarda sus claves de cifrado en el chip TPM."
+                },
+                {
+                  "id": "b",
+                  "text": "Virtualización (VT-x)",
+                  "explanation": "Sirve para máquinas virtuales, no para BitLocker."
+                },
+                {
+                  "id": "c",
+                  "text": "Modo CSM (legacy)",
+                  "explanation": "Es el modo de arranque antiguo; BitLocker funciona mejor con UEFI."
+                },
+                {
+                  "id": "d",
+                  "text": "XMP",
+                  "explanation": "Es un perfil para subir la velocidad de la RAM."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT2"
+            },
+            {
+              "id": "fdh-ut2-q17",
+              "question": "¿Qué herramienta en Linux permite actualizar firmware de forma segura?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "apt-get firmware",
+                  "explanation": "No existe ese comando; apt actualiza paquetes, no el firmware."
+                },
+                {
+                  "id": "b",
+                  "text": "fwupd",
+                  "explanation": "Correcto. fwupd (comando fwupdmgr) descarga e instala firmware firmado desde LVFS."
+                },
+                {
+                  "id": "c",
+                  "text": "dmidecode",
+                  "explanation": "Solo muestra información del hardware y la BIOS, no actualiza nada."
+                },
+                {
+                  "id": "d",
+                  "text": "lspci",
+                  "explanation": "Lista los dispositivos PCI, no actualiza firmware."
+                }
+              ],
+              "correctOptionId": "b",
               "source": "Autoevaluación FDH UT2"
             },
             {
@@ -7537,6 +7677,34 @@ window.LINKIA_QUIZ_DATA_2 = {
               "source": "Autoevaluación FDH UT3"
             },
             {
+              "id": "fdh-ut3-q6",
+              "question": "¿Qué herramienta de seguridad es básica en un sistema informático?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Compresor de archivos",
+                  "explanation": "Sirve para reducir el tamaño de los archivos, no protege."
+                },
+                {
+                  "id": "b",
+                  "text": "Navegador web",
+                  "explanation": "Es software de aplicación, no una herramienta de seguridad."
+                },
+                {
+                  "id": "c",
+                  "text": "Antivirus",
+                  "explanation": "Correcto. Detecta y elimina malware; es la protección básica de cualquier equipo."
+                },
+                {
+                  "id": "d",
+                  "text": "Reproductor multimedia",
+                  "explanation": "Sirve para ver vídeo o escuchar audio."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT3"
+            },
+            {
               "id": "fdh-ut3-q7",
               "question": "¿Qué licencia implica pagar para usar el software, sin acceso al código fuente?",
               "options": [
@@ -7677,6 +7845,90 @@ window.LINKIA_QUIZ_DATA_2 = {
               "source": "Autoevaluación FDH UT3"
             },
             {
+              "id": "fdh-ut3-q12",
+              "question": "¿Qué efecto puede tener una actualización mal gestionada?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Mejora siempre el rendimiento",
+                  "explanation": "Una actualización mal hecha no garantiza mejoras; puede empeorar el sistema."
+                },
+                {
+                  "id": "b",
+                  "text": "Libera espacio en disco",
+                  "explanation": "No es el efecto típico; además puede dejar restos."
+                },
+                {
+                  "id": "c",
+                  "text": "Ninguno, las actualizaciones nunca fallan",
+                  "explanation": "Sí pueden fallar; por eso se prueban antes y se hace copia de seguridad."
+                },
+                {
+                  "id": "d",
+                  "text": "Incompatibilidades y fallos en el sistema",
+                  "explanation": "Correcto. Puede romper drivers o programas, por eso hay que probarlas antes."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT3"
+            },
+            {
+              "id": "fdh-ut3-q13",
+              "question": "¿Qué se debe hacer antes de instalar software en un entorno corporativo?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Revisar compatibilidad y licencias",
+                  "explanation": "Correcto. Hay que comprobar que funciona con los equipos y que se tiene licencia legal."
+                },
+                {
+                  "id": "b",
+                  "text": "Instalarlo directamente en todos los equipos",
+                  "explanation": "Sin comprobarlo antes puede dar problemas en toda la empresa."
+                },
+                {
+                  "id": "c",
+                  "text": "Desactivar el antivirus",
+                  "explanation": "Eso deja el equipo desprotegido; no es un paso previo correcto."
+                },
+                {
+                  "id": "d",
+                  "text": "Borrar el software anterior sin copia",
+                  "explanation": "Sin copia de seguridad se pueden perder datos."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT3"
+            },
+            {
+              "id": "fdh-ut3-q14",
+              "question": "¿Qué tipo de software controla el funcionamiento del hardware básico?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Software ofimático",
+                  "explanation": "Son programas de usuario como procesadores de texto y hojas de cálculo."
+                },
+                {
+                  "id": "b",
+                  "text": "Firmware",
+                  "explanation": "Correcto. Va grabado en el propio hardware (por ejemplo la BIOS/UEFI) y lo controla a bajo nivel."
+                },
+                {
+                  "id": "c",
+                  "text": "Software multimedia",
+                  "explanation": "Sirve para editar audio, vídeo o imagen."
+                },
+                {
+                  "id": "d",
+                  "text": "Aplicación portable",
+                  "explanation": "Es un programa que funciona sin instalarse, no controla el hardware."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT3"
+            },
+            {
               "id": "fdh-ut3-q15",
               "question": "¿Qué diferencia hay entre software de aplicación y de sistema?",
               "options": [
@@ -7786,6 +8038,34 @@ window.LINKIA_QUIZ_DATA_2 = {
                 }
               ],
               "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT3"
+            },
+            {
+              "id": "fdh-ut3-q19",
+              "question": "¿Qué función cumple la documentación técnica de un software?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Sustituir la licencia del programa",
+                  "explanation": "La documentación no da derecho de uso; eso es la licencia."
+                },
+                {
+                  "id": "b",
+                  "text": "Acelerar el programa",
+                  "explanation": "La documentación no influye en el rendimiento."
+                },
+                {
+                  "id": "c",
+                  "text": "Facilitar instalación, uso y resolución de problemas",
+                  "explanation": "Correcto. Explica cómo instalarlo, usarlo y solucionar fallos."
+                },
+                {
+                  "id": "d",
+                  "text": "Proteger el equipo frente a malware",
+                  "explanation": "Eso es tarea del antivirus."
+                }
+              ],
+              "correctOptionId": "c",
               "source": "Autoevaluación FDH UT3"
             },
             {
@@ -7932,6 +8212,62 @@ window.LINKIA_QUIZ_DATA_2 = {
                 }
               ],
               "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT4"
+            },
+            {
+              "id": "fdh-ut4-q5",
+              "question": "¿Qué comando de Windows permite capturar una imagen en formato WIM?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "sysprep /generalize",
+                  "explanation": "Sysprep prepara (generaliza) el sistema, pero no captura la imagen."
+                },
+                {
+                  "id": "b",
+                  "text": "bcdboot",
+                  "explanation": "Restaura los archivos de arranque, no crea imágenes."
+                },
+                {
+                  "id": "c",
+                  "text": "diskpart",
+                  "explanation": "Gestiona discos y particiones, no captura imágenes."
+                },
+                {
+                  "id": "d",
+                  "text": "DISM /Capture-Image",
+                  "explanation": "Correcto. DISM captura la partición en un archivo .wim."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Autoevaluación FDH UT4"
+            },
+            {
+              "id": "fdh-ut4-q6",
+              "question": "¿Qué utilidad de Linux permite clonar únicamente los bloques utilizados de una partición?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Partclone",
+                  "explanation": "Correcto. Solo copia los bloques usados, así la imagen ocupa menos y se hace antes."
+                },
+                {
+                  "id": "b",
+                  "text": "dd",
+                  "explanation": "dd copia bit a bit todo el disco, incluido el espacio vacío."
+                },
+                {
+                  "id": "c",
+                  "text": "fdisk",
+                  "explanation": "Sirve para crear y borrar particiones, no para clonar."
+                },
+                {
+                  "id": "d",
+                  "text": "rsync",
+                  "explanation": "Sincroniza archivos, no clona particiones a nivel de bloque."
+                }
+              ],
+              "correctOptionId": "a",
               "source": "Autoevaluación FDH UT4"
             },
             {
@@ -8103,6 +8439,34 @@ window.LINKIA_QUIZ_DATA_2 = {
               "source": "Autoevaluación FDH UT4"
             },
             {
+              "id": "fdh-ut4-q13",
+              "question": "¿Qué herramienta de Linux se usa para crear y gestionar volúmenes lógicos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "mdadm",
+                  "explanation": "Gestiona RAID por software, no volúmenes lógicos."
+                },
+                {
+                  "id": "b",
+                  "text": "LVM",
+                  "explanation": "Correcto. LVM agrupa discos y crea volúmenes lógicos que se pueden ampliar o reducir."
+                },
+                {
+                  "id": "c",
+                  "text": "GRUB",
+                  "explanation": "Es el gestor de arranque."
+                },
+                {
+                  "id": "d",
+                  "text": "mkfs",
+                  "explanation": "Da formato a una partición, no gestiona volúmenes."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT4"
+            },
+            {
               "id": "fdh-ut4-q14",
               "question": "¿Qué utilidad de Linux gestiona arreglos RAID por software?",
               "options": [
@@ -8128,6 +8492,34 @@ window.LINKIA_QUIZ_DATA_2 = {
                 }
               ],
               "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT4"
+            },
+            {
+              "id": "fdh-ut4-q15",
+              "question": "¿Qué formato de Microsoft soporta múltiples imágenes en un solo archivo y compresión?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ISO",
+                  "explanation": "Es una imagen de disco óptico, no guarda varias imágenes de sistema."
+                },
+                {
+                  "id": "b",
+                  "text": "VHD",
+                  "explanation": "Es un disco virtual; contiene un único disco."
+                },
+                {
+                  "id": "c",
+                  "text": "WIM",
+                  "explanation": "Correcto. Windows Imaging Format guarda varias imágenes en un archivo y las comprime."
+                },
+                {
+                  "id": "d",
+                  "text": "IMG",
+                  "explanation": "Es una copia en bruto de un disco, sin compresión."
+                }
+              ],
+              "correctOptionId": "c",
               "source": "Autoevaluación FDH UT4"
             },
             {
@@ -8181,6 +8573,34 @@ window.LINKIA_QUIZ_DATA_2 = {
                   "id": "d",
                   "text": "wbadmin",
                   "explanation": "Es la herramienta de copias de Windows."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT4"
+            },
+            {
+              "id": "fdh-ut4-q18",
+              "question": "¿Qué comando de Windows permite realizar copias de seguridad de volúmenes críticos ('wbadmin')?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "robocopy",
+                  "explanation": "Copia archivos y carpetas, pero no hace copias de los volúmenes críticos del sistema."
+                },
+                {
+                  "id": "b",
+                  "text": "chkdsk",
+                  "explanation": "Revisa y repara errores del disco."
+                },
+                {
+                  "id": "c",
+                  "text": "wbadmin",
+                  "explanation": "Correcto. wbadmin start backup -allCritical copia lo necesario para recuperar el sistema."
+                },
+                {
+                  "id": "d",
+                  "text": "format",
+                  "explanation": "Formatea un disco y borra su contenido."
                 }
               ],
               "correctOptionId": "c",
@@ -8305,6 +8725,34 @@ window.LINKIA_QUIZ_DATA_2 = {
               "source": "Autoevaluación FDH UT5"
             },
             {
+              "id": "fdh-ut5-q3",
+              "question": "¿Qué interfaz de gestión remota es común en hardware empresarial de Dell?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "iLO",
+                  "explanation": "Es la equivalente, pero de HPE."
+                },
+                {
+                  "id": "b",
+                  "text": "iDRAC",
+                  "explanation": "Correcto. Es la controladora de Dell para gestionar el servidor en remoto, incluso apagado."
+                },
+                {
+                  "id": "c",
+                  "text": "XClarity (IMM)",
+                  "explanation": "Es la de Lenovo."
+                },
+                {
+                  "id": "d",
+                  "text": "RDP",
+                  "explanation": "Es el escritorio remoto de Windows; necesita que el sistema operativo esté encendido."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT5"
+            },
+            {
               "id": "fdh-ut5-q4",
               "question": "¿Qué es un SLA en hardware y servicios empresariales?",
               "options": [
@@ -8358,6 +8806,34 @@ window.LINKIA_QUIZ_DATA_2 = {
                 }
               ],
               "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT5"
+            },
+            {
+              "id": "fdh-ut5-q6",
+              "question": "¿Qué organismo define recomendaciones de temperatura y humedad para CPD (ej. clase A1)?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ISO",
+                  "explanation": "Publica normas de gestión como la 27001, no las clases térmicas A1-A4."
+                },
+                {
+                  "id": "b",
+                  "text": "IEEE",
+                  "explanation": "Define estándares de redes y electrónica, como 802.3 o 802.11."
+                },
+                {
+                  "id": "c",
+                  "text": "Uptime Institute",
+                  "explanation": "Define los niveles Tier de disponibilidad, no la temperatura."
+                },
+                {
+                  "id": "d",
+                  "text": "ASHRAE",
+                  "explanation": "Correcto. ASHRAE fija los rangos de temperatura y humedad (clases A1-A4) para CPD."
+                }
+              ],
+              "correctOptionId": "d",
               "source": "Autoevaluación FDH UT5"
             },
             {
@@ -8501,6 +8977,62 @@ window.LINKIA_QUIZ_DATA_2 = {
               "source": "Autoevaluación FDH UT5"
             },
             {
+              "id": "fdh-ut5-q12",
+              "question": "¿Qué es un asset tag en inventariado profesional?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Etiqueta física con identificador único",
+                  "explanation": "Correcto. Se pega en el equipo y relaciona ese aparato con su ficha del inventario."
+                },
+                {
+                  "id": "b",
+                  "text": "Una licencia de software",
+                  "explanation": "No es una licencia; identifica un equipo físico."
+                },
+                {
+                  "id": "c",
+                  "text": "Una contraseña de la BIOS",
+                  "explanation": "Nada que ver con contraseñas."
+                },
+                {
+                  "id": "d",
+                  "text": "Un tipo de contrato de soporte",
+                  "explanation": "Los contratos de soporte son los SLA."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT5"
+            },
+            {
+              "id": "fdh-ut5-q13",
+              "question": "¿Qué protocolo se utiliza para consultar sensores en un BMC (ejemplo con ipmitool)?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "SNMP",
+                  "explanation": "También sirve para monitorizar, pero la herramienta ipmitool usa IPMI."
+                },
+                {
+                  "id": "b",
+                  "text": "SMTP",
+                  "explanation": "Es el protocolo de envío de correo."
+                },
+                {
+                  "id": "c",
+                  "text": "IPMI",
+                  "explanation": "Correcto. IPMI habla con el BMC para leer temperaturas, ventiladores o encender el servidor."
+                },
+                {
+                  "id": "d",
+                  "text": "DHCP",
+                  "explanation": "Asigna direcciones IP automáticamente."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT5"
+            },
+            {
               "id": "fdh-ut5-q14",
               "question": "¿Qué técnica de refrigeración organiza racks en pasillos fríos y calientes?",
               "options": [
@@ -8554,6 +9086,34 @@ window.LINKIA_QUIZ_DATA_2 = {
                 }
               ],
               "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT5"
+            },
+            {
+              "id": "fdh-ut5-q16",
+              "question": "¿Qué estándar internacional regula seguridad de la información y aplica a CPD?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ISO 9001",
+                  "explanation": "Es la norma de gestión de la calidad."
+                },
+                {
+                  "id": "b",
+                  "text": "ISO 14001",
+                  "explanation": "Es la norma de gestión medioambiental."
+                },
+                {
+                  "id": "c",
+                  "text": "ISO 45001",
+                  "explanation": "Es la norma de seguridad y salud laboral."
+                },
+                {
+                  "id": "d",
+                  "text": "ISO/IEC 27001",
+                  "explanation": "Correcto. Es la norma del sistema de gestión de seguridad de la información (SGSI)."
+                }
+              ],
+              "correctOptionId": "d",
               "source": "Autoevaluación FDH UT5"
             },
             {
@@ -8703,6 +9263,34 @@ window.LINKIA_QUIZ_DATA_2 = {
               "source": "Autoevaluación FDH UT6"
             },
             {
+              "id": "fdh-ut6-q2",
+              "question": "¿Qué riesgo se asocia a la manipulación de PCBs sin protección?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Descargas electrostáticas (ESD)",
+                  "explanation": "Correcto. Tocar una placa sin pulsera o tapete puede dañarla con electricidad estática."
+                },
+                {
+                  "id": "b",
+                  "text": "Exposición a radiación",
+                  "explanation": "Las placas de circuito no emiten radiación peligrosa."
+                },
+                {
+                  "id": "c",
+                  "text": "Ruido excesivo",
+                  "explanation": "Una placa no hace ruido."
+                },
+                {
+                  "id": "d",
+                  "text": "Caída de objetos pesados",
+                  "explanation": "Es un riesgo de otros trabajos, no de manipular una PCB."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Autoevaluación FDH UT6"
+            },
+            {
               "id": "fdh-ut6-q3",
               "question": "¿Qué norma regula los guantes dieléctricos?",
               "options": [
@@ -8759,6 +9347,62 @@ window.LINKIA_QUIZ_DATA_2 = {
               "source": "Autoevaluación FDH UT6"
             },
             {
+              "id": "fdh-ut6-q5",
+              "question": "¿Qué EPI es esencial para manipulación de baterías Li-ion dañadas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Pulsera antiestática",
+                  "explanation": "Protege los componentes frente a la ESD, no a la persona frente a químicos."
+                },
+                {
+                  "id": "b",
+                  "text": "Guantes químicos y pantalla facial",
+                  "explanation": "Correcto. Una batería dañada puede soltar electrolito o arder: hay que proteger manos y cara."
+                },
+                {
+                  "id": "c",
+                  "text": "Tapones para los oídos",
+                  "explanation": "Protegen del ruido, que no es el riesgo aquí."
+                },
+                {
+                  "id": "d",
+                  "text": "Mascarilla FFP2 únicamente",
+                  "explanation": "No basta: el mayor riesgo son las salpicaduras químicas y el fuego."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Autoevaluación FDH UT6"
+            },
+            {
+              "id": "fdh-ut6-q6",
+              "question": "¿Qué documento sirve para cuantificar riesgos con probabilidad y severidad?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Registro de entrega de EPI",
+                  "explanation": "Solo recoge qué EPI se entregó, a quién y cuándo."
+                },
+                {
+                  "id": "b",
+                  "text": "Certificado RAEE",
+                  "explanation": "Acredita que un residuo electrónico se ha reciclado o destruido."
+                },
+                {
+                  "id": "c",
+                  "text": "Matriz de riesgos",
+                  "explanation": "Correcto. Cruza la probabilidad con la severidad para saber qué riesgos son más graves."
+                },
+                {
+                  "id": "d",
+                  "text": "Runbook",
+                  "explanation": "Es una guía de pasos para resolver incidencias."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT6"
+            },
+            {
               "id": "fdh-ut6-q7",
               "question": "¿Qué procedimiento garantiza la ausencia de tensión antes de intervenir?",
               "options": [
@@ -8784,6 +9428,34 @@ window.LINKIA_QUIZ_DATA_2 = {
                 }
               ],
               "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT6"
+            },
+            {
+              "id": "fdh-ut6-q8",
+              "question": "¿Qué norma regula la protección contra descargas electrostáticas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "EN 149",
+                  "explanation": "Es la norma de las mascarillas FFP2/FFP3."
+                },
+                {
+                  "id": "b",
+                  "text": "EN 60903",
+                  "explanation": "Es la norma de los guantes dieléctricos."
+                },
+                {
+                  "id": "c",
+                  "text": "ISO 45001",
+                  "explanation": "Es la norma de gestión de seguridad y salud laboral."
+                },
+                {
+                  "id": "d",
+                  "text": "IEC 61340",
+                  "explanation": "Correcto. Es la norma internacional de protección frente a ESD."
+                }
+              ],
+              "correctOptionId": "d",
               "source": "Autoevaluación FDH UT6"
             },
             {
@@ -8952,6 +9624,34 @@ window.LINKIA_QUIZ_DATA_2 = {
                 }
               ],
               "correctOptionId": "c",
+              "source": "Autoevaluación FDH UT6"
+            },
+            {
+              "id": "fdh-ut6-q15",
+              "question": "¿Qué técnica de mejora continua se aplica al orden y limpieza?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "5S",
+                  "explanation": "Correcto. Clasificar, ordenar, limpiar, estandarizar y mantener la disciplina."
+                },
+                {
+                  "id": "b",
+                  "text": "LOTO",
+                  "explanation": "Es el bloqueo y etiquetado de la energía antes de intervenir."
+                },
+                {
+                  "id": "c",
+                  "text": "PUE",
+                  "explanation": "Es una métrica de eficiencia energética del CPD."
+                },
+                {
+                  "id": "d",
+                  "text": "RAEE",
+                  "explanation": "Son los residuos de aparatos eléctricos y electrónicos."
+                }
+              ],
+              "correctOptionId": "a",
               "source": "Autoevaluación FDH UT6"
             },
             {
