@@ -762,7 +762,16 @@ window.LINKIA_FLASHCARDS = {
         { "q": "Criptografía con par de claves pública/privada:", "a": "Asimétrica (RSA, ECC)" },
         { "q": "Algoritmo recomendado para guardar contraseñas:", "a": "Argon2id" },
         { "q": "Política de contraseñas actual recomendada:", "a": "Mínimo 12 caracteres y prohibir contraseñas filtradas" },
-        { "q": "¿Qué es la MFA?", "a": "Autenticación con varios factores distintos (sabes, tienes, eres)" }
+        { "q": "¿Qué es la MFA?", "a": "Autenticación con varios factores distintos (sabes, tienes, eres)" },
+        { "q": "Principio que hace válida una evidencia en un juicio:", "a": "La cadena de custodia" },
+        { "q": "Hash obsoleto por colisiones y hash recomendado:", "a": "MD5 está obsoleto; se usa SHA-256" },
+        { "q": "Orden de volatilidad (RFC 3227):", "a": "Registros CPU → RAM → disco → backups (lo más volátil primero)" },
+        { "q": "Artefacto de Windows con evidencias de ejecución de programas:", "a": "Prefetch" },
+        { "q": "Herramienta gráfica de análisis forense de discos:", "a": "Autopsy" },
+        { "q": "Técnica para ordenar y correlacionar eventos en forense:", "a": "El análisis de línea de tiempo (timeline)" },
+        { "q": "Regla de oro al analizar una imagen forense:", "a": "Trabajar sobre copias verificadas por hash, nunca sobre el original" },
+        { "q": "Objetivo del análisis forense digital:", "a": "Reconstruir los hechos con rigor técnico y validez como prueba" },
+        { "q": "Backups resistentes al ransomware:", "a": "Inmutables y aislados (offline)" }
       ]
     },
     {
@@ -782,7 +791,14 @@ window.LINKIA_FLASHCARDS = {
         { "q": "Mejora de WPA3 frente a WPA2:", "a": "Autenticación SAE, resistente a ataques de diccionario" },
         { "q": "¿Qué es un rogue AP?", "a": "Punto de acceso wifi malicioso no autorizado" },
         { "q": "Diferencia entre HIDS y NIDS:", "a": "HIDS vigila un equipo; NIDS vigila el tráfico de red" },
-        { "q": "¿Para qué sirve la correlación en un SIEM?", "a": "Relacionar eventos, reducir falsos positivos y detectar mejor" }
+        { "q": "¿Para qué sirve la correlación en un SIEM?", "a": "Relacionar eventos, reducir falsos positivos y detectar mejor" },
+        { "q": "Herramienta de Linux para imágenes forenses bit a bit:", "a": "dd / dcfldd" },
+        { "q": "Comando de Linux para el hash SHA-256:", "a": "sha256sum" },
+        { "q": "Herramienta para analizar volcados de memoria RAM:", "a": "Volatility" },
+        { "q": "¿Qué es un PCAP?", "a": "Un archivo con tráfico de red capturado (Wireshark, tcpdump)" },
+        { "q": "Ejemplo de acción de contención:", "a": "Aislar de la red el equipo infectado" },
+        { "q": "¿Qué es un IoC?", "a": "Una evidencia técnica de posible intrusión (hash, IP, dominio…)" },
+        { "q": "Fases de respuesta a incidentes (NIST):", "a": "Preparación → detección y análisis → contención, erradicación y recuperación → lecciones aprendidas" }
       ]
     },
     {
@@ -1190,7 +1206,14 @@ window.LINKIA_FLASHCARDS = {
         { "q": "Control típico para proteger la disponibilidad:", "a": "Redundancia (por ejemplo N+1)" },
         { "q": "¿Qué es el spear-phishing?", "a": "Phishing con correos dirigidos y personalizados a una víctima concreta" },
         { "q": "Modelo que integra la seguridad desde el inicio del desarrollo (shift-left):", "a": "DevSecOps" },
-        { "q": "Controles que limitan privilegios en cloud:", "a": "IAM (identidades y permisos) y PAM (cuentas privilegiadas)" }
+        { "q": "Controles que limitan privilegios en cloud:", "a": "IAM (identidades y permisos) y PAM (cuentas privilegiadas)" },
+        { "q": "CERT nacional para ciudadanos y empresas en España:", "a": "INCIBE-CERT (el sector público es CCN-CERT)" },
+        { "q": "Marco de tácticas y técnicas de atacantes:", "a": "MITRE ATT&CK" },
+        { "q": "SIEM frente a SOAR:", "a": "SIEM detecta y alerta; SOAR automatiza la respuesta" },
+        { "q": "¿Qué es un playbook?", "a": "Un procedimiento paso a paso para responder a un tipo de incidente" },
+        { "q": "MTTD y MTTR:", "a": "MTTD: tiempo medio de detección; MTTR: tiempo medio de respuesta" },
+        { "q": "¿Qué es el threat hunting?", "a": "Buscar amenazas ocultas de forma proactiva, sin esperar alertas" },
+        { "q": "¿Qué es un ejercicio tabletop?", "a": "Una simulación teórica de una crisis para entrenar decisiones" }
       ]
     },
     {
@@ -1333,7 +1356,9 @@ window.LINKIA_FLASHCARDS = {
         { "q": "Herramienta que genera informes de seguridad automáticos:", "a": "SIEM" },
         { "q": "¿Qué integra una plataforma ITSM?", "a": "Documentación, flujos de trabajo y auditoría" },
         { "q": "Documentación colaborativa con control de versiones:", "a": "Wiki corporativa" },
-        { "q": "¿Qué es un roadmap de seguridad?", "a": "El plan de acciones a corto, medio y largo plazo" }
+        { "q": "¿Qué es un roadmap de seguridad?", "a": "El plan de acciones a corto, medio y largo plazo" },
+        { "q": "Objetivo de la gestión de incidentes:", "a": "Contener, erradicar y recuperar minimizando el impacto" },
+        { "q": "¿Qué se hace en lecciones aprendidas?", "a": "Analizar causas y fallos para mejorar controles y procesos" }
       ]
     }
   ]

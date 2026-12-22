@@ -3974,6 +3974,230 @@ window.LINKIA_QUIZ_DATA_2 = {
               ],
               "correctOptionId": "a",
               "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut1-q21",
+              "question": "¿Qué organismo nacional en España coordina respuesta a incidentes para ciudadanos y empresas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "CCN-CERT",
+                  "explanation": "Atiende al sector público y la información clasificada."
+                },
+                {
+                  "id": "b",
+                  "text": "INCIBE-CERT",
+                  "explanation": "Correcto. Es el CERT nacional para ciudadanos y empresas (teléfono 017)."
+                },
+                {
+                  "id": "c",
+                  "text": "AEPD",
+                  "explanation": "Es la autoridad de protección de datos."
+                },
+                {
+                  "id": "d",
+                  "text": "ENISA",
+                  "explanation": "Es la agencia europea de ciberseguridad, no la española."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut1-q22",
+              "question": "¿Qué marco clasifica tácticas y técnicas de adversarios en ciberseguridad?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ISO 27001",
+                  "explanation": "Es una norma de gestión de la seguridad."
+                },
+                {
+                  "id": "b",
+                  "text": "OWASP Top 10",
+                  "explanation": "Es un ranking de vulnerabilidades web."
+                },
+                {
+                  "id": "c",
+                  "text": "MITRE ATT&CK",
+                  "explanation": "Correcto. Es una matriz con las tácticas y técnicas reales de los atacantes."
+                },
+                {
+                  "id": "d",
+                  "text": "ITIL",
+                  "explanation": "Es un marco de gestión de servicios TI."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut1-q23",
+              "question": "¿Qué tecnología automatiza flujos de respuesta ante alertas de seguridad?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "SIEM",
+                  "explanation": "Recoge y correlaciona eventos y genera alertas, pero no automatiza la respuesta."
+                },
+                {
+                  "id": "b",
+                  "text": "VPN",
+                  "explanation": "Crea túneles cifrados."
+                },
+                {
+                  "id": "c",
+                  "text": "NAS",
+                  "explanation": "Es almacenamiento en red."
+                },
+                {
+                  "id": "d",
+                  "text": "SOAR",
+                  "explanation": "Correcto. Orquesta y automatiza la respuesta (por ejemplo, bloquear una IP sola)."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut1-q24",
+              "question": "¿Qué es un playbook en respuesta a incidentes?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Procedimiento paso a paso para responder a un tipo de incidente",
+                  "explanation": "Correcto. Por ejemplo, el playbook de ransomware o de phishing."
+                },
+                {
+                  "id": "b",
+                  "text": "Un informe final del incidente",
+                  "explanation": "El informe se hace al cierre."
+                },
+                {
+                  "id": "c",
+                  "text": "Un tipo de malware",
+                  "explanation": "No es malware."
+                },
+                {
+                  "id": "d",
+                  "text": "Una lista de contraseñas",
+                  "explanation": "No tiene relación."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut1-q25",
+              "question": "¿Qué métrica mide el tiempo medio necesario para detectar un incidente?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "MTTR",
+                  "explanation": "Mide el tiempo medio de respuesta o recuperación."
+                },
+                {
+                  "id": "b",
+                  "text": "MTTD",
+                  "explanation": "Correcto. Mean Time To Detect: cuánto se tarda de media en detectar."
+                },
+                {
+                  "id": "c",
+                  "text": "RPO",
+                  "explanation": "Es la pérdida máxima de datos aceptable."
+                },
+                {
+                  "id": "d",
+                  "text": "SLA",
+                  "explanation": "Es un acuerdo de nivel de servicio."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut1-q26",
+              "question": "¿Qué métrica mide el tiempo medio de respuesta y contención?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "MTTD",
+                  "explanation": "Mide el tiempo medio de detección."
+                },
+                {
+                  "id": "b",
+                  "text": "RTO",
+                  "explanation": "Es el tiempo máximo aceptable de recuperación, un objetivo, no una media."
+                },
+                {
+                  "id": "c",
+                  "text": "MTTR",
+                  "explanation": "Correcto. Mean Time To Respond/Recover."
+                },
+                {
+                  "id": "d",
+                  "text": "PUE",
+                  "explanation": "Mide la eficiencia energética del CPD."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut1-q27",
+              "question": "¿Qué técnica permite buscar amenazas ocultas antes de que salten alertas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Pentesting",
+                  "explanation": "Ataca el sistema para encontrar fallos, no busca intrusos ya dentro."
+                },
+                {
+                  "id": "b",
+                  "text": "Backup",
+                  "explanation": "Es una copia de seguridad."
+                },
+                {
+                  "id": "c",
+                  "text": "Hardening",
+                  "explanation": "Es bastionar el sistema."
+                },
+                {
+                  "id": "d",
+                  "text": "Threat Hunting",
+                  "explanation": "Correcto. Se buscan atacantes de forma proactiva, sin esperar a una alerta."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut1-q28",
+              "question": "¿Qué es un ejercicio tabletop en ciberseguridad?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Simulación teórica de crisis para entrenar toma de decisiones",
+                  "explanation": "Correcto. El equipo debate alrededor de una mesa cómo respondería a un escenario."
+                },
+                {
+                  "id": "b",
+                  "text": "Un ataque real a la red de la empresa",
+                  "explanation": "Es una simulación teórica, no un ataque."
+                },
+                {
+                  "id": "c",
+                  "text": "Una auditoría de licencias",
+                  "explanation": "No tiene relación."
+                },
+                {
+                  "id": "d",
+                  "text": "Una prueba de carga del servidor",
+                  "explanation": "Mide rendimiento, no la respuesta del equipo."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
             }
           ]
         },
@@ -7314,6 +7538,90 @@ window.LINKIA_QUIZ_DATA_2 = {
               ],
               "correctOptionId": "b",
               "source": "Autoevaluación SSRS UT7"
+            },
+            {
+              "id": "ssrs-ut7-q16",
+              "question": "¿Cuál es el objetivo principal de la gestión de incidentes de seguridad?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Buscar culpables dentro de la empresa",
+                  "explanation": "No es el objetivo; se buscan causas para mejorar."
+                },
+                {
+                  "id": "b",
+                  "text": "Contener, erradicar y recuperar servicios minimizando el impacto",
+                  "explanation": "Correcto. Volver a la normalidad cuanto antes y con el menor daño."
+                },
+                {
+                  "id": "c",
+                  "text": "Evitar que existan incidentes",
+                  "explanation": "Eso es prevención; la gestión actúa cuando ya han ocurrido."
+                },
+                {
+                  "id": "d",
+                  "text": "Comprar más hardware",
+                  "explanation": "No es su objetivo."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut7-q17",
+              "question": "¿Cuál es la primera fase del ciclo de respuesta a incidentes según NIST?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Contención",
+                  "explanation": "Es posterior: se hace una vez detectado el incidente."
+                },
+                {
+                  "id": "b",
+                  "text": "Detección y análisis",
+                  "explanation": "Es la segunda fase."
+                },
+                {
+                  "id": "c",
+                  "text": "Preparación",
+                  "explanation": "Correcto. Antes del incidente: equipo, herramientas, procedimientos y formación."
+                },
+                {
+                  "id": "d",
+                  "text": "Lecciones aprendidas",
+                  "explanation": "Es la última fase."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "ssrs-ut7-q18",
+              "question": "¿Qué actividad se realiza en la fase de lecciones aprendidas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Aislar el equipo infectado",
+                  "explanation": "Eso es contención."
+                },
+                {
+                  "id": "b",
+                  "text": "Eliminar el malware",
+                  "explanation": "Eso es erradicación."
+                },
+                {
+                  "id": "c",
+                  "text": "Restaurar los backups",
+                  "explanation": "Eso es recuperación."
+                },
+                {
+                  "id": "d",
+                  "text": "Analizar causas, fallos y mejoras en controles y procesos",
+                  "explanation": "Correcto. Sirve para que no vuelva a pasar y alimenta el plan de mejora."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Banco de una compañera (repaso extra)"
             }
           ]
         }
@@ -11290,6 +11598,258 @@ window.LINKIA_QUIZ_DATA_2 = {
               ],
               "correctOptionId": "c",
               "source": "Autoevaluación SAD UT1"
+            },
+            {
+              "id": "sad-ut1-q21",
+              "question": "¿Qué principio garantiza que una evidencia sea válida en un juicio?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Cadena de custodia",
+                  "explanation": "Correcto. Documenta quién, cuándo y cómo manejó la evidencia, sin huecos."
+                },
+                {
+                  "id": "b",
+                  "text": "Mínimo privilegio",
+                  "explanation": "Limita permisos de usuario; no tiene que ver con evidencias."
+                },
+                {
+                  "id": "c",
+                  "text": "Defensa en profundidad",
+                  "explanation": "Es poner varias capas de seguridad."
+                },
+                {
+                  "id": "d",
+                  "text": "Disponibilidad",
+                  "explanation": "Es un pilar de la tríada CID, no un principio pericial."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut1-q22",
+              "question": "¿Qué algoritmo hash se considera obsoleto por colisiones en análisis forense?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "SHA-256",
+                  "explanation": "Es el recomendado actualmente."
+                },
+                {
+                  "id": "b",
+                  "text": "MD5",
+                  "explanation": "Correcto. Se pueden fabricar dos archivos distintos con el mismo MD5; hoy se usa SHA-256."
+                },
+                {
+                  "id": "c",
+                  "text": "SHA-512",
+                  "explanation": "Es todavía más robusto que SHA-256."
+                },
+                {
+                  "id": "d",
+                  "text": "SHA-3",
+                  "explanation": "Es el estándar más moderno de la familia SHA."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut1-q23",
+              "question": "¿Qué orden de volatilidad es correcto según RFC 3227?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Disco → RAM → Registros CPU → Backups",
+                  "explanation": "Al revés: la RAM y los registros se pierden antes que el disco."
+                },
+                {
+                  "id": "b",
+                  "text": "Backups → Disco → RAM → Registros CPU",
+                  "explanation": "Es el orden inverso; los backups son lo menos volátil."
+                },
+                {
+                  "id": "c",
+                  "text": "Registros CPU → RAM → Disco → Backups",
+                  "explanation": "Correcto. Se captura primero lo que antes se pierde: lo más volátil primero."
+                },
+                {
+                  "id": "d",
+                  "text": "RAM → Backups → Disco → Registros CPU",
+                  "explanation": "Los registros de la CPU son lo primero que se pierde."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut1-q24",
+              "question": "¿Qué archivo en Windows almacena evidencias de ejecución de programas?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "hosts",
+                  "explanation": "Resuelve nombres localmente; no registra ejecuciones."
+                },
+                {
+                  "id": "b",
+                  "text": "pagefile.sys",
+                  "explanation": "Es el archivo de paginación de la memoria virtual."
+                },
+                {
+                  "id": "c",
+                  "text": "boot.ini",
+                  "explanation": "Era la configuración de arranque de Windows antiguos."
+                },
+                {
+                  "id": "d",
+                  "text": "Prefetch",
+                  "explanation": "Correcto. La carpeta Prefetch guarda qué programas se ejecutaron y cuándo."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut1-q25",
+              "question": "¿Qué herramienta gráfica open source permite análisis forense completo de discos?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Autopsy",
+                  "explanation": "Correcto. Es la interfaz gráfica de The Sleuth Kit para analizar imágenes de disco."
+                },
+                {
+                  "id": "b",
+                  "text": "Wireshark",
+                  "explanation": "Analiza tráfico de red, no discos."
+                },
+                {
+                  "id": "c",
+                  "text": "Nmap",
+                  "explanation": "Escanea puertos."
+                },
+                {
+                  "id": "d",
+                  "text": "Volatility",
+                  "explanation": "Analiza volcados de memoria RAM, no discos, y es de línea de comandos."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut1-q26",
+              "question": "¿Qué técnica ayuda a correlacionar eventos en una investigación forense?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Escaneo de puertos",
+                  "explanation": "Sirve para descubrir servicios, no para reconstruir hechos."
+                },
+                {
+                  "id": "b",
+                  "text": "Timeline análisis",
+                  "explanation": "Correcto. Ordena los eventos en el tiempo para reconstruir qué pasó."
+                },
+                {
+                  "id": "c",
+                  "text": "Desfragmentación",
+                  "explanation": "Puede destruir evidencias en el disco."
+                },
+                {
+                  "id": "d",
+                  "text": "Balanceo de carga",
+                  "explanation": "Reparte tráfico entre servidores."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut1-q27",
+              "question": "¿Qué buenas prácticas deben aplicarse al trabajar sobre una imagen forense?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Trabajar sobre el disco original para ir más rápido",
+                  "explanation": "Se podría alterar la evidencia y dejaría de ser válida."
+                },
+                {
+                  "id": "b",
+                  "text": "Encender el equipo y navegar por los archivos",
+                  "explanation": "Modifica fechas y datos del sistema."
+                },
+                {
+                  "id": "c",
+                  "text": "Trabajar siempre sobre copias verificadas por hash",
+                  "explanation": "Correcto. El original no se toca y el hash demuestra que la copia es idéntica."
+                },
+                {
+                  "id": "d",
+                  "text": "Borrar los temporales antes de analizar",
+                  "explanation": "Se destruirían posibles evidencias."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut1-q28",
+              "question": "¿Cuál es el objetivo principal del análisis forense digital?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Recuperar el servicio lo antes posible",
+                  "explanation": "Eso es el objetivo de la respuesta a incidentes; el forense busca pruebas."
+                },
+                {
+                  "id": "b",
+                  "text": "Instalar parches de seguridad",
+                  "explanation": "Es una medida preventiva."
+                },
+                {
+                  "id": "c",
+                  "text": "Hacer copias de seguridad",
+                  "explanation": "Es una medida de recuperación."
+                },
+                {
+                  "id": "d",
+                  "text": "Reconstruir hechos con rigor técnico y validez probatoria",
+                  "explanation": "Correcto. Saber qué pasó, cómo y quién, con pruebas válidas."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut1-q29",
+              "question": "¿Qué buena práctica protege las copias de seguridad frente a ransomware?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Backups inmutables y aislados (offline)",
+                  "explanation": "Correcto. El ransomware no puede cifrar ni borrar lo que no puede modificar o no ve."
+                },
+                {
+                  "id": "b",
+                  "text": "Guardar los backups en el mismo servidor",
+                  "explanation": "Si cifran el servidor, cifran también los backups."
+                },
+                {
+                  "id": "c",
+                  "text": "Hacer backups solo una vez al año",
+                  "explanation": "Se perderían casi todos los datos recientes."
+                },
+                {
+                  "id": "d",
+                  "text": "Compartir la carpeta de backups con todos los usuarios",
+                  "explanation": "Facilita que el ransomware llegue a ellas."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
             }
           ]
         },
@@ -11856,6 +12416,230 @@ window.LINKIA_QUIZ_DATA_2 = {
               ],
               "correctOptionId": "c",
               "source": "Autoevaluación SAD UT2"
+            },
+            {
+              "id": "sad-ut2-q21",
+              "question": "¿Qué herramienta se usa comúnmente para crear imágenes forenses en Linux?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "tar",
+                  "explanation": "Empaqueta archivos, pero no copia el disco bit a bit."
+                },
+                {
+                  "id": "b",
+                  "text": "dd / dcfldd",
+                  "explanation": "Correcto. Hacen una copia bit a bit del disco; dcfldd además calcula hashes."
+                },
+                {
+                  "id": "c",
+                  "text": "rsync",
+                  "explanation": "Sincroniza archivos, sin espacio libre ni borrados."
+                },
+                {
+                  "id": "d",
+                  "text": "cp",
+                  "explanation": "Copia archivos sueltos, no una imagen del disco."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut2-q22",
+              "question": "¿Qué comando calcula el hash SHA256 de un archivo en Linux?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "md5",
+                  "explanation": "Usaría MD5, que está obsoleto, y en Linux el comando es md5sum."
+                },
+                {
+                  "id": "b",
+                  "text": "hashcat",
+                  "explanation": "Sirve para romper contraseñas a partir de hashes."
+                },
+                {
+                  "id": "c",
+                  "text": "sha256sum",
+                  "explanation": "Correcto. Por ejemplo: sha256sum imagen.dd"
+                },
+                {
+                  "id": "d",
+                  "text": "chmod",
+                  "explanation": "Cambia permisos."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut2-q23",
+              "question": "¿Qué herramienta permite analizar volcados de memoria RAM?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Autopsy",
+                  "explanation": "Analiza imágenes de disco."
+                },
+                {
+                  "id": "b",
+                  "text": "Wireshark",
+                  "explanation": "Analiza tráfico de red."
+                },
+                {
+                  "id": "c",
+                  "text": "fdisk",
+                  "explanation": "Gestiona particiones."
+                },
+                {
+                  "id": "d",
+                  "text": "Volatility",
+                  "explanation": "Correcto. Analiza volcados de RAM: procesos, conexiones, malware en memoria."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut2-q24",
+              "question": "¿Qué artefacto de red permite analizar tráfico capturado?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "PCAP",
+                  "explanation": "Correcto. Es el archivo de captura que se abre con Wireshark o tcpdump."
+                },
+                {
+                  "id": "b",
+                  "text": "Prefetch",
+                  "explanation": "Es un artefacto de Windows sobre programas ejecutados."
+                },
+                {
+                  "id": "c",
+                  "text": "auth.log",
+                  "explanation": "Registra autenticaciones en Linux."
+                },
+                {
+                  "id": "d",
+                  "text": "Registro de Windows",
+                  "explanation": "Guarda configuración del sistema, no tráfico."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut2-q25",
+              "question": "¿Qué acción corresponde a la fase de contención?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Reinstalar todo el sistema",
+                  "explanation": "Eso es erradicación/recuperación, más adelante."
+                },
+                {
+                  "id": "b",
+                  "text": "Aislar un equipo infectado de la red",
+                  "explanation": "Correcto. Se frena la propagación antes de limpiar."
+                },
+                {
+                  "id": "c",
+                  "text": "Redactar el informe final",
+                  "explanation": "Se hace al cierre, en lecciones aprendidas."
+                },
+                {
+                  "id": "d",
+                  "text": "Comprar un nuevo antivirus",
+                  "explanation": "No es una acción inmediata de contención."
+                }
+              ],
+              "correctOptionId": "b",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut2-q26",
+              "question": "¿Qué es un IoC (Indicator of Compromise)?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Un tipo de malware",
+                  "explanation": "Es una pista que delata el ataque, no el malware en sí."
+                },
+                {
+                  "id": "b",
+                  "text": "Un certificado digital",
+                  "explanation": "No tiene relación."
+                },
+                {
+                  "id": "c",
+                  "text": "Evidencia técnica observable de posible intrusión",
+                  "explanation": "Correcto. Por ejemplo un hash, una IP o un dominio malicioso."
+                },
+                {
+                  "id": "d",
+                  "text": "Una política de contraseñas",
+                  "explanation": "Es una medida preventiva."
+                }
+              ],
+              "correctOptionId": "c",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut2-q27",
+              "question": "¿Cuál de los siguientes es un ejemplo de IoC?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Una contraseña robusta",
+                  "explanation": "Es una buena práctica, no un indicio de ataque."
+                },
+                {
+                  "id": "b",
+                  "text": "Un parche de seguridad",
+                  "explanation": "Es una medida de corrección."
+                },
+                {
+                  "id": "c",
+                  "text": "Una política de backups",
+                  "explanation": "Es una medida preventiva."
+                },
+                {
+                  "id": "d",
+                  "text": "Hash SHA256 de un binario malicioso",
+                  "explanation": "Correcto. Permite buscar ese mismo malware en otros equipos."
+                }
+              ],
+              "correctOptionId": "d",
+              "source": "Banco de una compañera (repaso extra)"
+            },
+            {
+              "id": "sad-ut2-q28",
+              "question": "¿Qué fase elimina la causa raíz del incidente antes de volver a producción?",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "Erradicación",
+                  "explanation": "Correcto. Se elimina el malware, la cuenta comprometida o la vulnerabilidad."
+                },
+                {
+                  "id": "b",
+                  "text": "Contención",
+                  "explanation": "Solo frena la propagación; la causa sigue ahí."
+                },
+                {
+                  "id": "c",
+                  "text": "Preparación",
+                  "explanation": "Es antes del incidente."
+                },
+                {
+                  "id": "d",
+                  "text": "Lecciones aprendidas",
+                  "explanation": "Es al final, para mejorar."
+                }
+              ],
+              "correctOptionId": "a",
+              "source": "Banco de una compañera (repaso extra)"
             }
           ]
         },
